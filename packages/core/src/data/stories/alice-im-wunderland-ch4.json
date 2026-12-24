@@ -1,515 +1,565 @@
 {
   "id": "alice-im-wunderland-ch4",
-  "titleGerman": "Das Kaninchen schickt den kleinen Bill",
-  "titleEnglish": "The Rabbit Sends in a Little Bill",
+  "titleGerman": "Viertes Kapitel.",
+  "titleEnglish": "Chapter Four.",
   "author": "Lewis Carroll",
-  "wordCount": 2556,
+  "wordCount": 2525,
   "difficulty": "B2",
   "sentences": [
     {
       "id": 1,
-      "german": "Es war das Weiße Kaninchen, das langsam zurücktrottete und dabei ängstlich umherschaute, als habe es et- was verloren; und sie hörte es murmeln: „Die Herzogin!",
-      "english": "The rabbit sends little Bill It was the White Rabbit who was slowly trotting back, anxiously looking around as if it had lost something; and she heard it murmuring: \"The Duchess!"
+      "german": "Die Wohnung des Kaninchens.",
+      "english": "The Rabbit's Home."
     },
     {
       "id": 2,
-      "german": "Die Herzogin!",
-      "english": "The Duchess!"
+      "german": "Es war das weiße Kaninchen, das langsam zurückgewandert kam, indem es sorgfältig beim Gehen umhersah, als ob es etwas verloren hätte, und sie hörte wie es für sich murmelte: »die Herzogin! die Herzogin!",
+      "english": "It was the White Rabbit wandering slowly back, looking carefully about as it went, as if it had lost something, and she heard it muttering to itself: \"The Duchess! the Duchess!"
     },
     {
       "id": 3,
-      "german": "Ach, meine armen Pfoten!",
-      "english": "Oh, my poor paws!"
+      "german": "Oh, meine weichen Pfoten! o mein Fell und Knebelbart!",
+      "english": "Oh, my soft paws! oh, my fur and whiskers!"
     },
     {
       "id": 4,
-      "german": "Ach, mein Fell, mein Schnurrbart!",
-      "english": "Oh, my fur, my whiskers!"
+      "german": "Sie wird mich hängen lassen, so gewiß Frettchen Frettchen sind!",
+      "english": "She will have me hanged, as sure as ferrets are ferrets!"
     },
     {
       "id": 5,
-      "german": "Sie wird mich hinrichten lassen, so wahr Frettchen Frettchen sind!",
-      "english": "She will have me executed, as sure as ferrets are ferrets!"
+      "german": "Wo ich sie kann haben fallen lassen, begreife ich nicht!«",
+      "english": "I cannot understand where I can have dropped them!\""
     },
     {
       "id": 6,
-      "german": "Wo kann ich sie nur haben fallenlassen, frage ich mich?“ Alice erriet im Nu, daß es den Fächer und die weißen Glacéhand - schuhe suchte, und gutmütig begann sie, nach ihnen Ausschau zu halten, aber sie waren nirgends zu sehen – alles schien sich seit ihrem Bad in dem Teich verändert zu haben, und der große Saal mit dem Glastisch und der kleinen Tür war völlig verschwunden.",
-      "english": "Where can I have dropped them, I wonder?\" Alice quickly guessed that it was looking for the fan and the white gloves, and good-naturedly began to look for them, but they were nowhere to be seen – everything seemed to have changed since her bath in the pond, and the large hall with the glass table and the little door had completely disappeared."
+      "german": "Alice errieth augenblicklich, daß es den Fächer und die weißen Glaceehandschuhe meinte, und gutmüthig genug fing sie an, danach umher zu suchen, aber sie waren nirgends zu sehen – Alles schien seit ihrem Bade in dem Pfuhl verwandelt zu sein, und der große Corridor mit dem Glastische und der kleinen Thür war gänzlich verschwunden.",
+      "english": "Alice guessed at once that it meant the fan and the white kid gloves, and good-naturedly enough she began to look around for them, but they were nowhere to be seen – everything seemed to have changed since her bath in the pool, and the great corridor with the glass table and the little door had completely vanished."
     },
     {
       "id": 7,
-      "german": "Sehr bald bemerkte das Kaninchen Alice, wie sie herumsuchte, und rief ihr zornig zu: „Nanu, Mary Ann, was machst du denn hier?",
-      "english": "Very soon the Rabbit noticed Alice as she was searching around and angrily called out to her: \"Well, Mary Ann, what are you doing here?"
+      "german": "Das Kaninchen erblickte Alice bald, und wie sie überall suchte, rief es ihr ärgerlich zu: »Was, Marianne, was hast du hier zu schaffen?",
+      "english": "The Rabbit soon caught sight of Alice, and as she was searching everywhere, it called to her angrily: \"Why, Mary Ann, what are you doing here?"
     },
     {
       "id": 8,
-      "german": "Lauf sofort nach Hause und hol mir ein Paar Handschuhe und einen Fächer!",
-      "english": "Run home at once and fetch me a pair of gloves and a fan!"
+      "german": "Renne augenblicklich nach Hause, und hole mir ein Paar Handschuhe und einen Fächer!",
+      "english": "Run home this moment and fetch me a pair of gloves and a fan!"
     },
     {
       "id": 9,
-      "german": "Los, los!“ Und Alice war so erschrocken, daß sie sofort in die Richtung lief, in die es deutete, und gar nicht erst versuchte, den Irrtum aufzuklären.",
-      "english": "Hurry, hurry!\" And Alice was so startled that she immediately ran in the direction it pointed and didn't even try to clarify the misunderstanding."
+      "german": "Schnell, vorwärts!«",
+      "english": "Quick, off you go!\""
     },
     {
       "id": 10,
-      "german": "„Es hat mich für sein Hausmädchen gehalten,“ sagte sie sich, während sie rannte.",
-      "english": "\"It has taken me for its housemaid,\" she said to herself as she ran."
+      "german": "Alice war so erschrocken, daß sie schnell in der angedeuteten Richtung fortlief, ohne ihm zu erklären, daß es sich versehen habe.",
+      "english": "Alice was so frightened that she quickly ran off in the direction it had pointed to, without explaining to it that it had made a mistake."
     },
     {
       "id": 11,
-      "german": "„Wie überrascht wird es sein, wenn es herausfindet, wer ich bin!",
-      "english": "\"How surprised it will be when it finds out who I am!"
+      "german": "»Es hält mich für sein Hausmädchen,« sprach sie bei sich selbst und lief weiter.",
+      "english": "\"It takes me for its housemaid,\" she said to herself and ran on."
     },
     {
       "id": 12,
-      "german": "Aber ich bringe ihm wohl besser den Fächer und die Handschuhe – das heißt, wenn ich sie finden kann.“ Als sie das sagte, kam sie zu einem schmucken kleinen Haus, an dessen Tür ein blankes Messingschild mit dem eingravierten Namen „W.",
-      "english": "But I better bring it the fan and the gloves – that is, if I can find them.\" As she said this, she came to a neat little house, at the door of which was a shiny brass plaque engraved with the name \"W."
+      "german": "»Wie es sich wundern wird, wenn es erfährt, wer ich bin!",
+      "english": "\"How surprised it will be when it finds out who I am!"
     },
     {
       "id": 13,
-      "german": "KANINCHEN“ angebracht war.",
-      "english": "RABBIT.\""
+      "german": "Aber ich will ihm lieber seinen Fächer und seine Handschuhe bringen – nämlich, wenn ich sie finden kann.«",
+      "english": "But I had better bring it its fan and its gloves – that is, if I can find them.\""
     },
     {
       "id": 14,
-      "german": "Sie trat ein, ohne anzuklopfen, und eilte die Treppe hinauf in großer Angst, sie könne der wirklichen Mary Ann be- gegnen und aus dem Haus geworfen werden, bevor sie Fächer und Handschuhe gefunden hatte.",
-      "english": "She entered without knocking and hurried up the stairs in great fear of encountering the real Mary Ann and being thrown out of the house before she had found the fan and gloves."
+      "german": "Wie sie so sprach, kam sie an ein nettes kleines Haus, an dessen Thür ein glänzendes Messingschild war mit dem Namen »W. Kaninchen« darauf.",
+      "english": "As she said this, she came to a neat little house, on the door of which was a bright brass plate with the name \"W. Rabbit\" on it."
     },
     {
       "id": 15,
-      "german": "„Wie merkwürdig scheint es doch,“ sagte sich Alice, „für ein Kaninchen Botengänge zu machen!",
-      "english": "\"How strange it seems,\" Alice said to herself, \"to be doing errands for a rabbit!"
+      "german": "Sie ging hinein ohne anzuklopfen, lief die Treppe hinauf, in großer Angst, der wirklichen Marianne zu begegnen und zum Hause hinausgewiesen zu werden, ehe sie den Fächer und die Handschuhe gefunden hätte.",
+      "english": "She went in without knocking and ran up the stairs, in great fear of meeting the real Mary Ann and being turned out of the house before she had found the fan and the gloves."
     },
     {
       "id": 16,
-      "german": "Vielleicht hat nächstens Dinah Aufträge für mich!“ Und sie begann, sich die Art und Weise vorzustellen, in der das ge - schähe: „,Alice!",
-      "english": "\"Maybe Dinah will have orders for me soon!\" And she began to imagine the way it would happen: \"Alice!"
+      "german": "»Wie komisch es ist,« sagte Alice bei sich, »Besorgungen für ein Kaninchen zu machen!",
+      "english": "\"How funny it is,\" said Alice to herself, \"to run errands for a rabbit!"
     },
     {
       "id": 17,
-      "german": "Komm sofort her und mach dich für den Spaziergang fertig!´ ,Ich komme gleich!",
-      "english": "Come here right now and get ready for the walk!\" \"I'll be right there!"
+      "german": "Vermuthlich wird mir Dinah nächstens Aufträge geben!«",
+      "english": "I suppose Dinah will be giving me orders next!\""
     },
     {
       "id": 18,
-      "german": "Ich muß nur noch dieses Mauseloch bewachen, bis Dinah zurückkommt, und aufpassen, daß die Maus nicht ent- wischt.´ Ich glaube aber nicht,“ fuhr Alice fort, „daß man Dinah im Hause bleiben ließe, wenn sie anfinge, die Leute so herumzukommandieren!“ Inzwischen war sie in ein aufgeräumtes kleines Zimmer mit einem Tisch am Fenster getreten, und auf dem Tisch lagen (wie sie gehofft hatte) ein Fächer und zwei oder drei Paar winzige weiße Glacéhandschuhe; sie ergriff den Fächer und ein Paar Handschuhe und wollte gerade den Raum verlassen, als ihr Blick auf ein Fläschchen fiel, das neben dem Spiegel stand.",
-      "english": "\"I just have to guard this mouse hole until Dinah comes back, and make sure the mouse doesn't escape.\" But I don't think,\" Alice continued, \"that they would let Dinah stay in the house if she started ordering people around!\" In the meantime, she had stepped into a tidy little room with a table by the window, and on the table lay (as she had hoped) a fan and two or three pairs of tiny white gloves; she grabbed the fan and a pair of gloves and was just about to leave the room when her gaze fell on a little bottle that stood next to the mirror."
+      "german": "Und sie dachte sich schon aus, wie es Alles kommen würde:",
+      "english": "And she already began to imagine how it would all happen:"
     },
     {
       "id": 19,
-      "german": "Diesmal war kein Etikett mit der Aufschrift „TRINK MICH“ darauf, aber dennoch entkorkte sie es und führte es an die Lippen.",
-      "english": "This time there was no label with the inscription \"DRINK ME\" on it, but nonetheless she uncorked it and brought it to her lips."
+      "german": "»Fräulein Alice!",
+      "english": "\"Miss Alice!"
     },
     {
       "id": 20,
-      "german": "„Ich weiß, daß bestimmt irgend etwas In- teressantes geschieht,“ sagte sie sich, „wann immer ich etwas esse oder trinke; deshalb will ich mal sehen, was diese Flasche bewirkt.",
-      "english": "\"I know that something interesting is bound to happen,\" she said to herself, \"whenever I eat or drink something; so I want to see what this bottle does."
+      "german": "Kommen Sie gleich, es ist Zeit zum Ausgehen für Sie!«",
+      "english": "Come at once, it is time for you to go out!\""
     },
     {
       "id": 21,
-      "german": "Ich hoffe nur, sie läßt mich wieder wachsen, denn ich habe wirklich genug davon, solch ein winzig kleines Ding zu sein!“ Dies geschah in der Tat, und viel eher, als sie erwartet hatte; bevor sie die Flasche zur Hälfte geleert hatte, spürte sie, wie sich ihr Kopf gegen die Zimmerdecke preßte, und sie mußte sich zusammenkrümmen, um sich nicht den Hals zu brechen.",
-      "english": "I just hope it makes me grow again, because I really have had enough of being such a tiny little thing!\" This indeed happened, and much sooner than she had expected; before she had emptied half the bottle, she felt her head pressing against the ceiling, and she had to curl up to avoid breaking her neck."
+      "german": "»Gleich Kinderfrau! aber ich muß dieses Mäuseloch hier bewachen bis Dinah wiederkommt, und aufpassen, daß die Maus nicht herauskommt.«",
+      "english": "\"Coming, Nurse! but I must watch this mouse hole here until Dinah comes back, and make sure that the mouse does not get out.\""
     },
     {
       "id": 22,
-      "german": "Sie setzte schnell die Flasche ab, indem sie sich sagte: „Das ist genug – ich hoffe, ich wachse nicht mehr weiter – jetzt komme ich nicht mehr zur Tür hinaus – ich wollte, ich hätte nicht soviel getrunken!“ Aber ach!",
-      "english": "She quickly set the bottle down, saying to herself, \"That's enough – I -- I hope I don't grow any more – now I can't get out the door – I wish I hadn't drunk so much!\" But alas!"
+      "german": "»Nur würde Dinah,« dachte Alice weiter, »gewiß nicht im Hause bleiben dürfen, wenn sie anfinge, die Leute so zu commandiren.«",
+      "english": "\"Only Dinah,\" Alice went on thinking, \"would certainly not be allowed to stay in the house if she began to order people about like that.\""
     },
     {
       "id": 23,
-      "german": "Dazu war es zu spät!",
-      "english": "It was too late for that!"
+      "german": "Mittlerweile war sie in ein sauberes kleines Zimmer gelangt, mit einem Tisch vor dem Fenster und darauf (wie sie gehofft hatte) ein Fächer und zwei oder drei Paar winziger weißer Glaceehandschuhe; sie nahm den Fächer und ein Paar Handschuhe und wollte eben das Zimmer verlassen, als ihr Blick auf ein Fläschchen fiel, das bei dem Spiegel stand.",
+      "english": "Meanwhile she had got into a clean little room with a table in front of the window, and on it (as she had hoped) a fan and two or three pairs of tiny white kid gloves; she took the fan and a pair of gloves and was just about to leave the room when her eye fell on a little bottle that stood by the mirror."
     },
     {
       "id": 24,
-      "german": "Sie wuchs immer weiter und mußte bald auf dem Boden knien; in der näch- sten Minute reichte nicht einmal mehr dafür der Platz, und sie versuchte jetzt langzuliegen mit einem Ell- bogen gegen die Tür gepreßt und den anderen Arm um den Kopf geschlungen.",
-      "english": "She kept growing and soon had to kneel on the floor; in the next minute there wasn't even enough space for that, and she now tried to lie down with one elbow pressed against the door and the other arm wrapped around her head."
+      "german": "Diesmal war kein Zettel mit den Worten: »Trink mich« darauf, aber trotzdem zog sie den Pfropfen heraus und setzte es an die Lippen.",
+      "english": "This time there was no label with the words \"Drink me\" on it, but all the same she pulled out the cork and put it to her lips."
     },
     {
       "id": 25,
-      "german": "Immer noch wuchs sie, und als letzten Ausweg steckte sie einen Arm aus dem Fenster und einen Fuß in den Kamin, indem sie sagte: „Mehr kann ich nicht tun, was auch geschieht.",
-      "english": "Still growing, she stuck one arm out of the window and one foot into the fireplace, saying, \"I can't do anything more, whatever happens."
+      "german": "»Ich weiß, etwas Merkwürdiges muß geschehen, sobald ich esse oder trinke; drum will ich versuchen, was dies Fläschchen thut.",
+      "english": "\"I know something strange is bound to happen as soon as I eat or drink; so I will try what this little bottle does."
     },
     {
       "id": 26,
-      "german": "Was wird nur mit mir werden?“ Zu Alices Glück hatte die kleine Zauberflasche ihre volle Wirkung erreicht, und Alice wuchs nicht mehr wei - ter; trotzdem war es sehr unbequem, und da es keine Möglichkeit zu geben schien, jemals wieder aus dem Zimmer hinauszugelangen, war es kein Wunder, daß sie sich unglücklich fühlte.",
-      "english": "What will become of me?\" To Alice's luck, the little magic bottle had reached its full effect, and Alice no longer grew; nevertheless, it was very uncomfortable, and since there seemed to be no way to ever get out of the room again, it was no wonder that she felt unhappy."
+      "german": "Ich hoffe, es wird mich wieder größer machen; denn es ist mir sehr langweilig, solch winzig kleines Ding zu sein!«",
+      "english": "I hope it will make me bigger again; for I am very tired of being such a tiny little thing!\""
     },
     {
       "id": 27,
-      "german": "„Zu Hause war es viel angenehmer,“ dachte die arme Alice, „als man nicht immerzu größer und kleiner wurde und einem nicht Mäuse und Kaninchen Befehle erteilten.",
-      "english": "\"It was much more pleasant at home,\" thought poor Alice, \"when you weren't always getting bigger and smaller and when mice and rabbits weren't giving you orders."
+      "german": "Richtig, und zwar schneller, als sie erwartete: ehe sie das Fläschchen halb ausgetrunken hatte fühlte sie, wie ihr Kopf an die Decke stieß, und mußte sich rasch bücken, um sich nicht den Hals zu brechen.",
+      "english": "So it did, and faster than she expected: before she had drunk half the little bottle, she felt her head pushing against the ceiling and had to bend down quickly so as not to break her neck."
     },
     {
       "id": 28,
-      "german": "Ich wünschte fast, ich wäre nicht in das Kaninchen-loch hinuntergegangen – und doch – und doch – es ist recht kurios, so zu leben!",
-      "english": "I almost wish I hadn't gone down the rabbit hole – and yet – and yet – it is rather curious to live like this!"
+      "german": "Sie stellte die Flasche hin, indem sie zu sich sagte: »Das ist ganz genug – ich hoffe, ich werde nicht weiter wachsen – ich kann so schon nicht zur Thüre hinaus – hätte ich nur nicht so viel getrunken!«",
+      "english": "She put the bottle down, saying to herself: \"That is quite enough – I hope I shall not grow any more – as it is I cannot get out of the door – if only I had not drunk so much!\""
     },
     {
       "id": 29,
-      "german": "Ich frage mich nur, was mit mir passiert sein kann!",
-      "english": "I just wonder what could have happened to me!"
+      "german": "O weh! es war zu spät, dies zu wünschen.",
+      "english": "Alas! it was too late to wish that."
     },
     {
       "id": 30,
-      "german": "Immer wenn ich Märchen gelesen habe, dachte ich, daß solche Dinge nie geschehen könnten, und jetzt bin ich selbst mitten in einem Märchen.",
-      "english": "Whenever I read fairy tales, I thought that such things could never happen, and now I am right in the middle of a fairy tale."
+      "german": "Sie wuchs und wuchs, und mußte sehr bald auf den Fußboden niederknien; den nächsten Augenblick war selbst dazu nicht Platz genug, sie legte sich nun hin, mit einem Ellbogen gegen die Thür gestemmt und den andern Arm unter dem Kopfe.",
+      "english": "She grew and grew, and very soon had to kneel down on the floor; the next moment there was not even enough room for that, and she now lay down, with one elbow braced against the door and the other arm under her head."
     },
     {
       "id": 31,
-      "german": "Es sollte ein Buch über mich geschrieben werden, das sollte es!",
-      "english": "A book should be written about me, it should!"
+      "german": "Immer noch wuchs sie, und als letzte Hülfsquelle streckte sie einen Arm zum Fenster hinaus und einen Fuß in den Kamin hinauf, und sprach zu sich selbst: »Nun kann ich nicht mehr thun, was auch geschehen mag.",
+      "english": "Still she went on growing, and as a last resort she stretched one arm out of the window and put one foot up the chimney, and said to herself: \"Now I can do no more, whatever happens."
     },
     {
       "id": 32,
-      "german": "Und wenn ich erwachsen bin, werde ich eins schreiben – aber ich bin ja jetzt erwachsen,“ fügte sie sorgenvoll hinzu, „wenigstens ist hier kein Platz mehr, um noch weiter zu wachsen.“ „Aber,“ dachte Alice, „werde ich denn niemals älter werden als ich jetzt bin?",
-      "english": "And when I grow up, I will write one – but I am already grown up now,\" she added worriedly, \"at least there is no more room here to grow any further.\" \"But,\" thought Alice, \"will I never be older than I am now?"
+      "german": "Was wird nur aus mir werden?«",
+      "english": "What will become of me?\""
     },
     {
       "id": 33,
-      "german": "Das wäre einerseits ein Vorteil – niemals eine alte Frau zu werden – aber andererseits – immer Schulaufgaben machen zu müssen!",
-      "english": "That would be an advantage on one hand – never becoming an old woman – but on the other hand – always having to do homework!"
+      "german": "Zum Glück für Alice hatte das Zauberfläschchen nun seine volle Wirkung gehabt, und sie wuchs nicht weiter.",
+      "english": "Luckily for Alice, the little magic bottle had now had its full effect, and she did not grow any more."
     },
     {
       "id": 34,
-      "german": "Das würde mir gar nicht gefallen!“ „Ach, du dumme Alice!“ antwortete sie sich selbst.",
-      "english": "I wouldn't like that at all!\" \"Oh, you silly Alice!\" she answered herself."
+      "german": "Aber es war sehr unbequem, und da durchaus keine Aussicht war, daß sie je wieder aus dem Zimmer hinaus komme, so war sie natürlich sehr unglücklich.",
+      "english": "But it was very uncomfortable, and as there was no prospect at all of her ever getting out of the room again, she was naturally very unhappy."
     },
     {
       "id": 35,
-      "german": "„Wie kannst du hier Schulaufgaben machen?",
-      "english": "\"How can you do homework here?"
+      "german": "»Es war viel besser zu Hause,« dachte die arme Alice, »wo man nicht fortwährend größer und kleiner wurde, und sich nicht von Mäusen und Kaninchen commandiren zu lassen brauchte.",
+      "english": "\"It was much better at home,\" thought poor Alice, \"where you were not constantly growing bigger and smaller and did not have to let yourself be ordered about by mice and rabbits."
     },
     {
       "id": 36,
-      "german": "Hier ist ja kaum Platz für dich, geschweige denn für irgendwelche Schulbücher!“ Und so fuhr sie fort, erst die eine und dann die andere Seite zu bedenken, und machte insgesamt ein richtiges Gespräch daraus; aber nach ein paar Minuten hörte sie draußen eine Stimme und hielt inne, um zu lauschen.",
-      "english": "There is hardly any space for you, let alone for any school books!\" And so she continued to consider one side and then the other, making a proper conversation out of it; but after a few minutes she heard a voice outside and paused to listen."
+      "german": "Ich wünschte fast, ich wäre nicht in den Kaninchenbau hineingelaufen – aber – aber, es ist doch komisch, diese Art Leben!",
+      "english": "I almost wish I had not run into the rabbit hole – but – but it is funny, this kind of life!"
     },
     {
       "id": 37,
-      "german": "„Mary Ann!",
-      "english": "\"Mary Ann!"
+      "german": "Ich möchte wohl wissen, was eigentlich mit mir vorgegangen ist!",
+      "english": "I should like to know what has actually happened to me!"
     },
     {
       "id": 38,
-      "german": "Mary Ann!“ rief die Stimme.",
-      "english": "Mary Ann!\" called the voice."
+      "german": "Wenn ich Märchen gelesen habe, habe ich immer gedacht, so etwas käme nie vor, nun bin ich mitten drin in einem!",
+      "english": "When I read fairy tales, I always thought that such things never happened, and now I am right in the middle of one!"
     },
     {
       "id": 39,
-      "german": "„Hol mir sofort meine Handschuhe!“ Dann war das Trappeln klei- ner Füße auf der Treppe zu hören.",
-      "english": "\"Bring me my gloves at once!\" Then the patter of little feet could be heard on the stairs."
+      "german": "Es sollte ein Buch von mir geschrieben werden, und wenn ich groß bin, will ich eins schreiben – aber ich bin ja jetzt groß,« sprach sie betrübt weiter, »wenigstens hier habe ich keinen Platz übrig, noch größer zu werden.«",
+      "english": "There ought to be a book written about me, and when I am big, I will write one – but I am big now,\" she went on sadly, \"at least I have no room left here to grow any bigger.\""
     },
     {
       "id": 40,
-      "german": "Alice wußte, daß es das Kaninchen war, das kam, um nach ihr zu sehen, und sie zitterte so, daß sie das Haus erschütterte, wobei sie ganz vergaß, daß sie jetzt rund tausendmal größer als das Kaninchen war und keinen Grund hatte, sich vor ihm zu fürchten.",
-      "english": "Alice knew it was the rabbit coming to check on her, and she trembled so that the house shook, completely forgetting that she was now about a thousand times bigger than the rabbit and had no reason to be afraid of it."
+      "german": "»Aber,« dachte Alice, »werde ich denn nie älter werden, als ich jetzt bin? das ist ein Trost – nie eine alte Frau zu sein – aber dann – immer Aufgaben zu lernen zu haben!",
+      "english": "\"But,\" thought Alice, \"shall I never grow any older than I am now, then? that is a comfort – never to be an old woman – but then – always to have lessons to learn!"
     },
     {
       "id": 41,
-      "german": "Inzwischen langte das Kaninchen bei der Tür an und versuchte, sie zu öffnen; weil aber die Tür nach innen aufging und Alices Ellbogen fest dagegengepreßt war, mißlang dieser Versuch.",
-      "english": "Meanwhile, the rabbit reached the door and tried to open it; but since the door opened inwards and Alice's elbow was pressed firmly against it, this attempt failed."
+      "german": "Oh, das möchte ich nicht gern!«",
+      "english": "Oh, I should not like that!\""
     },
     {
       "id": 42,
-      "german": "Alice hörte es zu sich sagen: „Dann gehe ich herum und steige zum Fenster ein.“ „Das wirst du nicht!“ dachte Alice, und nachdem sie gewartet hatte, bis sie glaubte, das Kaninchen genau unter dem Fenster zu hören, streckte sie plötzlich ihre Hand aus und griff in die Luft.",
-      "english": "Alice heard it say to itself: \"Then I will go around and climb in through the window.\" \"You won't!\" thought Alice, and after waiting until she believed she could hear the rabbit directly under the window, she suddenly stretched out her hand and grabbed at the air."
+      "german": "»O, du einfältige Alice,« schalt sie sich selbst.",
+      "english": "\"Oh, you silly Alice,\" she scolded herself."
     },
     {
       "id": 43,
-      "german": "Sie bekam nichts zu packen, aber sie hörte einen kleinen Schrei, einen Fall und das Klirren von zerbrochenem Glas, woraus sie schloß, daß das Kaninchen möglicherweise in ein verglastes Gurkenbeet oder dergleichen gefallen war.",
-      "english": "She caught nothing, but she heard a small scream, a fall, and the clinking of broken glass, from which she concluded that the rabbit had possibly fallen into a glassed-in cucumber patch or something like that."
+      "german": "»Wie kannst du hier Aufgaben lernen?",
+      "english": "\"How can you learn lessons here?"
     },
     {
       "id": 44,
-      "german": "Als nächstes kam eine erboste Stimme – die des Ka- ninchens – „Pat!",
-      "english": "Next came an angry voice – the rabbit's – \"Pat!"
+      "german": "Sieh doch, es ist kaum Platz genug für dich, viel weniger für irgend ein Schulbuch!«",
+      "english": "Just look, there is hardly enough room for you, much less for any schoolbook!\""
     },
     {
       "id": 45,
-      "german": "Pat!",
-      "english": "Pat!"
+      "german": "Und so redete sie fort; erst als eine Person, dann die andere, und hatte so eine lange Unterhaltung mit sich selbst; aber nach einigen Minuten hörte sie draußen eine Stimme und schwieg still, um zu horchen.",
+      "english": "And so she went on talking; first as one person, then as the other, and had a long conversation with herself in this way; but after a few minutes she heard a voice outside and fell silent to listen."
     },
     {
       "id": 46,
-      "german": "Wo bist du?“ Und dann eine Stimme, die sie vorher noch nie gehört hatte: „Klar bin ich hier!",
-      "english": "\"Where are you?\" And then a voice she had never heard before: \"Of course I'm here!\""
+      "german": "»Marianne!",
+      "english": "\"Mary Ann!"
     },
     {
       "id": 47,
-      "german": "Buddle Erdäppel aus, Euer Gnaden!“ „So!",
-      "english": "\"Dig up the potatoes, Your Grace!\" \"Alright!\""
+      "german": "Marianne!« sagte die Stimme, »hole mir gleich meine Handschuhe!« dann kam ein Trappeln von kleinen Füßen die Treppe herauf.",
+      "english": "Mary Ann!\" said the voice, \"fetch me my gloves at once!\" then came a pattering of little feet up the stairs."
     },
     {
       "id": 48,
-      "german": "Buddelst Erdäpfel aus!“ sagte das Kaninchen ärgerlich.",
-      "english": "\"Dig up the potatoes!\" said the rabbit angrily."
+      "german": "Alice wußte, daß es das Kaninchen war, das sie suchte, und sie zitterte so sehr, daß sie das ganze Haus erschütterte; sie hatte ganz vergessen, daß sie jetzt wohl tausend Mal so groß wie das Kaninchen war und keine Ursache hatte, sich vor ihm zu fürchten.",
+      "english": "Alice knew that it was the Rabbit looking for her, and she trembled so much that she shook the whole house; she had quite forgotten that she was now probably a thousand times as big as the Rabbit and had no reason to be afraid of it."
     },
     {
       "id": 49,
-      "german": "„Hierher!",
-      "english": "\"Over here!\""
+      "german": "Jetzt kam das Kaninchen an die Thür und wollte sie aufmachen; da aber die Thür nach innen aufging und Alice's Ellbogen fest dagegen gestemmt war, so war es ein vergeblicher Versuch.",
+      "english": "Now the Rabbit came to the door and tried to open it; but as the door opened inwards and Alice's elbow was braced firmly against it, the attempt was in vain."
     },
     {
       "id": 50,
-      "german": "Komm und hilf mir hier heraus!“ (Neuerliches Klirren von Glas.) „Jetzt sag' mir mal, Pat, was ist das da in dem Fenster?“ „Klar, is'n Arm, Euer Gnaden!“ (Er sprach es wie „Aam“ aus.) „Ein Arm, du Esel!",
-      "english": "\"Come and help me out of here!\" (Another crash of glass.) \"Now tell me, Pat, what is that in the window?\" \"Of course, it's an arm, Your Grace!\" (He pronounced it like \"Aam.\") \"An arm, you fool!"
+      "german": "Alice hörte, wie es zu sich selbst sprach: »dann werde ich herum gehen und zum Fenster hineinsteigen.«",
+      "english": "Alice heard it say to itself: \"Then I will go round and climb in at the window.\""
     },
     {
       "id": 51,
-      "german": "Wo gibt's denn einen von dieser Größe?",
-      "english": "Where would you find one that size?"
+      "german": "»Das wirst du nicht thun,« dachte Alice, und nachdem sie gewartet hatte, bis sie das Kaninchen dicht unter dem Fenster zu hören glaubte, streckte sie mit einem Male ihre Hand aus und griff in die Luft.",
+      "english": "\"That you will not,\" thought Alice, and after she had waited until she thought she heard the Rabbit just under the window, she suddenly stretched out her hand and made a grab in the air."
     },
     {
       "id": 52,
-      "german": "Er füllt ja das ganze Fenster aus!“ „Klar, macht er, Euer Gnaden, aber ein Arm ist es trotzdem.“ „Na, auf jeden Fall hat er da nichts zu suchen.",
-      "english": "It fills the whole window!\" \"Of course it does, Your Grace, but it's still an arm.\" \"Well, in any case, it has no business being there."
+      "german": "Sie faßte zwar nichts, hörte aber einen schwachen Schrei und einen Fall, dann das Geklirr von zerbrochenem Glase, woraus sie schloß, daß es wahrscheinlich in ein Gurkenbeet gefallen sei, oder etwas dergleichen.",
+      "english": "She did not catch anything, but she heard a faint shriek and a fall, then the crash of broken glass, from which she concluded that it had probably fallen into a cucumber frame, or something of the sort."
     },
     {
       "id": 53,
-      "german": "Geh' und schaff' ihn weg!“ Darauf war es lange Zeit still, und Alice konnte nur hin und wieder Flüstern hören, etwa „Klar gefällt's mir nicht, Euer Gnaden, ganz und gar nicht, ganz und gar nicht!“ – „Tu, was ich dir sage, du Feigling!“ und schließlich streckte sie wieder die Hand aus und griff erneut in die Luft.",
-      "english": "Go and get rid of it!\" After that, there was a long silence, and Alice could only hear whispers now and then, like \"Of course I don't like it, Your Grace, not at all, not at all!\" – \"Do what I say, you coward!\" and finally she stretched out her hand again and reached into the air."
+      "german": "Demnächst kam eine ärgerliche Stimme – die des Kaninchens – »Pat!",
+      "english": "Next came an angry voice – the Rabbit's – \"Pat!"
     },
     {
       "id": 54,
-      "german": "Diesmal gab es zwei kleine Schreie und weiteres Klirren von zerbrochenem Glas „Was für eine Menge Gurkenbeete muß es hier geben!“ dachte Alice.",
-      "english": "This time there were two small screams and more crashing of broken glass. \"What a lot of cucumber beds there must be here!\" thought Alice."
+      "german": "Pat! wo bist du?« und dann eine Stimme, die sie noch nicht gehört hatte: »Wo soll ich sind? ich bin hier! grabe Aepfel aus, Euer Jnaden!«",
+      "english": "Pat! where are you?\" and then a voice that she had not heard before: \"Where should I be? here I am! digging up apples, yer honour!\""
     },
     {
       "id": 55,
-      "german": "„Ich bin gespannt, was sie als Nächstes tun werden!",
-      "english": "\"I wonder what they will do next!"
+      "german": "»Aepfel ausgraben? so!« sagte das Kaninchen ärgerlich.",
+      "english": "\"Digging up apples? indeed!\" said the Rabbit angrily."
     },
     {
       "id": 56,
-      "german": "Wenn sie mich aus dem Fens- ter zerren wollen, so wünschte ich nur, sie könnten es!",
-      "english": "If they want to drag me out of the window, I only wish they could!"
+      "german": "»Hier! komm und hilf mir heraus!«",
+      "english": "\"Here! come and help me out!\""
     },
     {
       "id": 57,
-      "german": "Ich will auf keinen Fall hier noch länger drin bleiben!“ Sie wartete eine Zeitlang, ohne noch etwas zu hören; endlich vernahm sie das Rumpeln kleiner Karrenräder und das Geräusch vieler Stimmen, die alle durcheinander sprachen; sie konnte folgende Worte ausmachen: „Wo ist die andere Leiter?",
-      "english": "I definitely do not want to stay in here any longer!\" She waited for a while, without hearing anything more; finally, she heard the rumbling of small cart wheels and the sound of many voices all talking at once; she could make out the following words: \"Where is the other ladder?"
+      "german": "(Noch mehr Geklirr von Glasscherben.)",
+      "english": "(More crashing of broken glass.)"
     },
     {
       "id": 58,
-      "german": "– Wieso, ich sollte bloß eine bringen, Bill hat die andere – Bill, bring sie her, mein Junge!",
-      "english": "– Why, I was only supposed to bring one, Bill has the other – Bill, bring it here, my boy!"
+      "german": "»Nun sage mir, Pat, was ist das da oben im Fenster?«",
+      "english": "\"Now tell me, Pat, what is that up there in the window?\""
     },
     {
       "id": 59,
-      "german": "– Hier, stell sie an dieser Ecke auf – Nein, binde sie erst zusammen – sie sind ja um die Hälfte zu kurz – Ach was, sie sind lang genug.",
-      "english": "– Here, set it up in this corner – No, tie them together first – they are half a length too short – Oh, come on, they are long enough."
+      "german": "»Wat soll's sind? 's is en Arm, Euer Jnaden!«",
+      "english": "\"What should it be? It's an arm, yer honour!\""
     },
     {
       "id": 60,
-      "german": "Stell dich nicht so an – Hier, Bill!",
-      "english": "Don't be so fussy – Here, Bill!"
+      "german": "(Er sprach es »Arrum« aus.)",
+      "english": "(He pronounced it \"arrum\".)"
     },
     {
       "id": 61,
-      "german": "Fang das Seil auf – Ob das Dach aushält?",
-      "english": "Catch the rope – Will the roof hold?"
+      "german": "»Ein Arm, du Esel!",
+      "english": "\"An arm, you donkey!"
     },
     {
       "id": 62,
-      "german": "– Paß auf den losen Ziegel auf – Vorsicht, er kommt herunter!",
-      "english": "– Watch out for the loose brick – Careful, it's coming down!"
+      "german": "Wer hat je einen so großen Arm gesehen? er nimmt ja das ganze Fenster ein!«",
+      "english": "Who ever saw such a big arm? why, it fills the whole window!\""
     },
     {
       "id": 63,
-      "german": "Köpfe weg!“ (ein lauter Krach) – „So, wer war das?",
-      "english": "\"Heads away!\" (a loud crash) – \"So, who was that?"
+      "german": "»Zu dienen, des thut er, Euer Jnaden; aber en Arm is es, und en Arm bleebt es.«",
+      "english": "\"Sure, it does, yer honour; but an arm it is, and an arm it stays.\""
     },
     {
       "id": 64,
-      "german": "– Bill, nehme ich an – Wer klettert denn den Schornstein hinunter?",
-      "english": "– Bill, I assume – Who is climbing down the chimney?"
+      "german": "»Jedenfalls hat er da nichts zu suchen: geh' und schaffe ihn fort!«",
+      "english": "\"In any case it has no business there: go and take it away!\""
     },
     {
       "id": 65,
-      "german": "– Nein, ich doch nicht!",
-      "english": "– No, not me!"
+      "german": "Darauf folgte eine lange Pause, während welcher Alice sie nur einzelne Worte flüstern hörte, wie: »Zu dienen, des scheint mer nich, Euer Jnaden, jar nich, jar nich!«",
+      "english": "Then followed a long pause, during which Alice only heard them whisper a word now and then, such as: \"Sure, I don't like the look of it, yer honour, at all, at all!\""
     },
     {
       "id": 66,
-      "german": "Mach du's doch!",
-      "english": "You do it!"
+      "german": "»Thu', was ich dir sage, feige Memme!« zuletzt streckte sie die Hand wieder aus und that einen Griff in die Luft.",
+      "english": "\"Do what I tell you, you miserable coward!\" at last she stretched out her hand again and made a grab in the air."
     },
     {
       "id": 67,
-      "german": "– Ich denke nicht daran!",
-      "english": "– I'm not thinking about it!"
+      "german": "Diesmal hörte sie ein leises Wimmern und noch mehr Geklirr von Glasscherben.",
+      "english": "This time she heard a soft whimpering and even more crashing of broken glass."
     },
     {
       "id": 68,
-      "german": "– Bill soll runterklettern – He, Bill!",
-      "english": "– Bill should climb down – Hey, Bill!"
+      "german": "»Wie viel Gurkenbeete da sein müssen!« dachte Alice.",
+      "english": "\"What a lot of cucumber frames there must be!\" thought Alice."
     },
     {
       "id": 69,
-      "german": "Der Herr sagt, du sollst durch den Schornstein hinunterklettern!“ „Aha!",
-      "english": "The gentleman says you should climb down the chimney!\" \"Aha!"
+      "german": "»Mich soll doch wundern, was sie nun thun werden!",
+      "english": "\"I wonder what they will do now!"
     },
     {
       "id": 70,
-      "german": "Also Bill soll den Schornstein hinunterklettern, ja?“ sagte sich Alice.",
-      "english": "So Bill is supposed to climb down the chimney, right?\" Alice said to herself."
+      "german": "Mich zum Fenster hinaus ziehen? ja, wenn sie das nur könnten!",
+      "english": "Pull me out of the window? well, if only they could!"
     },
     {
       "id": 71,
-      "german": "„Alles scheinen sie Bill auf- zuhalsen!",
-      "english": "\"They seem to be piling everything onto Bill!"
+      "german": "Ich bliebe wahrlich nicht gern länger hier!«",
+      "english": "I certainly would not like to stay here any longer!\""
     },
     {
       "id": 72,
-      "german": "Ich möchte auf keinen Fall an Bills Stelle sein!",
-      "english": "I definitely wouldn't want to be in Bill's place!"
+      "german": "Sie wartete eine Zeit lang, ohne etwas zu hören; endlich kam ein Rollen von kleinen Leiterwagen, und ein Lärm von einer Menge Stimmen, alle durcheinander; sie verstand die Worte: »Wo ist die andere Leiter? – Ich sollte ja nur eine bringen; Wabbel hat die andere – Wabbel, bringe sie her, Junge! – Lehnt sie hier gegen diese Ecke – Nein, sie müssen erst zusammengebunden werden – sie reichen nicht halb hinauf – Ach, was werden sie nicht reichen: seid nicht so umständlich – Hier, Wabbel! fange den Strick – Wird das Dach auch tragen? – Nimm dich mit dem losen Schiefer in Acht – oh, da fällt er!",
+      "english": "She waited for a time without hearing anything; at last came a rolling of little handcarts, and the noise of a great many voices, all talking at once; she made out the words: \"Where is the other ladder? – I was only supposed to bring one; Bill has the other – Bill, bring it here, boy! – Lean them here against this corner – No, they must be tied together first – they do not reach halfway up – Oh, of course they will reach: do not be so fussy – Here, Bill! catch the rope – Will the roof bear it? – Mind that loose slate – oh, there it falls!"
     },
     {
       "id": 73,
-      "german": "Dieser Kamin ist zwar eng, aber ich glaube, einen kleinen Tritt kann ich ihm geben!“ Sie zog ihren Fuß im Schornstein so weit herunter, wie sie konnte, und wartete, bis sie ein kleines Tier (sie konnte nicht ausmachen, von welcher Art es war) dicht über sich klettern und kratzen hörte; dann, während sie sich sagte: „Soviel für Bill!“ gab sie ihm einen scharfen Tritt und wartete ab, was weiter geschehen würde.",
-      "english": "This chimney is narrow, but I think I can give him a little kick!\" She pulled her foot down the chimney as far as she could and waited until she heard a small animal (she couldn't tell what kind it was) climbing and scratching just above her; then, while saying to herself, \"So much for Bill!\" she gave him a sharp kick and waited to see what would happen next."
+      "german": "Köpfe weg!« (ein lautes Krachen) – »Wessen Schuld war das? – Wabbel's, glaube ich – Wer soll in den Schornstein steigen? – Ich nicht, so viel weiß ich!",
+      "english": "Heads out of the way!\" (a loud crash) – \"Whose fault was that? – Bill's, I think – Who is to climb into the chimney? – Not me, I know that much!"
     },
     {
       "id": 74,
-      "german": "Das erste, was sie hörte, war der gemeinsame Ausruf aller: „Da fliegt Bill!“, dann die Stimme des Kaninchens: „Fangt ihn auf, ihr da bei der Hecke!“, dann Stille, und dann erneutes Stimmengewirr: „Halt' seinen Kopf hoch – jetzt Weinbrand – laß ihn sich nicht verschlucken – Wie war's, alter Junge?",
-      "english": "The first thing she heard was the collective shout of everyone: \"There goes Bill!\", then the voice of the rabbit: \"Catch him, you there by the hedge!\", then silence, and then renewed chatter: \"Hold his head up – now brandy – don't let him choke – How was it, old boy?"
+      "german": "Ihr aber doch, nicht wahr? – Nicht ich, meiner Treu! – Wabbel kann hineinsteigen – Hier, Wabbel! der Herr sagt, du sollst in den Schornstein steigen!«",
+      "english": "But you will, won't you? – Not I, upon my word! – Bill can climb in – Here, Bill! the master says you are to climb into the chimney!\""
     },
     {
       "id": 75,
-      "german": "Was ist mit dir passiert?",
-      "english": "What happened to you?"
+      "german": "»So, also Wabbel soll durch den Schornstein hereinkommen, wirklich?« sagte Alice zu sich selbst.",
+      "english": "\"So Bill is to come in through the chimney, is he?\" said Alice to herself."
     },
     {
       "id": 76,
-      "german": "Du mußt uns alles erzählen!“ Zuletzt kam eine kleine, schwache, quiekende Stimme.",
-      "english": "\"You have to tell us everything!\" Finally, a small, weak, squeaky voice came."
+      "german": "»Sie scheinen mir Alles auf Wabbel zu schieben: ich möchte um Alles nicht an Wabbel's Stelle sein; der Kamin ist freilich eng, aber etwas werde ich doch wohl mit dem Fuße ausschlagen können!«",
+      "english": "\"They seem to put everything on Bill: I would not be in Bill's place for anything; the fireplace is narrow, to be sure, but I think I shall be able to kick out a little with my foot!\""
     },
     {
       "id": 77,
-      "german": "(„Das ist Bill!“ dachte Alice.) „Ja, ich weiß nicht – genug, danke; mir geht's schon besser – aber ich bin noch viel zu durcheinander, um euch zu berichten – ich weiß nur, irgend etwas geht auf mich los wie'n Springteufel und ich zisch ab wie 'ne Rakete!“ „So war's, alter Junge!“ sagten die anderen.",
-      "english": "(\"That's Bill!\" thought Alice.) \"Yes, I don't know – enough, thanks; I'm feeling better – but I'm still too confused to report to you – I only know that something is coming at me like a spring devil and I'm zooming off like a rocket!\" \"That's how it was, old boy!\" the others said."
+      "german": "Sie zog ihren Fuß so weit herunter, wie sie konnte, und wartete, bis sie ein kleines Thier (sie konnte nicht rathen, was für eine Art es sei) in dem Schornstein kratzen und klettern hörte; als es dicht über ihr war, sprach sie bei sich: »Dies ist Wabbel,« gab einen kräftigen Stoß in die Höhe, und wartete dann der Dinge, die da kommen würden.",
+      "english": "She drew her foot as far down as she could, and waited until she heard a little animal (she could not guess what kind it was) scratching and climbing in the chimney; when it was close above her, she said to herself: \"This is Bill,\" gave a powerful kick upwards, and then waited for what was to come."
     },
     {
       "id": 78,
-      "german": "„Wir müssen das Haus niederbrennen!“ sagte die Stimme des Kaninchens, und Alice rief, so laut sie konnte: „Wenn ihr das macht, hetze ich Dinah auf euch!“ Sofort herrschte Totenstille, und Alice dachte sich: „Was werden sie jetzt wohl machen!",
-      "english": "\"We have to burn the house down!\" said the rabbit's voice, and Alice shouted as loud as she could: \"If you do that, I'll set Dinah on you!\" Immediately there was dead silence, and Alice thought to herself: \"What will they do now!\""
+      "german": "Zuerst hörte sie einen allgemeinen Chor: »Da fliegt Wabbel!« dann die Stimme des Kaninchens allein: – »Fangt ihn auf, ihr da bei der Hecke!« darauf Stillschweigen, dann wieder verworrene Stimmen: – »Haltet ihm den Kopf – etwas Branntwein – Ersticke ihn doch nicht – Wie geht's, alter Kerl?",
+      "english": "First she heard a general chorus: \"There goes Bill!\" then the Rabbit's voice alone: – \"Catch him, you there by the hedge!\" then silence, then confused voices again: – \"Hold his head – some brandy – Do not choke him – How are you, old fellow?"
     },
     {
       "id": 79,
-      "german": "Wenn sie nur ein bißchen Verstand hätten, würden sie das Dach abnehmen.“ Nach ein paar Minuten begannen sie wieder herumzulau- fen, und Alice hörte das Kaninchen sagen: „Für den Anfang wird ein Schub- karren voll reichen.",
-      "english": "If they only had a little sense, they would take the roof off.\" After a few minutes, they began to run around again, and Alice heard the rabbit say: \"For a start, a wheelbarrow full will be enough.\""
+      "german": "Was ist dir denn geschehen? erzähle uns Alles!«",
+      "english": "What happened to you? tell us everything!\""
     },
     {
       "id": 80,
-      "german": "„Ein Schubkarren voll was?“ dachte Alice.",
-      "english": "\"A wheelbarrow full of what?\" thought Alice."
+      "german": "Zuletzt kam eine kleine schwache, quiekende Stimme (»das ist Wabbel,« dachte Alice): »Ich weiß es ja selbst nicht – Keinen mehr, danke!",
+      "english": "Last came a weak, squeaky little voice (\"that is Bill,\" thought Alice): \"I do not know myself – No more, thank you!"
     },
     {
       "id": 81,
-      "german": "Aber sie brauchte nicht lange zu raten, denn im nächsten Moment klapperte ein Hagel von kleinen Kieseln zum Fenster herein, und einige davon trafen sie im Gesicht.",
-      "english": "But she didn't have to guess for long, because in the next moment a hail of small pebbles clattered through the window, and some of them hit her in the face."
+      "german": "Ich bin schon viel besser – aber ich bin viel zu aufgeregt, um euch zu erzählen – Ich weiß nur, da kommt ein Ding in die Höhe, wie'n Dosen-Stehauf, und auf fliege ich wie 'ne Rackete!«",
+      "english": "I am much better already – but I am far too excited to tell you – All I know is, a thing comes up like a jack-in-the-box, and up I fly like a rocket!\""
     },
     {
       "id": 82,
-      "german": "„Dem werde ich ein Ende machen,“ sagte sie sich und rief laut: „Macht das lieber nicht noch einmal!“, was erneut Totenstille zur Folge hatte.",
-      "english": "\"I'll put an end to this,\" she said to herself and shouted loudly: \"You'd better not do that again!\", which resulted in dead silence once more."
+      "german": "»Ja, das hast du gethan, alter Kerl!« sagten die Andern.",
+      "english": "\"Yes, so you did, old fellow!\" said the others."
     },
     {
       "id": 83,
-      "german": "Überrascht bemerkte Alice, daß sich alle die Kiesel in Kekse verwandelten, sobald sie auf dem Boden lagen, und ihr kam eine Erleuchtung.",
-      "english": "To her surprise, Alice noticed that all the pebbles turned into cookies as soon as they hit the ground, and she had an epiphany."
+      "german": "»Wir müssen das Haus niederbrennen!« rief das Kaninchen; da schrie Alice so laut sie konnte: »Wenn ihr das thut, werde ich Dinah über euch schicken!«",
+      "english": "\"We must burn the house down!\" cried the Rabbit; then Alice shouted as loud as she could: \"If you do that, I will set Dinah on you!\""
     },
     {
       "id": 84,
-      "german": "„Wenn ich einen von diesen Keksen esse,“ dachte sie, „wird sich bestimmt meine Größe verändern, und da ich unmöglich größer werden kann, muß ich vermutlich kleiner werden.“ So aß sie einen der Kekse und war entzückt zu spüren, daß sie unverzüglich einzuschrumpfen begann.",
-      "english": "\"If I eat one of these cookies,\" she thought, \"my size will definitely change, and since I can't possibly get bigger, I must be getting smaller.\" So she ate one of the cookies and was delighted to feel that she immediately began to shrink."
+      "german": "Sogleich entstand tiefes Schweigen, und Alice dachte bei sich: »Was sie wohl jetzt thun werden?",
+      "english": "At once there was a deep silence, and Alice thought to herself: \"I wonder what they will do now?"
     },
     {
       "id": 85,
-      "german": "Als sie klein genug war, um durch die Tür gehen zu können, rannte sie aus dem Haus und sah draußen eine Men- ge kleiner Tiere warten.",
-      "english": "When she was small enough to go through the door, she ran out of the house and saw a crowd of small animals waiting outside."
+      "german": "Wenn sie Menschenverstand hätten, würden sie das Dach abreißen.«",
+      "english": "If they had any sense, they would take the roof off.\""
     },
     {
       "id": 86,
-      "german": "Bill, die arme kleine Eidechse, stand in der Mitte, gestützt von zwei Meerschwein- chen, die ihm etwas aus einer Flasche einflößten.",
-      "english": "Bill, the poor little lizard, was standing in the middle, supported by two guinea pigs who were pouring something from a bottle into him."
+      "german": "Nach einer oder zwei Minuten fingen sie wieder an sich zu rühren, und Alice hörte das Kaninchen sagen: »Eine Karre voll ist vor der Hand genug.«",
+      "english": "After a minute or two they began to stir again, and Alice heard the Rabbit say: \"One cartload is enough for the moment.\""
     },
     {
       "id": 87,
-      "german": "In dem Moment, in dem Alice erschien, stürzten alle auf sie zu, aber sie rannte weg, so schnell sie konnte, und fand sich bald sicher in einem dichten Wald wieder.",
-      "english": "The moment Alice appeared, they all rushed towards her, but she ran away as fast as she could and soon found herself safely in a dense forest."
+      "german": "»Eine Karre voll was?« dachte Alice; doch blieb sie nicht lange im Zweifel, denn den nächsten Augenblick kam ein Schauer von kleinen Kieseln zum Fenster herein geflogen, von denen ein Paar sie gerade in's Gesicht trafen.",
+      "english": "\"A cartload of what?\" thought Alice; but she was not left in doubt for long, for the next moment a shower of little pebbles came flying in at the window, and a few of them hit her right in the face."
     },
     {
       "id": 88,
-      "german": "„Das erste, was ich zu tun habe,“ sagte sich Alice, als sie in dem Wald umherwanderte, „ist meine richtige Größe wiederzuerlangen; und das zweite ist, den Weg in den prächtigen Garten zu finden.",
-      "english": "\"The first thing I have to do,\" Alice said to herself as she wandered through the forest, \"is to regain my proper size; and the second is to find the way to the magnificent garden."
+      "german": "»Dem will ich ein Ende machen,« sagte sie bei sich und schrie hinaus: »Das laßt mir gefälligst bleiben!« worauf wieder tiefe Stille erfolgte.",
+      "english": "\"I will put a stop to this,\" she said to herself and shouted out: \"Kindly leave that alone!\" whereupon there was deep silence again."
     },
     {
       "id": 89,
-      "german": "Ich glaube, das ist der beste Plan.“ Das klang zweifellos nach einem exzellenten und sauber und einfach angeordneten Plan; die einzige Schwie- rigkeit war, daß sie nicht die geringste Idee hatte, wie sie ihn in die Tat umsetzen sollte; und während sie ängstlich zwischen den Bäumen hindurchspähte, ließ ein kleines scharfes Bellen gerade über ihrem Kopf sie rasch hochblicken.",
-      "english": "I think that's the best plan.\" That certainly sounded like an excellent and neatly and simply arranged plan; the only difficulty was that she had not the slightest idea how to put it into action; and while she anxiously peered between the trees, a small sharp bark just above her head made her look up quickly."
+      "german": "Alice bemerkte mit einigem Erstaunen, daß die Kiesel sich alle in kleine Kuchen verwandelten, als sie auf dem Boden lagen, und dies brachte sie auf einen glänzenden Gedanken.",
+      "english": "Alice noticed with some astonishment that the pebbles all turned into little cakes as they lay on the floor, and this gave her a brilliant idea."
     },
     {
       "id": 90,
-      "german": "Ein ungeheurer junger Hund sah mit großen runden Augen auf sie herab, streckte sanft seine Pfote aus und versuchte, sie zu berühren.",
-      "english": "A huge young dog looked down at her with big round eyes, gently extended its paw, and tried to touch her."
+      "german": "»Wenn ich einen von diesen Kuchen esse,« dachte sie, »wird es gewiß meine Größe verändern; und da ich unmöglich noch mehr wachsen kann, so wird es mich wohl kleiner machen, vermuthe ich.«",
+      "english": "\"If I eat one of these cakes,\" she thought, \"it is sure to change my size; and as I cannot possibly grow any more, I suppose it will make me smaller.\""
     },
     {
       "id": 91,
-      "german": "„Armes kleines Ding!“ sagte Alice in schmeichelndem Ton und versuchte eifrig, ihm zu pfeifen, aber die ganze Zeit über war sie schrecklich verängstigt bei dem Gedanken, daß er hungrig sein könnte und sie in diesem Fall sehr wahrscheinlich auffräße, trotz all ihrem Schmeicheln.",
-      "english": "\"Poor little thing!\" said Alice in a flattering tone, and she eagerly tried to whistle to it, but all the while she was terribly frightened at the thought that it might be hungry and would very likely eat her in that case, despite all her flattery."
+      "german": "Sie schluckte demnach einen kleinen Kuchen herunter, und merkte zu ihrem Entzücken, daß sie sogleich abnahm.",
+      "english": "So she swallowed a little cake and noticed to her delight that she began to shrink at once."
     },
     {
       "id": 92,
-      "german": "Sie wußte kaum, was sie tat, als sie einen kleinen Stock aufhob und ihn dem jungen Hund hinhielt: daraufhin sprang er, kläffend vor Freude, mit allen Vieren zugleich in die Luft, stürzte sich auf den Stock und tat, als wolle er ihn packen; Alice wich hinter eine große Distel aus, um nicht überrannt zu werden, und sowie sie auf der anderen Seite wieder hervorkam, stürzte sich das Hündchen abermals auf den Stock und purzelte in der Eile, es zu haschen, kopfüber; darauf lief Alice, der es wie ein Spiel mit einem Karrengaul vorkam und die jeden Augenblick erwartete, zu Boden getrampelt zu werden, wieder um die Distel herum; und der junge Hund machte eine Reihe kurzer Vorstöße gegen den Stock, indem er jedesmal, immerfort heiser bellend, ein sehr kurzes Stück nach vorn rannte und ein langes Stück nach hinten, bis er sich schließlich ein gutes Ende entfernt hinsetzte, wobei er, die großen Augen halb geschlossen, japste und die Zunge heraushängen ließ.",
-      "english": "She hardly knew what she was doing when she picked up a small stick and held it out to the young dog: whereupon it jumped into the air, barking with joy, with all four paws at once, pounced on the stick, and pretended to want to grab it; Alice stepped behind a large thistle to avoid being trampled, and as soon as she came out on the other side, the puppy again pounced on the stick and tumbled head over heels in its haste to catch it; then Alice, who thought it was like a game with a cart horse and expected to be trampled to the ground at any moment, ran around the thistle again; and the young dog made a series of short advances towards the stick, each time running a very short distance forward while barking hoarsely, and a long distance backward, until he finally sat down a good way off, panting with his big eyes half-closed and his tongue hanging out."
+      "german": "Sobald sie klein genug war, um durch die Thür zu gehen, rannte sie zum Hause hinaus, und fand einen förmlichen Auflauf von kleinen Thieren und Vögeln davor.",
+      "english": "As soon as she was small enough to go through the door, she ran out of the house and found a whole crowd of little animals and birds outside."
     },
     {
       "id": 93,
-      "german": "Das schien Alice eine gute Gelegenheit zu entkommen; sofort machte sie sich davon und rannte, bis sie ganz müde und außer Atem war und das Gebell des jungen Hundes nur noch schwach in der Ferne hörte.",
-      "english": "That seemed to Alice a good opportunity to escape; she immediately made off and ran until she was quite tired and out of breath, hearing the barking of the young dog only faintly in the distance."
+      "german": "Die arme kleine Eidechse, Wabbel, war in der Mitte, von zwei Meerschweinchen unterstützt, die ihm etwas aus einer Flasche gaben.",
+      "english": "The poor little lizard, Bill, was in the middle, held up by two guinea pigs who were giving him something out of a bottle."
     },
     {
       "id": 94,
-      "german": "„Und was war es doch für ein liebes kleines Hündchen!“ sagte Alice, als sie an einer Butterblume lehnte, um sich auszuruhen, und sich mit einem der Blätter fächelte.",
-      "english": "\"And what a lovely little puppy it was!\" said Alice as she leaned against a buttercup to rest and fanned herself with one of the leaves."
+      "german": "Es war ein allgemeiner Sturm auf Alice, sobald sie sich zeigte; sie lief aber so schnell sie konnte davon, und kam sicher in ein dichtes Gebüsch.",
+      "english": "They all rushed at Alice as soon as she appeared; but she ran away as fast as she could and got safely into a thick bush."
     },
     {
       "id": 95,
-      "german": "„Ich hätte ihm sehr gern Kunststücke beigebracht, wenn – wenn ich die richtige Größe dafür gehabt hätte!",
-      "english": "\"I would have liked to teach it tricks if - if I had the right size for it!"
+      "german": "»Das Nöthigste, was ich nun zu thun habe,« sprach Alice bei sich, wie sie in dem Wäldchen umher wanderte, »ist, meine richtige Größe zu erlangen; und das Zweite, den Weg zu dem wunderhübschen Garten zu finden.",
+      "english": "\"The most necessary thing I have to do now,\" said Alice to herself as she wandered about in the little wood, \"is to get back to my right size; and the second is to find the way to that lovely garden."
     },
     {
       "id": 96,
-      "german": "Oje!",
-      "english": "Oh dear!"
+      "german": "Ja, das wird der beste Plan sein.«",
+      "english": "Yes, that will be the best plan.\""
     },
     {
       "id": 97,
-      "german": "Beinahe hätte ich vergessen, daß ich wieder größer werden muß!",
-      "english": "I almost forgot that I have to grow larger again!"
+      "german": "Es klang freilich wie ein vortrefflicher Plan, und recht nett und einfach ausgedacht; die einzige Schwierigkeit war, daß sie nicht den geringsten Begriff hatte, wie sie ihn ausführen sollte; und während sie so ängstlich zwischen den Bäumen umherguckte, hörte sie plötzlich ein scharfes feines Bellen gerade über ihrem Kopfe und sah eilig auf.",
+      "english": "It certainly sounded like an excellent plan, and quite neatly and simply thought out; the only difficulty was that she had not the slightest idea how to carry it out; and while she was peering anxiously about among the trees, she suddenly heard a sharp little bark just above her head and quickly looked up."
     },
     {
       "id": 98,
-      "german": "Doch halt – wie macht man es?",
-      "english": "But wait - how does one do it?"
+      "german": "Ein ungeheuer großer junger Hund sah mit seinen hervorstehenden runden Augen auf sie herab und machte einen schwachen Versuch, eine Pfote auszustrecken und sie zu berühren.",
+      "english": "An enormous puppy was looking down at her with its round, bulging eyes and was making a feeble attempt to stretch out a paw and touch her."
     },
     {
       "id": 99,
-      "german": "Vermutlich muß ich irgend etwas essen oder trinken; aber die große Frage ist: was?“ Die große Frage war zweifellos: was?",
-      "english": "I suppose I must eat or drink something; but the big question is: what?\" The big question was undoubtedly: what?"
+      "german": "»Armes kleines Ding!« sagte Alice in liebkosendem Tone, und sie gab sich alle Mühe, ihm zu pfeifen; dabei hatte sie aber große Angst, ob er auch nicht hungrig wäre, denn dann würde er sie wahrscheinlich auffressen trotz allen Liebkosungen.",
+      "english": "\"Poor little thing!\" said Alice in a coaxing tone, and she tried hard to whistle to it; but at the same time she was very afraid that it might be hungry, for then it would probably eat her up in spite of all her coaxing."
     },
     {
       "id": 100,
-      "german": "Alice blickte ringsumher auf die Blumen und Grashalme, aber sie konnte nichts sehen, was unter diesen Umständen wie das Richtige zum Essen oder Trinken aussah.",
-      "english": "Alice looked around at the flowers and blades of grass, but she could see nothing that looked like the right thing to eat or drink under the circumstances."
+      "german": "Ohne recht zu wissen was sie that, nahm sie ein Stäbchen auf und hielt es ihm hin; worauf das ungeschickte Thierchen mit allen vier Füßen zugleich in die Höhe sprang, vor Entzücken laut aufbellte, auf das Stäbchen losrannte und that, als wolle es es zerreißen; da wich Alice ihm aus hinter eine große Distel, um nicht zertreten zu werden; und so wie sie auf der andern Seite hervorkam, lief der junge Hund wieder auf das Stäbchen los und fiel kopfüber in seiner Eile, es zu fangen.",
+      "english": "Without really knowing what she was doing, she picked up a little stick and held it out to it; whereupon the clumsy little animal jumped into the air with all four feet at once, barked loudly with delight, ran at the stick and made as if to tear it to pieces; then Alice dodged behind a large thistle so as not to be trampled on; and as soon as she came out on the other side, the puppy ran at the stick again and fell head over heels in its hurry to catch it."
     },
     {
       "id": 101,
-      "german": "Neben ihr stand ein großer Pilz, ungefähr ebenso hoch wie sie, und als sie unter ihn, neben ihn und hinter ihn ge - schaut hatte, fiel ihr ein, sie könne ebensogut nachsehen, was obendrauf war Sie stellte sich auf die Zehenspitzen und spähte über den Rand des Pilzes, und ihre Augen trafen sich unmit- telbar mit denen einer großen blauen Raupe, die mit verschränkten Armen oben saß, still eine lange Wasser - pfeife schmauchte und nicht die geringste Notiz von ihr oder sonst irgend etwas nahm.",
-      "english": "Next to her stood a large mushroom, about as tall as she was, and when she had looked under it, beside it, and behind it, it occurred to her that she might as well look to see what was on top. She stood on tiptoe and peered over the edge of the mushroom, and her eyes met those of a large blue caterpillar sitting on top with its arms crossed, quietly smoking a long water pipe and taking no notice of her or anything else."
+      "german": "Alice, der es vorkam, als wenn Jemand mit einem Fuhrmannspferde Zeck spielt, und die jeden Augenblick fürchtete, unter seine Füße zu gerathen, lief wieder hinter die Distel; da machte der junge Hund eine Reihe von kurzen Anläufen auf das Stäbchen, wobei er jedes Mal ein klein wenig vorwärts und ein gutes Stück zurück rannte und sich heiser bellte, bis er sich zuletzt mit zum Munde heraushängender Zunge und halb geschlossenen Augen, ganz außer Athem hinsetzte.",
+      "english": "Alice, to whom it felt like someone playing tag with a carthorse, and who was afraid every moment of getting under its feet, ran behind the thistle again; then the puppy made a series of short runs at the stick, each time running a very little way forwards and a good way back and barking itself hoarse, until at last it sat down, quite out of breath, with its tongue hanging out of its mouth and its eyes half closed."
+    },
+    {
+      "id": 102,
+      "german": "Dies schien Alice eine gute Gelegenheit zu sein, fortzukommen; sie machte sich also gleich davon, und rannte bis sie ganz müde war und keine Luft mehr hatte, und bis das Bellen nur noch ganz schwach in der Ferne zu hören war.",
+      "english": "This seemed to Alice to be a good opportunity to get away; so she set off at once and ran until she was quite tired and out of breath, and until the barking could only be heard quite faintly in the distance."
+    },
+    {
+      "id": 103,
+      "german": "»Und doch war es ein lieber kleiner Hund!« sagte Alice, indem sie sich an eine Butterblume lehnte um auszuruhen, und sich mit einem der Blätter fächelte.",
+      "english": "\"And yet it was a dear little puppy!\" said Alice, leaning against a buttercup to rest and fanning herself with one of the leaves."
+    },
+    {
+      "id": 104,
+      "german": "»Ich hätte ihn gern Kunststücke gelehrt, wenn – wenn ich nur groß genug dazu gewesen wäre!",
+      "english": "\"I should have liked to teach it tricks, if – if only I had been big enough for it!"
+    },
+    {
+      "id": 105,
+      "german": "O ja! das hätte ich beinah vergessen, ich muß ja machen, daß ich wieder wachse!",
+      "english": "Oh yes! I had almost forgotten, I must see to it that I grow again!"
+    },
+    {
+      "id": 106,
+      "german": "Laß sehen – wie fängt man es doch an?",
+      "english": "Let me see – how does one go about it?"
+    },
+    {
+      "id": 107,
+      "german": "Ich dächte, ich sollte irgend etwas essen oder trinken; aber die Frage ist, was?«",
+      "english": "I should think I ought to eat or drink something or other; but the question is, what?\""
+    },
+    {
+      "id": 108,
+      "german": "Das war in der That die Frage.",
+      "english": "That was indeed the question."
+    },
+    {
+      "id": 109,
+      "german": "Alice blickte um sich nach allen Blumen und Grashalmen; aber gar nichts sah aus, als ob es das Rechte sei, das sie unter den Umständen essen oder trinken müsse.",
+      "english": "Alice looked around her at all the flowers and blades of grass; but nothing at all looked as if it were the right thing for her to eat or drink under the circumstances."
+    },
+    {
+      "id": 110,
+      "german": "In der Nähe wuchs ein großer Pilz, ungefähr so hoch wie sie; nachdem sie ihn sich von unten, von beiden Seiten, rückwärts und vorwärts betrachtet hatte, kam es ihr in den Sinn zu sehen, was oben darauf sei.",
+      "english": "Near by grew a large mushroom, about as tall as she was; after she had looked at it from below, from both sides, from the back and from the front, it occurred to her to see what was on top of it."
+    },
+    {
+      "id": 111,
+      "german": "Sie stellte sich also auf die Fußspitzen und guckte über den Rand des Pilzes, und sogleich begegnete ihr Blick dem einer großen blauen Raupe, die mit kreuzweise gelegten Armen da saß und ruhig aus einer großen Huhka rauchte, ohne die geringste Notiz von ihr noch sonst irgend Etwas zu nehmen.",
+      "english": "So she stood on tiptoe and peeped over the edge of the mushroom, and at once her eyes met those of a large blue caterpillar, which was sitting there with folded arms, quietly smoking a large hookah, without taking the slightest notice of her or of anything else."
     }
   ],
   "bookId": "alice-im-wunderland",

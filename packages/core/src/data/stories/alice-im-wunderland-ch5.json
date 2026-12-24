@@ -1,390 +1,570 @@
 {
   "id": "alice-im-wunderland-ch5",
-  "titleGerman": "Guter Rat von einer Raupe",
-  "titleEnglish": "Advice from a Caterpillar",
+  "titleGerman": "Fünftes Kapitel.",
+  "titleEnglish": "Chapter Five.",
   "author": "Lewis Carroll",
-  "wordCount": 2059,
+  "wordCount": 2070,
   "difficulty": "B2",
   "sentences": [
     {
       "id": 1,
-      "german": "Die Raupe und Alice blickten einander eine Zeitlang schweigend an; schließlich nahm die Raupe die Wasser- pfeife aus dem Mund und sprach Alice mit matter, schläfriger Stimme an.",
-      "english": "Good Advice from a Caterpillar The caterpillar and Alice looked at each other silently for a while; finally, the caterpillar took the pipe out of its mouth and spoke to Alice in a dull, sleepy voice."
+      "german": "Guter Rath von einer Raupe.",
+      "english": "Good Advice from a Caterpillar."
     },
     {
       "id": 2,
-      "german": "„Wer bist denn du?“ sagte die Raupe.",
-      "english": "\"Who are you?\" said the caterpillar."
+      "german": "Die Raupe und Alice sahen sich eine Zeit lang schweigend an; endlich nahm die Raupe die Huhka aus dem Munde und redete sie mit schmachtender, langsamer Stimme an.",
+      "english": "The Caterpillar and Alice looked at each other for a while in silence; at last the Caterpillar took the hookah out of its mouth and spoke to her in a languid, slow voice."
     },
     {
       "id": 3,
-      "german": "Das war kein ermutigender Anfang für ein Gespräch.",
-      "english": "That was not an encouraging start to a conversation."
+      "german": "»Wer bist du?« fragte die Raupe.",
+      "english": "\"Who are you?\" asked the Caterpillar."
     },
     {
       "id": 4,
-      "german": "Alice erwiderte recht schüchtern: „Ich – ich weiß es gegenwärtig kaum, mein Herr – ich weiß zwar, wer ich war, als ich heute morgen aufgestanden bin, aber ich glaube, seitdem muß ich mehrmals verwandelt worden sein.“ „Was meinst du damit?“ sagte die Raupe streng.",
-      "english": "Alice replied quite shyly, \"I – I hardly know at the moment, my lord – I know who I was when I got up this morning, but I think I must have been changed several times since then.\" \"What do you mean by that?\" said the caterpillar sternly."
+      "german": "Das war kein sehr ermuthigender Anfang einer Unterhaltung.",
+      "english": "This was not a very encouraging start to a conversation."
     },
     {
       "id": 5,
-      "german": "„Erkläre das!“ „Ich fürchte, mein Herr, ich kann das nicht erklären,“ sagte Alice, „denn, sehen Sie, ich bin nicht ich.“ „Ich seh's nicht,“ sagte die Raupe.",
-      "english": "\"Explain that!\" \"I'm afraid, my lord, I can't explain it,\" said Alice, \"because, you see, I am not myself.\" \"I don't see it,\" said the caterpillar."
+      "german": "Alice antwortete, etwas befangen: »Ich – ich weiß nicht recht, diesen Augenblick – vielmehr ich weiß, wer ich heut früh war, als ich aufstand; aber ich glaube, ich muß seitdem ein paar Mal verwechselt worden sein.«",
+      "english": "Alice answered, a little shyly: \"I – I do not quite know, just at this moment – or rather, I know who I was this morning when I got up; but I think I must have been changed a few times since then.\""
     },
     {
       "id": 6,
-      "german": "„Ich kann es nicht klarer ausdrücken, fürchte ich,“ erwiderte Alice sehr höflich, „denn ich kann es ja selbst nicht begreifen, und so viele verschiedene Größen an einem Tag zu haben ist sehr verwirrend.“ „Ist es nicht,“ sagte die Raupe.",
-      "english": "\"I can't express it more clearly, I'm afraid,\" replied Alice very politely, \"because I can't understand it myself, and having so many different sizes in one day is very confusing.\" \"Is it not,\" said the caterpillar."
+      "german": "»Was meinst du damit?« sagte die Raupe strenge.",
+      "english": "\"What do you mean by that?\" said the Caterpillar sternly."
     },
     {
       "id": 7,
-      "german": "„Nun, vielleicht haben Sie es noch nicht so gespürt,“ sagte Alice, „aber wenn Sie zu einer Puppe geworden sind – das werden Sie nämlich eines Tages – und danach zu einem Schmetterling, da werden Sie sich, glaube ich, auch ein wenig seltsam fühlen, nicht wahr?“ „Kein bißchen,“ sagte die Raupe.",
-      "english": "\"Well, perhaps you haven't felt it that way yet,\" said Alice, \"but when you become a doll – you will one day – and then a butterfly, you will feel a bit strange, I believe, won't you?\" \"Not a bit,\" said the caterpillar."
+      "german": "»Erkläre dich deutlicher!«",
+      "english": "\"Explain yourself more clearly!\""
     },
     {
       "id": 8,
-      "german": "„Na ja, vielleicht mögen Ihre Gefühle anders sein,“ sagte Alice, „ich weiß nur, daß ich mich sehr seltsam fühlen würde.“ „Du!“ sagte die Raupe verächtlich.",
-      "english": "\"Well, perhaps your feelings may be different,\" said Alice, \"I only know that I would feel very strange.\" \"You!\" said the caterpillar disdainfully."
+      "german": "»Ich kann mich nicht deutlicher erklären, fürchte ich, Raupe,« sagte Alice, »weil ich nicht ich bin, sehen Sie wohl?«",
+      "english": "\"I am afraid I cannot explain myself more clearly, Caterpillar,\" said Alice, \"because I am not myself, you see?\""
     },
     {
       "id": 9,
-      "german": "„Wer bist denn du?“ Womit sie wieder beim Beginn des Gesprächs angelangt waren.",
-      "english": "\"Who are you?\" With that, they had returned to the beginning of the conversation."
+      "german": "»Ich sehe nicht wohl,« sagte die Raupe.",
+      "english": "\"I do not see,\" said the Caterpillar."
     },
     {
       "id": 10,
-      "german": "Alice war ein bißchen irritiert, weil die Rau- pe so besonders kurze Bemerkungen machte; sie nahm Haltung an und sagte gewichtig: „Ich glaube, Sie sollten mir zuerst sagen, wer Sie sind.“ „Warum?“ sagte die Raupe.",
-      "english": "Alice was a little irritated because the caterpillar made such particularly short remarks; she took a stance and said weightily, \"I believe you should tell me first who you are.\" \"Why?\" said the caterpillar."
+      "german": "»Ich kann es wirklich nicht besser ausdrücken,« erwiederte Alice sehr höflich, »denn ich kann es selbst nicht begreifen; und wenn man an einem Tage so oft klein und groß wird, wird man ganz verwirrt.«",
+      "english": "\"I really cannot put it any better,\" Alice replied very politely, \"for I cannot understand it myself; and when you become small and big so often in one day, you get quite confused.\""
     },
     {
       "id": 11,
-      "german": "Das war schon wieder eine verwirrende Frage; und da Alice kein vernünftiger Grund einfiel und die Raupe in einer sehr unerfreulichen Laune zu sein schien, wandte sie sich zum Gehen.",
-      "english": "That was yet another confusing question; and as Alice could not think of a reasonable reason and the caterpillar seemed to be in a very unpleasant mood, she turned to leave."
+      "german": "»Nein, das wird man nicht,« sagte die Raupe.",
+      "english": "\"No, you do not,\" said the Caterpillar."
     },
     {
       "id": 12,
-      "german": "„Komm zurück!“ rief die Raupe ihr hinterher.",
-      "english": "\"Come back!\" called the caterpillar after her."
+      "german": "»Vielleicht haben Sie es noch nicht versucht,« sagte Alice, »aber wenn Sie sich in eine Puppe verwandeln werden, das müssen Sie über kurz oder lang wie Sie wissen – und dann in einen Schmetterling, das wird sich doch komisch anfühlen, nicht wahr?«",
+      "english": "\"Perhaps you have not tried it yet,\" said Alice, \"but when you turn into a chrysalis, which you must do sooner or later, as you know – and then into a butterfly, that will feel strange, won't it?\""
     },
     {
       "id": 13,
-      "german": "„Ich habe etwas Wichtiges zu sagen!“ Das klang freilich vielversprechend.",
-      "english": "\"I have something important to say!\" That certainly sounded promising."
+      "german": "»Durchaus nicht,« sagte die Raupe.",
+      "english": "\"Not at all,\" said the Caterpillar."
     },
     {
       "id": 14,
-      "german": "Alice machte kehrt und kam wieder zurück.",
-      "english": "Alice turned around and came back."
+      "german": "»Sie fühlen wahrscheinlich anders darin,« sagte Alice; »so viel weiß ich, daß es mir sehr komisch sein würde.«",
+      "english": "\"You probably feel differently about it,\" said Alice; \"all I know is that it would feel very strange to me.\""
     },
     {
       "id": 15,
-      "german": "„Verlier nicht die Beherrschung!“ sagte die Raupe.",
-      "english": "\"Don't lose your temper!\" said the caterpillar."
+      "german": "»Dir!« sagte die Raupe verächtlich.",
+      "english": "\"To you!\" said the Caterpillar contemptuously."
     },
     {
       "id": 16,
-      "german": "„Ist das alles?“ sagte Alice und schluckte ihren Ärger hinunter, so gut sie konnte.",
-      "english": "\"Is that all?\" said Alice, swallowing her anger as best she could."
+      "german": "»Wer bist du denn?«",
+      "english": "\"Who are you, then?\""
     },
     {
       "id": 17,
-      "german": "„Nein,“ sagte die Raupe.",
-      "english": "\"No,\" said the caterpillar."
+      "german": "Was sie wieder auf den Anfang der Unterhaltung zurückbrachte.",
+      "english": "Which brought them back to the beginning of the conversation."
     },
     {
       "id": 18,
-      "german": "Da Alice nichts weiter zu tun hatte, dachte sie, sie könne ebensogut warten; vielleicht würde die Raupe ihr doch noch etwas Hörenswertes mitteilen.",
-      "english": "Since Alice had nothing else to do, she thought she might as well wait; perhaps the caterpillar would still share something worth listening to."
+      "german": "Alice war etwas ärgerlich, daß die Raupe so sehr kurz angebunden war; sie warf den Kopf in die Höhe und sprach sehr ernst: »Ich dächte, Sie sollten mir erst sagen, wer Sie sind?«",
+      "english": "Alice was a little annoyed that the Caterpillar was so very curt; she tossed her head and said very gravely: \"I should think you ought to tell me first who you are.\""
     },
     {
       "id": 19,
-      "german": "Diese paffte einige Minuten fort, ohne zu sprechen; aber schließ- lich faltete sie die Arme auseinander, nahm die Wasserpfeife aus dem Mund und sagte: „Also du glaubst, du seist verwandelt, ja?“ „Ich fürchte, ja, mein Herr,“ sagte Alice, „ich kann mich nicht so gut erinnern wie sonst – und ich behalte keine zehn Minuten die gleiche Größe!“ „Woran kannst du dich nicht erinnern?“ sagte die Raupe.",
-      "english": "It puffed away for several minutes without speaking; but finally, it unfolded its arms, took the water pipe out of its mouth, and said: \"So you believe you have been transformed, yes?\" -- \"I fear so, my lord,\" said Alice, \"I can't remember as well as I usually do – and I don't stay the same size for ten minutes!\" \"What can you not remember?\" said the caterpillar."
+      "german": "»Weshalb?« fragte die Raupe.",
+      "english": "\"Why?\" asked the Caterpillar."
     },
     {
       "id": 20,
-      "german": "„Nun, ich habe versucht, ,Wie sich das kleine Bienchen müht´ aufzusagen, aber es kam ganz anders heraus!“ erwiderte Alice betrübt.",
-      "english": "\"Well, I tried to recite 'How the little bee struggles,' but it came out completely different!\" replied Alice sadly."
+      "german": "Das war wieder eine schwierige Frage; und da sich Alice auf keinen guten Grund besinnen konnte und die Raupe sehr schlechter Laune zu sein schien, so ging sie ihrer Wege.",
+      "english": "That was another difficult question; and as Alice could not think of any good reason and the Caterpillar seemed to be in a very bad temper, she went on her way."
     },
     {
       "id": 21,
-      "german": "„Sag' auf ,Du bist alt, Vater William´,“ sagte die Raupe.",
-      "english": "\"Recite 'You are old, Father William,'\" said the caterpillar."
+      "german": "»Komm zurück!« rief ihr die Raupe nach, »ich habe dir etwas Wichtiges zu sagen!«",
+      "english": "\"Come back!\" the Caterpillar called after her, \"I have something important to tell you!\""
     },
     {
       "id": 22,
-      "german": "Alice faltete die Hände und begann: –5 „Du bist alt, Vater William, drum ist auch dein Schopf,“ Sprach der Sohn, „durch und durch völlig weiß, Und doch stehst du immerfort auf dem Kopf – Glaubst du wirklich, das ziemt einem Greis?“ „Als ich jung war,“ der Vater dem Sohne erzählt, „Hatt' ich Angst, der Verstand würd' verletzt.",
-      "english": "Alice folded her hands and began: \"You are old, Father William, so your hair is white,\" said the son, \"completely white all through, and yet you still stand on your head – do you really think that suits an old man?\" \"When I was young,\" the father told the son, \"I was afraid my mind would be injured."
+      "german": "Das klang sehr einladend; Alice kehrte wieder um und kam zu ihr zurück.",
+      "english": "That sounded very inviting; Alice turned round and came back to it."
     },
     {
       "id": 23,
-      "german": "Aber jetzt, wo ich weiß, daß er völlig mir fehlt, Nun, da mach' ich es unausgesetzt.“ „Du bist alt,“ sprach der Sohn, „das gestehst du wohl ein, Und bist dick wie ein mächtiges Faß; Doch du drehst einen Salto zur Türe herein – Nun sag', wie erklärst du denn das?“ „In der Jugend,“ versetzte der Weise vergnügt, Gab ich Biegsamkeit meinen Gelenken Durch Gebrauch dieser Salbe: ein Töpfchen genügt!",
-      "english": "But now, knowing that I am completely lacking it, well, I do it continuously.\" \"You are old,\" said the son, \"you surely admit that, and you are as thick as a mighty barrel; yet you turn a somersault through the door – now tell me, how do you explain that?\" -- \"In my youth,\" replied the wise man cheerfully, \"I gave flexibility to my joints through the use of this salve: one little pot is enough!"
+      "german": "»Sei nicht empfindlich,« sagte die Raupe.",
+      "english": "\"Do not be touchy,\" said the Caterpillar."
     },
     {
       "id": 24,
-      "german": "Sei brav, und ich werd' dir eins schenken.“ „Du bist alt,“ sprach der Sohn, „und was Härtres als Mus Kann dein Kiefer doch gar nicht vertragen; Du verspeistest die Gans mitsamt Knochen und Fuß – Wie machst du's?",
-      "english": "Be good, and I will give you one.\" \"You are old,\" said the son, \"and what harder than mush can your jaw possibly endure; you devoured the goose along with bones and feet – how do you do it?"
+      "german": "»Ist das Alles?« fragte Alice, ihren Aerger so gut sie konnte verbergend.",
+      "english": "\"Is that all?\" asked Alice, hiding her annoyance as well as she could."
     },
     {
       "id": 25,
-      "german": "Das mußt du mir sagen.“ „Ich befaßte mich lange Zeit mit dem Recht Und besprach jeden Fall mit der Alten; Streitereien bekommen den Kiefern nicht schlecht, Ihre Kraft hat sich deshalb erhalten.“ „Du bist alt,“ sprach der Sohn, „was man aber nicht spürt, Weil dein Auge so sicher noch blickt; Auf der Nase hast du einen Aal balanciert – Was macht dich so furchtbar geschickt?“ „Ich gab auf drei Fragen die Antwort, doch nun Mache ich diesen Quatsch nicht mehr mit.",
-      "english": "You must tell me.\" -- \"I dealt with the law for a long time and discussed every case with the old woman; disputes do not harm the jaws, their strength has thus been preserved.\" \"You are old,\" said the son, \"but you do not feel it, because your eye still looks so steady; you balanced an eel on your nose – what makes you so terribly skillful?\" \"I answered three questions, but now I no longer engage in this nonsense."
+      "german": "»Nein,« sagte die Raupe.",
+      "english": "\"No,\" said the Caterpillar."
     },
     {
       "id": 26,
-      "german": "Ja, glaubst du, ich habe nichts Bessres zu tun?",
-      "english": "Yes, do you think I have nothing better to do?"
+      "german": "Alice dachte, sie wollte doch warten, da sie sonst nichts zu thun habe, und vielleicht würde sie ihr etwas sagen, das der Mühe werth sei.",
+      "english": "Alice thought she might as well wait, as she had nothing else to do, and perhaps it would tell her something that was worth the trouble."
     },
     {
       "id": 27,
-      "german": "Verschwinde, sonst kriegst du 'nen Tritt!“ „Das ist nicht richtig aufgesagt,“ meinte die Raupe.",
-      "english": "Go away, or you'll get a kick!\" \"That was not recited correctly,\" said the caterpillar."
+      "german": "Einige Minuten lang rauchte die Raupe fort ohne zu reden; aber zuletzt nahm sie die Huhka wieder aus dem Munde und sprach: »Du glaubst also, du bist verwandelt?«",
+      "english": "For some minutes the Caterpillar went on smoking without speaking; but at last it took the hookah out of its mouth again and said: \"So you think you have been changed?\""
     },
     {
       "id": 28,
-      "german": "„Nicht ganz richtig, fürchte ich,“ sagte Alice zaghaft, „einige der Wörter waren vertauscht.“ „Es ist falsch von vorn bis hinten,“ sagte die Raupe entschieden; und dann herrschte für einige Minuten Schweigen.",
-      "english": "\"Not quite right, I'm afraid,\" said Alice timidly, \"some of the words were swapped.\" \"It is wrong from beginning to end,\" said the caterpillar decisively; and then there was silence for a few minutes."
+      "german": "»Ich fürchte es fast, Raupe,« sagte Alice, »ich kann Sachen nicht behalten wie sonst, und ich werde alle zehn Minuten größer oder kleiner!«",
+      "english": "\"I am rather afraid so, Caterpillar,\" said Alice, \"I cannot remember things as I used to, and every ten minutes I get bigger or smaller!\""
     },
     {
       "id": 29,
-      "german": "Die Raupe ergriff wieder als erste das Wort.",
-      "english": "The caterpillar was the first to speak again."
+      "german": "»Kannst welche Sachen nicht behalten?« fragte die Raupe.",
+      "english": "\"Cannot remember what things?\" asked the Caterpillar."
     },
     {
       "id": 30,
-      "german": "„Welche Größe möchtest du haben?“ fragte sie.",
-      "english": "\"What size would you like to be?\" it asked."
+      "german": "»Ach, ich habe versucht zu sagen: Bei einem Wirthe &c.; aber es kam ganz anders!« antwortete Alice in niedergeschlagenem Tone.",
+      "english": "\"Oh, I have tried to recite: At an Innkeeper's, etc.; but it came out quite differently!\" answered Alice in a dejected tone."
     },
     {
       "id": 31,
-      "german": "„Oh, ich bin nicht wählerisch bei der Größe,“ erwiderte Alice hastig, „man möchte sie nur nicht so oft wech- seln, wissen Sie.“ „Ich weiß es nicht,“ sagte die Raupe.",
-      "english": "\"Oh, I'm not picky about size,\" Alice replied hastily, \"you just don't want to change it too often, you know.\" \"I don't know,\" said the Caterpillar."
+      "german": "»Sage her: Ihr seid alt, Vater Martin,« sagte die Raupe.",
+      "english": "\"Recite: You Are Old, Father Martin,\" said the Caterpillar."
     },
     {
       "id": 32,
-      "german": "Alice sagte nichts; in ihrem ganzen Leben war ihr noch nie so oft widersprochen worden, und sie spürte, daß sie langsam die Beherrschung verlor.",
-      "english": "Alice said nothing; in her whole life, she had never been contradicted so often, and she felt that she was slowly losing her composure."
+      "german": "Alice faltete die Hände und fing an: –",
+      "english": "Alice folded her hands and began: –"
     },
     {
       "id": 33,
-      "german": "„Bist du jetzt zufrieden?“ sagte die Raupe.",
-      "english": "\"Are you satisfied now?\" said the Caterpillar."
+      "german": "»Ihr seid alt, Vater Martin,« so sprach Junker Tropf, »Euer Haar ist schon lange ganz weiß; Doch steht ihr so gerne noch auf dem Kopf.",
+      "english": "\"You are old, Father Martin,\" said young Squire Fool, \"your hair has long been quite white; yet you still so like to stand on your head."
     },
     {
       "id": 34,
-      "german": "„Nun, ich wäre gern ein bißchen größer, mein Herr, wenn es Ihnen nichts ausmacht,“ sagte Alice, „acht Zen- timeter sind eine so erbärmliche Größe.“ „Sie sind im Gegenteil eine sehr schöne Größe!“ sagte die Raupe erbost, indem sie sich voll aufrichtete (sie war genau acht Zentimeter hoch).",
-      "english": "\"Well, I would like to be a little bigger, sir, if you don't mind,\" said Alice, \"eight centimeters is such a miserable size.\" \"On the contrary, it is a very nice size!\" said the Caterpillar angrily, sitting up straight (she was exactly eight centimeters tall)."
+      "german": "Macht Euch denn das nicht zu heiß?«",
+      "english": "Doesn't that make you too hot?\""
     },
     {
       "id": 35,
-      "german": "„Aber ich bin nicht daran gewöhnt!“ flehte die arme Alice in kläglichem Ton, und sie dachte: „Wenn doch die Geschöpfe nicht so schnell beleidigt wären!“ „Du wirst dich mit der Zeit daran gewöhnen,“ sagte die Raupe, steckte die Wasserpfeife in den Mund und begann wieder zu rauchen.",
-      "english": "\"But I'm not used to it!\" pleaded poor Alice in a pitiful tone, and she thought, \"If only the creatures weren't so easily offended!\" \"You will get used to it in time,\" said the Caterpillar, putting the pipe in her mouth and starting to smoke again."
+      "german": "»Als ich jung war,« der Vater zur Antwort gab, »Da glaubt' ich, für's Hirn sei's nicht gut; Doch seit ich entdeckt, daß ich gar keines hab' So thu' ich's mit fröhlichem Muth.«",
+      "english": "\"When I was young,\" the father answered him, \"I thought it was not good for the brain; but since I discovered that I have none at all, I do it in cheerful spirits.\""
     },
     {
       "id": 36,
-      "german": "Diesmal wartete Alice geduldig, bis sie sich entschlösse, weiterzusprechen.",
-      "english": "This time, Alice waited patiently until she decided to continue speaking."
+      "german": "»Ihr seid alt,« sprach der Sohn, »wie vorhin schon gesagt, Und geworden ein gar dicker Mann; Drum sprecht, wie ihr rücklings den Purzelbaum schlagt.",
+      "english": "\"You are old,\" said the son, \"as I said just now, and have become a very fat man; so tell me how you turn a somersault backwards."
     },
     {
       "id": 37,
-      "german": "Nach ein oder zwei Minuten nahm die Raupe die Pfeife aus dem Mund, gähnte ein paarmal und schüttelte sich.",
-      "english": "After a minute or two, the Caterpillar took the pipe out of her mouth, yawned a few times, and shook herself."
+      "german": "Potz tausend! wie fangt ihr's nur an?«",
+      "english": "Good gracious! how do you manage it?\""
     },
     {
       "id": 38,
-      "german": "Dann stieg sie von dem Pilz herunter und kroch durch das Gras fort, wobei sie nur bemerkte: „Eine Seite macht dich größer und die andere Seite macht dich kleiner.“ „Eine Seite wovon?",
-      "english": "Then she got down from the mushroom and crawled away through the grass, only noting: \"One side makes you bigger and the other side makes you smaller.\" \"One side of what?"
+      "german": "»Als ich jung war,« der Alte mit Kopfschütteln sagt', »Da rieb ich die Glieder mir ein Mit der Salbe hier, die sie geschmeidig macht.",
+      "english": "\"When I was young,\" said the old man, shaking his head, \"I rubbed my limbs with this ointment here, which makes them supple."
     },
     {
       "id": 39,
-      "german": "Die andere Seite wovon?“ dachte Alice.",
-      "english": "The other side of what?\" thought Alice."
+      "german": "Für zwei Groschen Courant ist sie dein.«",
+      "english": "For two groschen in cash it is yours.\""
     },
     {
       "id": 40,
-      "german": "„Vom Pilz,“ sagte die Raupe, als ob Alice laut gefragt hätte, und im nächsten Moment war sie außer Sicht.",
-      "english": "\"Of the mushroom,\" said the Caterpillar as if Alice had asked aloud, and in the next moment, she was out of sight."
+      "german": "»Ihr seid alt,« sprach der Bub', »und könnt nicht recht kau'n, Und solltet euch nehmen in Acht; Doch aßt ihr die Ganz mit Schnabel und Klau'n; Wie habt ihr das nur gemacht?«",
+      "english": "\"You are old,\" said the boy, \"and cannot chew well, and ought to take care of yourself; yet you ate the goose with its beak and claws; how ever did you do that?\""
     },
     {
       "id": 41,
-      "german": "Alice betrachtete den Pilz eine Weile nachdenklich und versuchte herauszufinden, wo seine beiden Seiten waren; und da er völlig rund war, kam ihr dieses Problem sehr schwierig vor.",
-      "english": "Alice looked at the mushroom thoughtfully for a while and tried to figure out where its two sides were; and since it was completely round, this problem seemed very difficult to her."
+      "german": "»Ich war früher Jurist und hab' viel disputirt, Besonders mit meiner Frau; Das hat so mir die Kinnbacken einexercirt, Daß ich jetzt noch mit Leichtigkeit kau!«",
+      "english": "\"I used to be a lawyer and argued a great deal, especially with my wife; that exercised my jaws so well that I still chew with ease today!\""
     },
     {
       "id": 42,
-      "german": "Schließlich jedoch legte sie die Arme um ihn herum, so weit sie reichten, und brach mit jeder Hand ein Stückchen vom Rand ab.",
-      "english": "Finally, however, she wrapped her arms around it as far as they would reach and broke off a piece from the edge with each hand."
+      "german": "»Ihr seid alt,« sagte der Sohn, »und habt nicht viel Witz, Und doch seid ihr so geschickt; Balancirt einen Aal auf der Nasenspitz'!",
+      "english": "\"You are old,\" said the son, \"and have not much wit, and yet you are so skilful; you balance an eel on the tip of your nose!"
     },
     {
       "id": 43,
-      "german": "„Und welches ist jetzt welches?“ fragte sie sich und knabberte ein wenig an dem rechten Stück, um die Wir - kung auszuprobieren.",
-      "english": "\"And which is which now?\" she asked herself, nibbling a little on the right piece to test the effect."
+      "german": "Wie ist euch das nur geglückt?«",
+      "english": "How ever did you succeed in that?\""
     },
     {
       "id": 44,
-      "german": "Im nächsten Moment verspürte sie einen heftigen Stoß unter ihr Kinn: es war gegen die Füße geprallt!",
-      "english": "In the next moment, she felt a strong push under her chin: it had bounced against her feet!"
+      "german": "»Drei Antworten hast du, und damit genug, Nun laß mich kein Wort mehr hören; Du Guck in die Welt thust so überklug, Ich werde dich Mores lehren!«",
+      "english": "\"You have had three answers, and that is enough, now do not let me hear another word; you greenhorn, acting so very clever, I will teach you some manners!\""
     },
     {
       "id": 45,
-      "german": "Von dieser plötzlichen Veränderung war sie ganz schön erschrocken, aber da sie rasch zusammenschrumpfte, war keine Zeit zu verlieren, und sie versuchte sofort, etwas von dem anderen Stück zu essen.",
-      "english": "She was quite startled by this sudden change, but since she quickly shrank, there was no time to lose, and she immediately tried to eat some of the other piece."
+      "german": "»Das ist nicht richtig,« sagte die Raupe.",
+      "english": "\"That is not right,\" said the Caterpillar."
     },
     {
       "id": 46,
-      "german": "Ihr Kinn war so fest gegen den Fuß gepreßt, daß sie kaum Platz genug hatte, den Mund zu öffnen, aber dann gelang es ihr doch, und sie konnte einen Krümel des linken Stücks hinunterschlucken.",
-      "english": "Her chin was pressed so firmly against the foot that she hardly had enough room to open her mouth, but then she managed to do so, and she was able to swallow a crumb of the left piece."
+      "german": "»Nicht ganz richtig, glaube ich,« sagte Alice schüchtern; »manche Wörter sind anders gekommen.«",
+      "english": "\"Not quite right, I think,\" said Alice timidly; \"some of the words came out differently.\""
     },
     {
       "id": 47,
-      "german": "„So, mein Kopf ist endlich frei!“ sagte Alice erfreut, war aber im nächsten Moment beunruhigt, als sie ihre Schultern nirgends finden konnte; alles was sie sah, als sie hinunterblickte, war ein ungeheuer langer Hals, der wie ein Stengel aus einem Meer grüner Blätter weit unter ihr zu ragen schien.",
-      "english": "“So, my head is finally free!” said Alice happily, but in the next moment she was disturbed when she could not find her shoulders anywhere; all she saw when she looked down was an enormously long neck that seemed to stretch like a stem from a sea of green leaves far below her."
+      "german": "»Es ist von Anfang bis zu Ende falsch,« sagte die Raupe mit Entschiedenheit, worauf eine Pause von einigen Minuten eintrat.",
+      "english": "\"It is wrong from beginning to end,\" said the Caterpillar decidedly, whereupon there was a pause of some minutes."
     },
     {
       "id": 48,
-      "german": "„Was kann nur all dieses grüne Zeug sein?“ sagte Alice.",
-      "english": "“What can all this green stuff be?” said Alice."
+      "german": "Die Raupe sprach zuerst wieder.",
+      "english": "The Caterpillar was the first to speak again."
     },
     {
       "id": 49,
-      "german": "„Und wo sind meine Schultern hingeraten?",
-      "english": "“And where have my shoulders gone?"
+      "german": "»Wie groß möchtest du gern sein?« fragte sie.",
+      "english": "\"What size would you like to be?\" it asked."
     },
     {
       "id": 50,
-      "german": "Und ach!",
-      "english": "And oh!"
+      "german": "»Oh, es kommt nicht so genau darauf an,« erwiederte Alice schnell; »nur das viele Wechseln ist nicht angenehm, nicht wahr?«",
+      "english": "\"Oh, it does not matter so exactly,\" Alice replied quickly; \"only so much changing is not pleasant, is it?\""
     },
     {
       "id": 51,
-      "german": "meine armen Hände, warum kann ich euch nicht sehen?“ Sie bewegte sie hin und her, als sie sprach, aber es schien nichts weiter zu erfolgen außer einer leichten Bewegung in den fernen grünen Blättern.",
-      "english": "my poor hands, why can’t I see you?” She moved them back and forth as she spoke, but it seemed that nothing happened except a slight movement in the distant green leaves."
+      "german": "»Nein, es ist nicht wahr!« sagte die Raupe.",
+      "english": "\"No, it is not so!\" said the Caterpillar."
     },
     {
       "id": 52,
-      "german": "Da keine Möglichkeit zu bestehen schien, die Hände zum Kopf emporzuheben, versuchte sie, den Kopf hin- unter zu ihnen zu bringen, und war erfreut zu spüren, daß sich ihr Hals leicht in jede Richtung wie eine Schlange bog.",
-      "english": "As there seemed to be no way to lift her hands up to her head, she tried to bring her head down to them and was pleased to feel that her neck bent easily in every direction like a snake."
+      "german": "Alice antwortete nichts; es war ihr im Leben nicht so viel widersprochen worden, und sie fühlte, daß sie wieder anfing, empfindlich zu werden.",
+      "english": "Alice did not answer; she had never been contradicted so much in her life, and she felt that she was beginning to get touchy again."
     },
     {
       "id": 53,
-      "german": "Gerade war es ihr gelungen, ihn in graziösem Zickzack hinabzubeugen, um mit ihm unter die Blätter zu tauchen, die nichts anderes darstellten als die Baumwipfel, unter denen sie umhergewandert war, als ein scharfes Zischen sie rasch zurückfahren ließ: eine große Taube war ihr ins Gesicht geflogen und bear- beitete sie heftig mit den Flügeln.",
-      "english": "Just as she managed to bend it down in a graceful zigzag to dive under the leaves, which were nothing but the treetops she had wandered beneath, a sharp hissing made her quickly pull back: a large pigeon had flown into her face and was beating her fiercely with its wings."
+      "german": "»Bist du jetzt zufrieden?« sagte die Raupe.",
+      "english": "\"Are you satisfied now?\" said the Caterpillar."
     },
     {
       "id": 54,
-      "german": "„Schlange!“ kreischte die Taube.",
-      "english": "“Snake!” screeched the pigeon."
+      "german": "»Etwas größer, Frau Raupe, wäre ich gern, wenn ich bitten darf,« sagte Alice; »drei und einen halben Zoll ist gar zu winzig.«",
+      "english": "\"I should like to be a little bigger, Mrs Caterpillar, if you please,\" said Alice; \"three and a half inches is really too tiny.\""
     },
     {
       "id": 55,
-      "german": "„Ich bin keine Schlange!“ rief Alice empört.",
-      "english": "“I am not a snake!” cried Alice indignantly."
+      "german": "»Es ist eine sehr angenehme Größe, finde ich,« sagte die Raupe zornig und richtete sich dabei in die Höhe (sie war gerade drei Zoll hoch).",
+      "english": "\"It is a very pleasant size, I think,\" said the Caterpillar angrily, rearing itself up as it spoke (it was exactly three inches tall)."
     },
     {
       "id": 56,
-      "german": "„Laß mich in Ruhe!“ „Schlange, sage ich!“ wiederholte die Taube in gedämpfterem Ton und fügte mit einem Schluchzen hinzu: „Alles habe ich versucht, aber nichts scheint ihnen zu passen!“ „Ich habe nicht die geringste Idee, wovon du sprichst,“ sagte Alice.",
-      "english": "“Leave me alone!” “Snake, I say!” repeated the pigeon in a quieter tone and added with a sob: “I’ve tried everything, but nothing seems to suit them!” “I have not the slightest idea what you are talking about,” said Alice."
+      "german": "»Aber ich bin nicht daran gewöhnt!« vertheidigte sich die arme Alice in weinerlichem Tone.",
+      "english": "\"But I am not used to it!\" poor Alice defended herself in a tearful tone."
     },
     {
       "id": 57,
-      "german": "„Ich habe es mit Baumwurzeln versucht, mit Uferböschungen und mit Hecken,“ fuhr die Taube fort, ohne auf Alice zu hören, „aber diese Schlangen!",
-      "english": "“I’ve tried it with tree roots, with riverbanks, and with hedges,” continued the pigeon, not listening to Alice, “but these snakes!"
+      "german": "Bei sich dachte sie: »Ich wünschte, alle diese Geschöpfe nähmen nicht Alles gleich übel.«",
+      "english": "To herself she thought: \"I wish all these creatures would not take offence at everything so quickly.\""
     },
     {
       "id": 58,
-      "german": "Nichts gefällt ihnen!“ Alice wurde immer verwirrter, aber sie dachte, es habe keinen Zweck, noch etwas zu sagen, bevor die Taube geendet hatte.",
-      "english": "Nothing pleases them!” Alice became more and more confused, but she thought it was no use saying anything more until the pigeon had finished."
+      "german": "»Dur wirst es mit der Zeit gewohnt werden,« sagte die Raupe, steckte ihre Huhka in den Mund und fing wieder an zu rauchen.",
+      "english": "\"You will get used to it in time,\" said the Caterpillar, put its hookah in its mouth and began to smoke again."
     },
     {
       "id": 59,
-      "german": "„Als ob es nicht genug Mühe machte, die Eier auszubrüten,“ sagte die Taube, „nein, Tag und Nacht muß ich noch nach Schlangen Ausschau halten.",
-      "english": "“As if it wasn’t enough trouble hatching the eggs,” said the pigeon, “no, day and night I must still look out for snakes."
+      "german": "Diesmal wartete Alice geduldig, bis es ihr gefällig wäre zu reden.",
+      "english": "This time Alice waited patiently until it was pleased to speak."
     },
     {
       "id": 60,
-      "german": "Die letzten drei Wochen habe ich keine Minute Schlaf gefunden!“ „Es tut mir sehr leid, daß du gestört worden bist,“ sagte Alice, die anfing zu begreifen.",
-      "english": "I haven’t found a minute of sleep in the last three weeks!” “I’m very sorry you’ve been disturbed,” said Alice, who was beginning to understand."
+      "german": "Nach zwei oder drei Minuten nahm die Raupe die Huhka aus dem Munde, gähnte ein bis zwei Mal und schüttelte sich.",
+      "english": "After two or three minutes the Caterpillar took the hookah out of its mouth, yawned once or twice and shook itself."
     },
     {
       "id": 61,
-      "german": "„Und gerade als ich den höchsten Baum im Wald ausgesucht hatte,“ fuhr die Taube fort, wobei sie ihre Stim - me bis zum Schreien steigerte, „und gerade als ich glaubte, ich sei endlich von ihnen befreit, müssen sie sich ausgerechnet vom Himmel herunterschlängeln!",
-      "english": "\"And just as I had chosen the tallest tree in the forest,\" the dove continued, raising her voice to a scream, \"and just as I believed I was finally free from them, they had to slither down from the sky!\""
+      "german": "Dann kam sie von dem Pilze herunter, kroch in's Gras hinein und bemerkte blos bei'm Weggehen: »Die eine Seite macht dich größer, die andere Seite macht dich kleiner.«",
+      "english": "Then it came down from the mushroom, crawled into the grass and only remarked as it went away: \"One side makes you bigger, the other side makes you smaller.\""
     },
     {
       "id": 62,
-      "german": "Pfui, Schlange!“ „Aber ich bin keine Schlange, sage ich dir!“ rief Alice.",
-      "english": "\"Ugh, snake!\" \"But I'm not a snake, I tell you!\" Alice shouted."
+      "german": "»Eine Seite wovon? die andere Seite wovon?« dachte Alice bei sich.",
+      "english": "\"One side of what? the other side of what?\" thought Alice to herself."
     },
     {
       "id": 63,
-      "german": "„Ich bin – ich bin –“ „Na?",
-      "english": "\"I am - I am - \" \"Well?\""
+      "german": "»Von dem Pilz,« sagte die Raupe, gerade als wenn sie laut gefragt hätte; und den nächsten Augenblick war sie nicht mehr zu sehen.",
+      "english": "\"Of the mushroom,\" said the Caterpillar, just as if she had asked aloud; and the next moment it was out of sight."
     },
     {
       "id": 64,
-      "german": "Was bist du?“ sagte die Taube.",
-      "english": "What are you?\" said the dove."
+      "german": "Alice blieb ein Weilchen gedankenvoll vor dem Pilze stehen, um ausfindig zu machen, welches seine beiden Seiten seien; und da er vollkommen rund war, so fand sie die Frage schwierig zu beantworten.",
+      "english": "Alice stood thoughtfully in front of the mushroom for a little while, trying to find out which were its two sides; and as it was perfectly round, she found the question difficult to answer."
     },
     {
       "id": 65,
-      "german": "„Ich sehe schon: Du versuchst, dir etwas auszudenken.“ „Ich – ich bin ein kleines Mädchen,“ sagte Alice voller Zweifel, da sie an die Zahl der Veränderungen dachte, die sie an diesem Tag durchgemacht hatte.",
-      "english": "\"I see: you're trying to make something up.\" \"I - I am a little girl,\" Alice said doubtfully, as she thought of the number of changes she had gone through that day."
+      "german": "Zuletzt aber reichte sie mit beiden Armen, so weit sie herum konnte, und brach mit jeder Hand etwas vom Rande ab.",
+      "english": "But at last she reached round it with both arms as far as she could and broke off a piece of the edge with each hand."
     },
     {
       "id": 66,
-      "german": "„Ein schönes Märchen, in der Tat!“ sagte die Taube im Ton tiefster Verachtung.",
-      "english": "\"A lovely fairy tale, indeed!\" said the dove in a tone of deepest contempt."
+      "german": "»Nun aber, welches ist das rechte?« sprach sie zu sich, und biß ein wenig von dem Stück in ihrer rechten Hand ab, um die Wirkung auszuprobiren; den nächsten Augenblick fühlte sie einen heftigen Schmerz am Kinn, es hatte an ihren Fuß angestoßen!",
+      "english": "\"But now, which is the right one?\" she said to herself, and bit off a little of the piece in her right hand to try the effect; the next moment she felt a sharp pain in her chin, it had struck her foot!"
     },
     {
       "id": 67,
-      "german": "„Ich habe in meinem Leben schon eine Menge kleiner Mädchen gesehen, aber noch nicht eines mit solchem Hals!",
-      "english": "\"I've seen a lot of little girls in my life, but not one with such a neck!"
+      "german": "Ueber diese plötzliche Verwandlung war sie sehr erschrocken, aber da war keine Zeit zu verlieren, da sie sehr schnell kleiner wurde; sie machte sich also gleich daran, etwas von dem andern Stück zu essen.",
+      "english": "She was very frightened by this sudden change, but there was no time to lose, as she was getting smaller very fast; so she set to work at once to eat some of the other piece."
     },
     {
       "id": 68,
-      "german": "Nein, nein, du bist eine Schlange, und es hat keinen Zweck, es abzustreiten.",
-      "english": "No, no, you are a snake, and there's no point in denying it."
+      "german": "Ihr Kinn war so dicht an ihren Fuß gedrückt, daß ihr kaum Platz genug blieb, den Mund aufzumachen; endlich aber gelang es ihr, ein wenig von dem Stück in ihrer linken Hand herunter zu schlucken.",
+      "english": "Her chin was pressed so tightly against her foot that she hardly had room to open her mouth; but at last she managed to swallow a little of the piece in her left hand."
     },
     {
       "id": 69,
-      "german": "Ich vermute, als nächstes wirst du mir erzählen, daß du noch nie ein Ei gegessen hast!“ „Freilich habe ich Eier gegessen,“ sagte Alice; die ein sehr wahrheitsliebendes Kind war, „aber kleine Mäd - chen essen Eier ebenso oft wie Schlangen, mußt du wissen.“ „Das glaube ich nicht,“ sagte die Taube, „aber wenn sie's tun, dann sind sie eben eine Art Schlange, und da - mit basta!“ Das war für Alice eine so neue Idee, daß sie eine Weile ganz still war, was der Taube die Möglichkeit gab hinzuzufügen: „Du suchst nach Eiern, das weiß ich sicher; und was spielt es da für eine Rolle, ob du ein klei- nes Mädchen oder eine Schlange bist?“ „Für mich spielt es eine große Rolle,“ sagte Alice rasch, „aber zufälllig suche ich nicht nach Eiern, und wenn ich's täte, würde ich deine nicht wollen: ich mag sie nicht roh.“ „Dann hau ab!“ sagte die Taube verdrossen und ließ sich wieder in ihrem Nest nieder.",
-      "english": "I suspect that next you'll tell me you've never eaten an egg!\" \"Of course I've eaten eggs,\" said Alice; who was a very truthful child, \"but little girls eat eggs just as often as snakes, you must know.\" \"I don't believe that,\" said the dove, \"but if they do, then they are just a kind of snake, and that's that!\" This was such a new idea for Alice that she was quiet for a while, which gave the dove the opportunity to add: \"You are looking for eggs, I know that for sure; and what does it matter whether you are a little girl or a snake?\" \"It matters a great deal to me,\" said Alice quickly, \"but by chance I am not looking for eggs, and if I were, I wouldn't want yours: I don't like them raw.\""
+      "german": "»Ah! endlich ist mein Kopf frei!« rief Alice mit Entzücken, das sich jedoch den nächsten Augenblick in Angst verwandelte, da sie merkte, daß ihre Schultern nirgends zu finden waren: als sie hinunter sah, konnte sie weiter nichts erblicken, als einen ungeheuer langen Hals, der sich wie eine Stange aus einem Meer von grünen Blättern erhob, das unter ihr lag.",
+      "english": "\"Ah! my head is free at last!\" cried Alice in delight, which, however, turned to fear the next moment when she noticed that her shoulders were nowhere to be found: when she looked down, she could see nothing but an immensely long neck, which rose like a pole out of a sea of green leaves that lay below her."
     },
     {
       "id": 70,
-      "german": "Alice duckte sich unter die Bäume, so gut sie konnte, denn ihr Hals verfing sich immer wieder in den Ästen, und ab und zu mußte sie anhalten und ihn losmachen.",
-      "english": "Alice ducked under the trees as best as she could, for her neck kept getting caught in the branches, and now and then she had to stop and free it."
+      "german": "»Was mag all das grüne Zeug sein?« sagte Alice.",
+      "english": "\"What can all that green stuff be?\" said Alice."
     },
     {
       "id": 71,
-      "german": "Nach einer Weile fiel ihr ein, daß sie immer noch die Pilzstückchen in den Händen hielt, und sie begann sehr vorsichtig erst an dem einen, dann an dem anderen zu knabbern: sie wurde mal größer, mal kleiner, bis es ihr gelang, ihre normale Größe zu erreichen.",
-      "english": "After a while, she remembered that she was still holding the mushroom pieces in her hands, and she began very cautiously to nibble on one, then the other: she grew larger and smaller until she managed to reach her normal size."
+      "german": "»Und wo sind meine Schultern nur hingekommen?",
+      "english": "\"And where have my shoulders got to?"
     },
     {
       "id": 72,
-      "german": "Es war schon lange her, daß sie auch nur annähernd ihre richtige Größe hatte; deshalb kam sie sich zunächst recht seltsam vor, aber in wenigen Minuten hatte sie sich daran gewöhnt und begann, wie immer mit sich selbst zu reden: „So, die Hälfte meines Plans ist geschafft!",
-      "english": "It had been a long time since she had been anywhere near her proper size; therefore, she felt quite strange at first, but in a few minutes she had gotten used to it and began to talk to herself as usual: \"So, half of my plan is accomplished!"
+      "german": "Und ach, meine armen Hände, wie geht es zu, daß ich euch nicht sehen kann?«",
+      "english": "And oh, my poor hands, how is it that I cannot see you?\""
     },
     {
       "id": 73,
-      "german": "Wie verwirrend alle diese Veränderungen sind!",
-      "english": "How confusing all these changes are!"
+      "german": "Sie griff bei diesen Worten um sich, aber es erfolgte weiter nichts, als eine kleine Bewegung in den entfernten grünen Blättern.",
+      "english": "She felt around as she said these words, but nothing more came of it than a little movement among the distant green leaves."
     },
     {
       "id": 74,
-      "german": "Ich bin nie sicher, was ich von einer Minute zur anderen werden kann!",
-      "english": "I am never sure what I might become from one minute to the next!"
+      "german": "Da es ihr nicht gelang, die Hände zu ihrem Kopfe zu erheben, so versuchte sie, den Kopf zu ihnen hinunter zu bücken, und fand zu ihrem Entzücken, daß sie ihren Hals in allen Richtungen biegen und wenden konnte, wie eine Schlange.",
+      "english": "As she did not manage to raise her hands to her head, she tried to bend her head down to them, and found to her delight that she could bend and turn her neck in every direction, like a snake."
     },
     {
       "id": 75,
-      "german": "Aber ich habe meine richtige Größe wiedererlangt; das Nächste ist, in diesen schönen Garten zu kommen – aber wie, frage ich mich.“ Als sie das sagte, kam sie plötzlich auf eine Lichtung, auf der ein kleines Haus, etwas über einen Meter hoch, stand.",
-      "english": "But I have regained my proper size; the next thing is to get into that beautiful garden - but how, I wonder.\" As she said this, she suddenly came upon a clearing where a small house, a little over a meter high, stood."
+      "german": "Sie hatte ihn gerade in ein malerisches Zickzack gewunden und wollte eben in das Blättermeer hinunter tauchen, das, wie sie sah, durch die Gipfel der Bäume gebildet wurde, unter denen sie noch eben herumgewandert war, als ein lautes Rauschen sie plötzlich zurückschreckte: eine große Taube kam ihr in's Gesicht geflogen und schlug sie heftig mit den Flügeln.",
+      "english": "She had just wound it into a picturesque zigzag and was about to dive down into the sea of leaves, which, as she saw, was formed by the tops of the trees under which she had just been wandering, when a loud rustling suddenly startled her back: a large pigeon had flown into her face and was beating her violently with its wings."
     },
     {
       "id": 76,
-      "german": "„Wer immer da wohnt,“ dachte Alice, „würde es nicht ertragen, daß ich ihm in dieser Größe begegne; er verlöre vor Schreck den Verstand!“ Deshalb knabberte sie wieder an dem rechten Stück und wagte es nicht, sich dem Haus zu nähern, bevor sie sich auf 25 Zentimeter verkleinert hatte.",
-      "english": "\"Whoever lives there,\" thought Alice, \"would not be able to bear that I meet him at this size; he would lose his mind from shock!\" Therefore, she nibbled again on the right piece and did not dare to approach the house until she had shrunk to 25 centimeters."
+      "german": "»Schlange!« kreischte die Taube.",
+      "english": "\"Snake!\" screeched the Pigeon."
+    },
+    {
+      "id": 77,
+      "german": "»Ich bin keine Schlange!« sagte Alice mit Entrüstung.",
+      "english": "\"I am not a snake!\" said Alice indignantly."
+    },
+    {
+      "id": 78,
+      "german": "»Laß mich in Ruhe!«",
+      "english": "\"Leave me alone!\""
+    },
+    {
+      "id": 79,
+      "german": "»Schlange sage ich!« wiederholte die Taube, aber mit gedämpfter Stimme, und fuhr schluchzend fort: »Alles habe ich versucht, und nichts ist ihnen genehm!«",
+      "english": "\"Snake, I say!\" repeated the Pigeon, but in a quieter voice, and went on, sobbing: \"I have tried everything, and nothing suits them!\""
+    },
+    {
+      "id": 80,
+      "german": "»Ich weiß gar nicht, wovon du redest,« sagte Alice.",
+      "english": "\"I have no idea what you are talking about,\" said Alice."
+    },
+    {
+      "id": 81,
+      "german": "»Baumwurzeln habe ich versucht, Flußufer habe ich versucht, Hecken habe ich versucht,« sprach die Taube weiter, ohne auf sie zu achten; »aber diese Schlangen!",
+      "english": "\"I have tried tree roots, I have tried river banks, I have tried hedges,\" the Pigeon went on without paying attention to her; \"but those snakes!"
+    },
+    {
+      "id": 82,
+      "german": "Nichts ist ihnen recht!«",
+      "english": "Nothing is right for them!\""
+    },
+    {
+      "id": 83,
+      "german": "Alice verstand immer weniger; aber sie dachte, es sei unnütz etwas zu sagen, bis die Taube fertig wäre.",
+      "english": "Alice understood less and less; but she thought it was useless to say anything until the Pigeon had finished."
+    },
+    {
+      "id": 84,
+      "german": "»Als ob es nicht Mühe genug wäre, die Eier auszubrüten,« sagte die Taube, »da muß ich noch Tag und Nacht den Schlangen aufpassen!",
+      "english": "\"As if it were not trouble enough to hatch the eggs,\" said the Pigeon, \"I must also be on the watch for snakes day and night!"
+    },
+    {
+      "id": 85,
+      "german": "Kein Auge habe ich die letzten drei Wochen zugethan!«",
+      "english": "I have not closed an eye these last three weeks!\""
+    },
+    {
+      "id": 86,
+      "german": "»Es thut mir sehr leid, daß du so viel Verdruß gehabt hast,« sagte Alice, die zu verstehen anfing, was sie meinte.",
+      "english": "\"I am very sorry that you have had so much trouble,\" said Alice, who was beginning to understand what it meant."
+    },
+    {
+      "id": 87,
+      "german": "»Und gerade da ich mir den höchsten Baum im Walde ausgesucht habe,« fuhr die Taube mit erhobener Stimme fort, »und gerade da ich dachte, ich wäre sie endlich los, müssen sie sich sogar noch vom Himmel herunterwinden!",
+      "english": "\"And just when I have picked out the highest tree in the wood,\" the Pigeon went on, raising its voice, \"and just when I thought I was rid of them at last, they even have to come wriggling down from the sky!"
+    },
+    {
+      "id": 88,
+      "german": "Pfui!",
+      "english": "Ugh!"
+    },
+    {
+      "id": 89,
+      "german": "Schlange!«",
+      "english": "Snake!\""
+    },
+    {
+      "id": 90,
+      "german": "»Aber ich bin keine Schlange, sage ich dir!« rief Alice, »ich bin ein – ich bin ein –«",
+      "english": "\"But I am not a snake, I tell you!\" cried Alice, \"I am a – I am a –\""
+    },
+    {
+      "id": 91,
+      "german": "»Nun, was bist du denn?« fragte die Taube.",
+      "english": "\"Well, what are you, then?\" asked the Pigeon."
+    },
+    {
+      "id": 92,
+      "german": "»Ich merke wohl, daß du dir etwas ausdenken willst!«",
+      "english": "\"I can see that you are trying to make something up!\""
+    },
+    {
+      "id": 93,
+      "german": "»Ich – ich bin ein kleines Mädchen,« sagte Alice etwas unsicher, da sie an die vielfachen Verwandlungen dachte, die sie den Tag über schon durchgemacht hatte.",
+      "english": "\"I – I am a little girl,\" said Alice, a little uncertainly, as she thought of the many changes she had already gone through that day."
+    },
+    {
+      "id": 94,
+      "german": "»Eine schöne Ausrede, wahrhaftig!« sagte die Taube im Tone tiefster Verachtung.",
+      "english": "\"A fine excuse, indeed!\" said the Pigeon in a tone of the deepest contempt."
+    },
+    {
+      "id": 95,
+      "german": "»Ich habe mein Lebtag genug kleine Mädchen gesehen, aber nie eine mit solch einem Hals!",
+      "english": "\"I have seen plenty of little girls in my life, but never one with a neck like that!"
+    },
+    {
+      "id": 96,
+      "german": "Nein, nein! du bist eine Schlange! das kannst du nicht abläugnen.",
+      "english": "No, no! you are a snake! you cannot deny it."
+    },
+    {
+      "id": 97,
+      "german": "Du wirst am Ende noch behaupten, daß du nie ein Ei gegessen hast.«",
+      "english": "You will end up claiming that you have never eaten an egg.\""
+    },
+    {
+      "id": 98,
+      "german": "»Ich habe Eier gegessen, freilich,« sagte Alice, die ein sehr wahrheitsliebendes Kind war; »aber kleine Mädchen essen Eier eben so gut wie Schlangen.«",
+      "english": "\"I have eaten eggs, certainly,\" said Alice, who was a very truthful child; \"but little girls eat eggs just as much as snakes do.\""
+    },
+    {
+      "id": 99,
+      "german": "»Das glaube ich nicht,« sagte die Taube; »wenn sie es aber thun, nun dann sind sie eine Art Schlangen, so viel weiß ich.«",
+      "english": "\"I do not believe that,\" said the Pigeon; \"but if they do, well then they are a kind of snake, that much I know.\""
+    },
+    {
+      "id": 100,
+      "german": "Das war etwas so Neues für Alice, daß sie ein Paar Minuten ganz still schwieg; die Taube benutzte die Gelegenheit und fuhr fort: »Du suchst Eier, das weiß ich nur zu gut, und was kümmert es mich, ob du ein kleines Mädchen oder eine Schlange bist?«",
+      "english": "This was something so new to Alice that she was quite silent for a minute or two; the Pigeon took the opportunity and went on: \"You are looking for eggs, I know that only too well, and what do I care whether you are a little girl or a snake?\""
+    },
+    {
+      "id": 101,
+      "german": "»Aber mich kümmert es sehr,« sagte Alice schnell; »übrigens suche ich zufällig nicht Eier, und wenn ich es thäte, so würde ich deine nicht brauchen können; ich esse sie nicht gern roh.«",
+      "english": "\"But I care very much,\" said Alice quickly; \"besides, I happen not to be looking for eggs, and if I were, I could not use yours; I do not like to eat them raw.\""
+    },
+    {
+      "id": 102,
+      "german": "»Dann mach', daß du fortkommst!« sagte die Taube verdrießlich, indem sie sich in ihrem Nest wieder zurecht setzte.",
+      "english": "\"Then be off with you!\" said the Pigeon sulkily, settling itself down again in its nest."
+    },
+    {
+      "id": 103,
+      "german": "Alice duckte sich unter die Bäume so gut sie konnte; denn ihr Hals verwickelte sich fortwährend in die Zweige, und mehre Male mußte sie anhalten und ihn losmachen.",
+      "english": "Alice crouched down among the trees as well as she could; for her neck kept getting tangled in the branches, and several times she had to stop and free it."
+    },
+    {
+      "id": 104,
+      "german": "Nach einer Weile fiel es ihr wieder ein, daß sie noch die Stückchen Pilz in den Händen hatte, und sie machte sich sorgfältig daran, knabberte bald an dem einen, bald an dem andern, und wurde abwechselnd größer und kleiner, bis es ihr zuletzt gelang, ihre gewöhnliche Größe zu bekommen.",
+      "english": "After a while she remembered that she still had the little pieces of mushroom in her hands, and she set to work carefully, nibbling first at the one, then at the other, and growing bigger and smaller by turns, until at last she managed to get back to her usual size."
+    },
+    {
+      "id": 105,
+      "german": "Es war so lange her, daß sie auch nur ungefähr ihre richtige Höhe gehabt hatte, daß es ihr erst ganz komisch vorkam; aber nach einigen Minuten hatte sie sich daran gewöhnt und sprach mit sich selbst wie gewöhnlich.",
+      "english": "It was so long since she had been anything near her right height that it felt quite strange to her at first; but after a few minutes she had got used to it and was talking to herself as usual."
+    },
+    {
+      "id": 106,
+      "german": "»Schön, nun ist mein Plan halb ausgeführt!",
+      "english": "\"Good, now half my plan is carried out!"
+    },
+    {
+      "id": 107,
+      "german": "Wie verwirrt man von dem vielen Wechseln wird!",
+      "english": "How confused one gets from so much changing!"
+    },
+    {
+      "id": 108,
+      "german": "Ich weiß nie, wie ich den nächsten Augenblick sein werde!",
+      "english": "I never know what I shall be like the next moment!"
+    },
+    {
+      "id": 109,
+      "german": "Doch jetzt habe ich meine richtige Größe: nun kommt es darauf an, in den schönen Garten zu gelangen – wie kann ich das anstellen? das möchte ich wissen!«",
+      "english": "But now I am my right size: now the thing is to get into the beautiful garden – how can I manage that? that is what I should like to know!\""
+    },
+    {
+      "id": 110,
+      "german": "Wie sie dies sagte, kam sie in eine Lichtung mit einem Häuschen in der Mitte, ungefähr vier Fuß hoch.",
+      "english": "As she said this, she came to a clearing with a little house in the middle, about four feet high."
+    },
+    {
+      "id": 111,
+      "german": "»Wer auch darin wohnen mag, es geht nicht an, daß ich so groß wie ich jetzt bin hineingehe: sie würden vor Angst nicht wissen wohin!«",
+      "english": "\"Whoever may live in there, it will not do for me to go in as big as I am now: they would be frightened out of their wits!\""
+    },
+    {
+      "id": 112,
+      "german": "Also knabberte sie wieder an dem Stückchen in der rechten Hand, und wagte sich nicht an das Häuschen heran, bis sie sich auf neun Zoll herunter gebracht hatte.",
+      "english": "So she nibbled again at the little piece in her right hand and did not dare go near the little house until she had brought herself down to nine inches."
     }
   ],
   "bookId": "alice-im-wunderland",

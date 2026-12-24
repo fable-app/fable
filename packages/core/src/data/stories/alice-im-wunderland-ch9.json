@@ -1,460 +1,690 @@
 {
   "id": "alice-im-wunderland-ch9",
-  "titleGerman": "Die Geschichte der falschen Suppenschildkröte",
-  "titleEnglish": "The Mock Turtle's Story",
+  "titleGerman": "Neuntes Kapitel.",
+  "titleEnglish": "Chapter Nine.",
   "author": "Lewis Carroll",
-  "wordCount": 2259,
+  "wordCount": 2245,
   "difficulty": "B2",
   "sentences": [
     {
       "id": 1,
-      "german": "Die Geschichte der falschen Suppenschildkröte „Du glaubst ja gar nicht, wie froh ich bin, dich wiederzusehen, altes Haus!“ sagte die Herzogin, während sie sich liebevoll bei Alice einhakte, und sie gingen miteinander weiter.",
-      "english": "- 50 CHAPTER IX The Story of the Mock Turtle \"You have no idea how glad I am to see you again, old dear!\" said the Duchess as she lovingly linked her arm with Alice's, and they walked on together."
+      "german": "Die Geschichte der falschen Schildkröte.",
+      "english": "The Mock Turtle's Story."
     },
     {
       "id": 2,
-      "german": "Alice war sehr froh, sie in solch guter Laune zu sehen, und dachte sich, daß es vielleicht der Pfeffer war, der sie so grimmig gemacht hatte, als sie sich in der Küche begegnet waren.",
-      "english": "Alice was very glad to see her in such good spirits and thought that perhaps it was the pepper that had made her so grim when they had met in the kitchen."
+      "german": "»Du kannst dir gar nicht denken, wie froh ich bin, dich wieder zu sehen, du liebes altes Herz!« sagte die Herzogin, indem sie Alice liebevoll unterfaßte, und beide zusammen fortspazierten.",
+      "english": "\"You cannot think how glad I am to see you again, you dear old thing!\" said the Duchess, affectionately taking Alice's arm as they strolled off together."
     },
     {
       "id": 3,
-      "german": "„Wenn ich einmal eine Herzogin bin,“ sagte sie sich (jedoch nicht sehr hoffnungsvoll), „werde ich überhaupt keinen Pfeffer in meiner Küche haben.",
-      "english": "\"When I am a Duchess,\" she said to herself (though not very hopefully), \"I will not have any pepper in my kitchen at all."
+      "german": "Alice war sehr froh, sie bei so guter Laune zu finden, und dachte bei sich, es wäre vielleicht nur der Pfeffer, der sie so böse gemacht habe, als sie sich zuerst in der Küche trafen.",
+      "english": "Alice was very glad to find her in such a good temper, and thought to herself that perhaps it was only the pepper that had made her so angry when they first met in the kitchen."
     },
     {
       "id": 4,
-      "german": "Suppe kann auch ohne welchen sehr gut schmecken – vielleicht ist es jedesmal der Pfeffer, der die Leute so hitzig macht,“ fuhr sie fort, sehr erfreut, daß sie eine neue Regel ent- deckt hatte, „– und Essig macht sie säuerlich – und Kamille macht sie bitter – und – und Süßigkeiten und solche guten Sachen machen Kinder süß und lieb.",
-      "english": "Soup can taste very good without it – perhaps it is the pepper that makes people so hot-headed,\" she continued, very pleased that she had discovered a new rule, \"– and vinegar makes it sour – and chamomile makes it bitter – and – and sweets and such good things make children sweet and dear."
+      "german": "»Wenn ich Herzogin bin,« sagte sie für sich (doch nicht in sehr hoffnungsvollem Tone), »will ich gar keinen Pfeffer in meiner Küche dulden.",
+      "english": "\"When I am a Duchess,\" she said to herself (though not in a very hopeful tone), \"I will not allow any pepper in my kitchen at all."
     },
     {
       "id": 5,
-      "german": "Ich wollte nur, man wüßte das, dann wäre man nämlich nicht so geizig damit –“ Sie hatte inzwischen die Herzogin ganz vergessen und war ein bißchen erschrocken, als sie deren Stimme dicht an ihrem Ohr hörte: „Du denkst über irgendetwas nach, mein Kind, und deshalb vergißt du zu sprechen.",
-      "english": "I only wish people knew that, then they wouldn't be so stingy with it –\" In the meantime, she had completely forgotten the Duchess and was a little startled when she heard her voice close to her ear: \"You are thinking about something, my dear, and that is why you forget to speak."
+      "german": "Suppe schmeckt sehr gut ohne – Am Ende ist es immer Pfeffer, der die Leute heftig macht,« sprach sie weiter, sehr glücklich, eine neue Art Regel erfunden zu haben, »und Essig, der sie sauertöpfisch macht – und Kamillenthee, der sie bitter macht – und Gerstenzucker und dergleichen, was Kinder zuckersüß macht.",
+      "english": "Soup tastes very good without it – Perhaps it is always pepper that makes people hot-tempered,\" she went on, very happy at having invented a new kind of rule, \"and vinegar that makes them sour – and camomile tea that makes them bitter – and barley sugar and such things that make children as sweet as sugar."
     },
     {
       "id": 6,
-      "german": "Ich kann dir jetzt nicht sagen, was die Moral davon ist, aber es wird mir gleich wieder einfallen.“ „Vielleicht hat es keine,“ wagte Alice zu bemerken.",
-      "english": "I can't tell you what the moral of it is right now, but it will come back to me in a moment.\" \"Perhaps it has none,\" Alice ventured to remark."
+      "german": "Ich wünschte nur, die großen Leute wüßten das, dann würden sie nicht so sparsam damit sein –«",
+      "english": "I only wish the grown-ups knew that, then they would not be so stingy with it –\""
     },
     {
       "id": 7,
-      "german": "„Aber Kind!“ sagte die Herzogin.",
-      "english": "\"But my dear!\" said the Duchess."
+      "german": "Sie hatte unterdessen die Herzogin ganz vergessen und schrak förmlich zusammen, als sie deren Stimme dicht an ihrem Ohre hörte.",
+      "english": "Meanwhile she had quite forgotten the Duchess and positively jumped when she heard her voice close to her ear."
     },
     {
       "id": 8,
-      "german": "„Alles hat eine Moral, man muß sie nur finden.“ Und während sie sprach, drängte sie sich dichter an Alice heran.",
-      "english": "\"Everything has a moral, you just have to find it.\" And as she spoke, she pressed closer to Alice."
+      "german": "»Du denkst an etwas, meine Liebe, und vergißt darüber zu sprechen.",
+      "english": "\"You are thinking of something, my dear, and that makes you forget to talk."
     },
     {
       "id": 9,
-      "german": "Alice mochte es nicht sehr, sie so dicht bei sich zu haben; erstens, weil die Herzogin sehr häßlich war, und zweitens, weil sie genau die richtige Größe hat- te, um ihr Kinn auf Alices Schulter ruhen zu lassen, und es war ein unangenehm spitzes Kinn.",
-      "english": "Alice did not like having her so close; first, because the Duchess was very ugly, and second, because she was just the right size to rest her chin on Alice's shoulder, and it was an unpleasantly sharp chin."
+      "german": "Ich kann dir diesen Augenblick nicht sagen, was die Moral davon ist, aber es wird mir gleich einfallen.«",
+      "english": "I cannot tell you at this moment what the moral of that is, but it will come to me presently.\""
     },
     {
       "id": 10,
-      "german": "Sie wollte jedoch nicht unhöflich sein, so ertrug sie es, so gut sie konnte.",
-      "english": "However, she did not want to be rude, so she endured it as best she could."
+      "german": "»Vielleicht hat es keine,« hatte Alice den Muth zu sagen.",
+      "english": "\"Perhaps it has none,\" Alice had the courage to say."
     },
     {
       "id": 11,
-      "german": "„Das Spiel klappt jetzt etwas besser,“ sagte sie, um das Gespräch ein wenig aufrechtzuerhalten.",
-      "english": "\"The game is going a bit better now,\" she said to keep the conversation going a little."
+      "german": "»Still, still, Kind!« sagte die Herzogin.",
+      "english": "\"Hush, hush, child!\" said the Duchess."
     },
     {
       "id": 12,
-      "german": "„So ist es,“ sagte die Herzogin, „und die Moral davon ist – ,Ach, Liebe ist's, Liebe, was die Welt sich drehen läßt!´“ „Irgend jemand hat gesagt,“ flüsterte Alice, „dies werde dadurch bewirkt, daß sich jeder um seine eigenen Angelegenheiten kümmert!“ „Nun ja!",
-      "english": "\"That’s right,\" said the Duchess, \"and the moral of it is – 'Oh, it’s love, love that makes the world go round!'\" \"Someone once said,\" whispered Alice, \"that this is caused by everyone minding their own business!\" \"Well!"
+      "german": "»Alles hat seine Moral, wenn man sie nur finden kann.«",
+      "english": "\"Everything has its moral, if only you can find it.\""
     },
     {
       "id": 13,
-      "german": "Das heißt wohl ziemlich dasselbe,“ sagte die Herzogin und bohrte ihr spitzes kleines Kinn in Alices Schulter, während sie hinzufügte: „Und die Moral davon ist – ,Eigennutz ist allen Wohlstands Anfang.´“ „Wie gern sie überall eine Moral findet!“ dachte sich Alice.",
-      "english": "That means pretty much the same thing,\" said the Duchess, digging her sharp little chin into Alice's shoulder as she added, \"And the moral of it is – 'Self-interest is the beginning of all prosperity.'\" \"How she loves to find a moral everywhere!\" thought Alice."
+      "german": "Dabei drängte sie sich dichter an Alice heran.",
+      "english": "As she said this, she squeezed up closer to Alice."
     },
     {
       "id": 14,
-      "german": "„Ich vermute, daß du dich wunderst, weshalb ich meinen Arm nicht um deine Taille lege,“ sagte die Herzo- gin nach einer Pause, „der Grund ist der, daß ich an der guten Laune deines Flamingos zweifle.",
-      "english": "\"I suppose you are wondering why I don't put my arm around your waist,\" said the Duchess after a pause, \"the reason is that I doubt the good temper of your flamingo."
+      "german": "Alice mochte es durchaus nicht gern, daß sie ihr so nahe kam: erstens, weil die Herzogin sehr häßlich war, und zweitens, weil sie gerade groß genug war, um ihr Kinn auf Alice's Schulter zu stützen, und es war ein unangenehm spitzes Kinn.",
+      "english": "Alice did not at all like her coming so close: firstly, because the Duchess was very ugly, and secondly, because she was just tall enough to rest her chin on Alice's shoulder, and it was an unpleasantly sharp chin."
     },
     {
       "id": 15,
-      "german": "Soll ich das Experiment wagen?“ „Er könnte beißen,“ sagte Alice vorsichtig, denn ihr lag überhaupt nichts an dem Experiment.",
-      "english": "Should I take the risk?\" \"He might bite,\" said Alice cautiously, for she was not at all interested in the experiment."
+      "german": "Da sie aber nicht gern unhöflich sein wollte, so ertrug sie es, so gut sie konnte.",
+      "english": "But as she did not like to be impolite, she put up with it as well as she could."
     },
     {
       "id": 16,
-      "german": "„Sehr wahr,“ sagte die Herzogin, „Flamingos und Senf beißen beide.",
-      "english": "\"Very true,\" said the Duchess, \"both flamingos and mustard bite."
+      "german": "»Das Spiel ist jetzt besser im Gange,« sagte sie, um die Unterhaltung fortzuführen.",
+      "english": "\"The game is going better now,\" she said, to keep the conversation going."
     },
     {
       "id": 17,
-      "german": "Und die Moral davon ist – ,Gleich und gleich gesellt sich gern.´“ „Nur ist Senf kein Flamingo,“ bemerkte Alice.",
-      "english": "And the moral of that is – 'Birds of a feather flock together.'\" \"Only mustard is not a flamingo,\" noted Alice."
+      "german": "»So ist es,« sagte die Herzogin, »und die Moral davon ist – Mit Liebe und Gesange hält man die Welt im Gange!«",
+      "english": "\"So it is,\" said the Duchess, \"and the moral of that is – With love and song we keep the world going round!\""
     },
     {
       "id": 18,
-      "german": "„Richtig, wie gewöhnlich,“ sagt die Herzogin, „wie klar du den Sachverhalt ausdrückst.“ „Es ist ein Mineral, glaube ich,“ sagte Alice.",
-      "english": "\"Right, as usual,\" says the Duchess, \"how clearly you express the matter.\" \"It's a mineral, I believe,\" said Alice."
+      "german": "»Wer sagte denn,« flüsterte Alice, »es geschehe dadurch, daß Jeder vor seiner Thüre fege.«",
+      "english": "\"Who was it that said,\" whispered Alice, \"that it is done by everybody sweeping in front of his own door?\""
     },
     {
       "id": 19,
-      "german": "„Natürlich,“ sagte die Herzogin, die bereit zu sein schien, allem zuzustimmen, was Alice sagte, „hier in der Nähe gibt es eine große Senfmine.",
-      "english": "\"Of course,\" said the Duchess, who seemed ready to agree with everything Alice said, \"there's a large mustard mine nearby."
+      "german": "»Ah, sehr gut, das bedeutet ungefähr dasselbe,« sagte die Herzogin, und indem sie ihr spitzes kleines Kinn in Alice's Schulter einbohrte, fügte sie hinzu »und die Moral davon ist – So viel Köpfe, so viel Sinne.«",
+      "english": "\"Ah, very good, that means much the same thing,\" said the Duchess, and as she dug her sharp little chin into Alice's shoulder, she added: \"and the moral of that is – So many heads, so many minds.\""
     },
     {
       "id": 20,
-      "german": "Und die Moral davon ist – ,Man muß gute Miene zum bösen Spiel machen.´“ „Ach, jetzt weiß ich!“ rief Alice, die die letzte Bemerkung nicht beachtet hatte.",
-      "english": "And the moral of that is – 'You must make a good face at a bad game.'\" \"Oh, now I know!\" cried Alice, who had not paid attention to the last remark."
+      "german": "»Wie gern sie die Moral von Allem findet!« dachte Alice bei sich.",
+      "english": "\"How fond she is of finding the moral of everything!\" thought Alice to herself."
     },
     {
       "id": 21,
-      "german": "„Es ist eine Pflanze.",
-      "english": "\"It's a plant."
+      "german": "»Du wunderst dich wahrscheinlich, warum ich meinen Arm nicht um deinen Hals lege,« sagte die Herzogin nach einer Pause; »die Wahrheit zu gestehen, ich traue der Laune deines Flamingos nicht ganz.",
+      "english": "\"You are probably wondering why I do not put my arm round your neck,\" said the Duchess after a pause; \"to tell the truth, I do not quite trust the temper of your flamingo."
     },
     {
       "id": 22,
-      "german": "Er sieht zwar nicht so aus, ist es aber.“ „Ich stimme dir völlig zu,“ sagte die Herzogin, „und die Moral davon ist – ,Sei was du scheinen willst´ – oder wenn du es einfacher gesagt haben möchtest – ,Bilde dir niemals ein nicht anders zu sein als es anderen erscheinen könnte daß das was du wärst oder gewesen sein könntest nicht anders war als daß ihnen anders erschienen wäre was du gewesen warst.´“ „Ich glaube, ich würde es besser verstehen,“ sagte Alice sehr höflich, „wenn ich es schriftlich vor mir hätte, aber wenn Sie es sagen, kann ich nicht ganz folgen.“ „Das ist gar nichts gegen das, was ich sagen könnte, wenn ich wollte,“ erwiderte die Herzogin geschmeichelt.",
-      "english": "It may not look like it, but it is.\" \"I completely agree with you,\" said the Duchess, \"and the moral of that is – 'Be what you seem' – or if you want it said more simply – 'Never imagine yourself to be different from what others might think you were or could have been, as that would only appear to them to be different from what you had been.'\" \"I think I would understand it better,\" said Alice very politely, \"if I had it written down in front of me, but when you say it, I can't quite follow.\" \"That's nothing compared to what I could say if I wanted to,\" replied the Duchess flattered."
+      "german": "Soll ich es versuchen?«",
+      "english": "Shall I try it?\""
     },
     {
       "id": 23,
-      "german": "„Bitte machen Sie sich doch nicht die Mühe, es noch länger auszudrücken,“ sagte Alice.",
-      "english": "\"Please don't bother to express it any longer,\" said Alice."
+      "german": "»Er könnte beißen,« erwiderte Alice weislich, da sie sich keineswegs danach sehnte, das Experiment zu versuchen.",
+      "english": "\"He might bite,\" replied Alice wisely, as she was not at all eager to have the experiment tried."
     },
     {
       "id": 24,
-      "german": "„Ach, sprich nicht von Mühe!“ sagte die Herzogin.",
-      "english": "\"Oh, don't speak of bother!\" said the Duchess."
+      "german": "»Sehr wahr,« sagte die Herzogin, »Flamingos und Senf beißen beide.",
+      "english": "\"Very true,\" said the Duchess, \"flamingos and mustard both bite."
     },
     {
       "id": 25,
-      "german": "„Alles, was ich bis jetzt gesagt habe, mache ich dir zum Geschenk.“ „Ein billiges Geschenk!“ dachte Alice.",
-      "english": "\"Everything I've said so far, I give to you as a gift.\" \"A cheap gift!\" thought Alice."
+      "german": "Und die Moral davon ist: Gleich und Gleich gesellt sich gern.«",
+      "english": "And the moral of that is: Birds of a feather flock together.\""
     },
     {
       "id": 26,
-      "german": "„Ich bin froh, daß man nicht solche Geschenke zum Geburtstag macht.“ Aber sie wagte nicht, es laut zu sagen.",
-      "english": "\"I'm glad that such gifts are not given for birthdays.\" But she did not dare to say it out loud."
+      "german": "»Aber der Flamingo ist ja ein Vogel und Senf ist kein Vogel,« wandte Alice ein.",
+      "english": "\"But the flamingo is a bird, and mustard is not a bird,\" Alice objected."
     },
     {
       "id": 27,
-      "german": "„Denkst du schon wieder nach?“ fragte die Herzogin und bohrte erneut mit ihrem spitzen kleinen Kinn.",
-      "english": "\"Are you thinking again?\" asked the Duchess and poked again with her sharp little chin."
+      "german": "»Ganz recht, wie immer,« sagte die Herzogin, »wie deutlich du Alles ausdrücken kannst.«",
+      "english": "\"Quite right, as always,\" said the Duchess, \"how clearly you can put everything.\""
     },
     {
       "id": 28,
-      "german": "„Ich habe ein Recht zu denken,“ sagte Alice ungehalten, denn sie fing an, sich ein wenig genervt zu fühlen.",
-      "english": "\"I have a right to think,\" said Alice impatiently, for she was beginning to feel a little annoyed."
+      "german": "»Es ist, glaube ich, ein Mineral,« sagte Alice.",
+      "english": "\"It is a mineral, I think,\" said Alice."
     },
     {
       "id": 29,
-      "german": "„Gerade so viel Recht,“ sagte die Herzogin, „wie Schweine zum Fliegen; und die Mo–“ Aber hier, zu Alices großer Überraschung, erstarb die Stimme der Herzogin mitten in ihrem Lieblingswort „Moral“, und der Arm, der in ihren eingehakt war, begann zu zittern.",
-      "english": "\"Just as much right,\" said the Duchess, \"as pigs have to fly; and the mo–\" But here, to Alice's great surprise, the Duchess's voice died in the middle of her favorite word \"moral,\" and the arm that was hooked in hers began to tremble."
+      "german": "»Versteht sich,« sagte die Herzogin, die Allem, was Alice sagte, beizustimmen schien, »in dem großen Senf-Bergwerk hier in der Gegend sind ganz vorzüglich gute Minen.",
+      "english": "\"Of course,\" said the Duchess, who seemed to agree with everything Alice said, \"in the large mustard works near here there are some quite excellent mines."
     },
     {
       "id": 30,
-      "german": "Alice blickte auf, und da stand vor ihnen die Königin mit verschränkten Armen und einer Miene wie ein Donnerwetter.",
-      "english": "Alice looked up, and there stood the Queen with her arms crossed and a face like a thunderstorm."
+      "german": "Und die Moral davon ist, daß wir gute Miene zum bösen Spiel machen müssen.«",
+      "english": "And the moral of that is that we must put a good face on a bad business.\""
     },
     {
       "id": 31,
-      "german": "„Ein schöner Tag, Majestät!“ begann die Herzogin mit leiser, schwacher Stimme.",
-      "english": "\"A beautiful day, Your Majesty!\" began the Duchess in a quiet, weak voice."
+      "german": "»O, ich weiß!« rief Alice aus, die die letzte Bemerkung ganz überhört hatte, »es ist eine Pflanze.",
+      "english": "\"Oh, I know!\" exclaimed Alice, who had not heard the last remark at all, \"it is a plant."
     },
     {
       "id": 32,
-      "german": "„Ich warne dich!“ rief die Königin und stampfte dabei auf den Boden.",
-      "english": "\"I warn you!\" shouted the Queen, stamping her foot on the ground."
+      "german": "Es sieht nicht so aus, aber es ist eine.«",
+      "english": "It does not look like one, but it is.\""
     },
     {
       "id": 33,
-      "german": "„Entweder bist du gleich weg oder dein Kopf, und das in Nullkommanichts!",
-      "english": "\"Either you are gone right now or your head, and that in no time at all!"
+      "german": "»Ich stimme dir vollkommen bei,« sagte die Herzogin, »und die Moral davon ist: Sei was du zu scheinen wünschest! – oder einfacher ausgedrückt: Bilde dir nie ein verschieden von dem zu sein was Anderen erscheint daß was du warest oder gewesen sein möchtest nicht verschieden von dem war daß was du gewesen warest ihnen erschienen wäre als wäre es verschieden.«",
+      "english": "\"I completely agree with you,\" said the Duchess, \"and the moral of that is: Be what you wish to seem! – or, to put it more simply: Never imagine yourself to be different from what it appears to others that what you were or might have been was not different from what what you had been would have appeared to them to be if it were different.\""
     },
     {
       "id": 34,
-      "german": "Wähle!“ Die Herzogin wählte und war augenblicklich verschwunden.",
-      "english": "Choose!\" The Duchess chose and was instantly gone."
+      "german": "»Ich glaube, ich würde das besser verstehen,« sagte Alice sehr höflich, »wenn ich es aufgeschrieben hätte; ich kann nicht ganz folgen, wenn Sie es sagen.«",
+      "english": "\"I think I would understand that better,\" said Alice very politely, \"if I had it written down; I cannot quite follow it when you say it.\""
     },
     {
       "id": 35,
-      "german": "„Wir wollen weiterspielen,“ sagte die Königin zu Alice; und Alice war viel zu ängstlich, um ein Wort zu sagen, folgte ihr aber langsam zum Krocketplatz.",
-      "english": "\"We want to continue playing,\" said the Queen to Alice; and Alice was far too anxious to say a word, but slowly followed her to the croquet ground."
+      "german": "»Das ist noch gar nichts dagegen, was ich sagen könnte, wenn ich wollte,« antwortete die Herzogin in selbstzufriedenem Tone.",
+      "english": "\"That is nothing compared to what I could say if I wanted to,\" answered the Duchess in a self-satisfied tone."
     },
     {
       "id": 36,
-      "german": "Die anderen Gäste hatten die Abwesenheit der Königin dazu ausgenutzt, um im Schatten zu ruhen; sobald sie sie sahen, eilten sie jedoch zum Spiel zurück, wobei die Königin nur bemerkte, daß ein Moment Verzöge - rung ihnen das Leben kosten würde.",
-      "english": "The other guests had taken advantage of the Queen's absence to rest in the shade; as soon as they saw her, however, they hurried back to the game, with the Queen only noticing that a moment's delay would cost them their lives."
+      "german": "»Bitte, bemühen Sie sich nicht, es noch länger zu sagen!« sagte Alice.",
+      "english": "\"Please do not trouble to say it any longer than that!\" said Alice."
     },
     {
       "id": 37,
-      "german": "Während der ganzen Dauer des Spiels hörte die Königin niemals auf, mit den anderen Spielern zu streiten und zu rufen: „Herunter mit seinem Kopf!“ oder „Herunter mit ihrem Kopf!“ Die Verurteilten wurden von den Soldaten in Haft genommen, die dazu natürlich aufhören mußten, die Tore zu bilden, so daß es nach un - gefähr einer halben Stunde keine Tore mehr gab und alle Spieler mit Ausnahme des Königs, der Königin und Alices verhaftet und zur Hinrichtung verurteilt waren.",
-      "english": "Throughout the entire game, the Queen never stopped arguing and shouting with the other players: \"Off with his head!\" or \"Off with her head!\" The condemned were taken into custody by the soldiers, who of course had to stop forming the gates, so that after about half an hour there were no more gates and all players except the King, the Queen, and Alice were arrested and sentenced to execution."
+      "german": "»O, sprich nicht von Mühe!« sagte die Herzogin, »ich will dir Alles, was ich bis jetzt gesagt habe, schenken.«",
+      "english": "\"Oh, do not talk of trouble!\" said the Duchess, \"I will make you a present of everything I have said so far.\""
     },
     {
       "id": 38,
-      "german": "Darauf hielt die Königin ganz außer Atem inne und sagte zu Alice: „Hast du schon die Falsche Suppen- schildkröte gesehen?“ „Nein,“ sagte Alice, „ich weiß nicht einmal, was eine Falsche Suppenschildkröte ist.“ „Es ist das, woraus man Falsche Schildkrötensuppe macht,“ sagte die Königin.",
-      "english": "Then the Queen paused, quite out of breath, and said to Alice, \"Have you seen the Mock Turtle yet?\" \"No,\" said Alice, \"I don't even know what a Mock Turtle is.\" \"It's what you make Mock Turtle Soup from,\" said the Queen."
+      "german": "»Eine wohlfeile Art Geschenke!« dachte Alice, »ich bin froh, daß man nicht solche Geburtstagsgeschenke macht!«",
+      "english": "\"A cheap sort of present!\" thought Alice, \"I am glad people do not give birthday presents like that!\""
     },
     {
       "id": 39,
-      "german": "„Ich habe niemals eine gesehen oder von ihr gehört,“ sagte Alice.",
-      "english": "\"I have never seen one or heard of one,\" said Alice."
+      "german": "Aber sie getraute sich nicht, es laut zu sagen.",
+      "english": "But she did not dare to say it aloud."
     },
     {
       "id": 40,
-      "german": "„Dann komm,“ sagte die Königin, „sie wird dir ihre Geschichte erzählen.“ Als sie miteinander davongingen, hörte Alice den König mit leiser Stimme zu der ganzen Gesellschaft sagen: „Ihr seid alle begnadigt.“ „Na, das ist eine feine Sache!“ sagte sie sich, denn sie war ganz unglücklich über die Zahl der Hinrichtungen gewesen, die die Königin befohlen hatte.",
-      "english": "\"Then come,\" said the Queen, \"she will tell you her story.\" As they walked away together, Alice heard the King quietly say to the whole company, \"You are all pardoned.\" \"Well, that's a fine thing!\" she said to herself, for she had been quite unhappy about the number of executions the Queen had ordered."
+      "german": "»Wieder in Gedanken?« fragte die Herzogin und grub ihr spitzes kleines Kinn tiefer ein.",
+      "english": "\"Thinking again?\" asked the Duchess, and dug her sharp little chin in deeper."
     },
     {
       "id": 41,
-      "german": "Bald stießen sie auf einen Greif, der in der Sonne lag und fest schlief.",
-      "english": "Soon they came across a Gryphon, who was lying in the sun and fast asleep."
+      "german": "»Ich habe das Recht, in Gedanken zu sein, wenn ich will,« sagte Alice gereizt, denn die Unterhaltung fing an, ihr langweilig zu werden.",
+      "english": "\"I have a right to think if I want to,\" said Alice irritably, for she was beginning to find the conversation boring."
     },
     {
       "id": 42,
-      "german": "(Wenn ihr nicht wißt, was ein Greif ist, seht euch das Bild an.) „Steh auf, Faulpelz!“ sagte die Königin, „und bring diese junge Dame zu der Fal- schen Suppenschildkröte, damit sie deren Geschichte hört.",
-      "english": "(If you don't know what a Gryphon is, look at the picture.) \"Get up, lazybones!\" said the Queen, \"and take this young lady to the Mock Turtle, so she can hear her story."
+      "german": "»Gerade so viel Recht,« sagte die Herzogin, »wie Ferkel zum Fliegen, und die M –«",
+      "english": "\"Just as much right,\" said the Duchess, \"as piglets have to fly, and the m –\""
     },
     {
       "id": 43,
-      "german": "Ich muß zurückgehen und mich um einige Hin- richtungen kümmern, die ich angeordnet habe,“ und sie ging davon, Alice mit dem Greif allein lassend.",
-      "english": "I must go back and take care of some executions I have ordered,\" and she walked away, leaving Alice alone with the Gryphon."
+      "german": "Aber, zu Alice's großem Erstaunen stockte hier die Stimme der Herzogin, und zwar mitten in ihrem Lieblingsworte »Moral«, und der Arm, der in dem ihrigen ruhte, fing an zu zittern.",
+      "english": "But here, to Alice's great astonishment, the Duchess's voice faltered, right in the middle of her favourite word, \"moral\", and the arm that was resting in hers began to tremble."
     },
     {
       "id": 44,
-      "german": "Alice gefiel das Aussehen des Geschöpfes nicht recht, aber alles in allem, dachte sie, bei ihm zu bleiben sei ebenso sicher wie dieser wilden Königin zu folgen; also wartete sie.",
-      "english": "Alice did not quite like the look of the creature, but all in all, she thought staying with it was just as safe as following that wild Queen; so she waited."
+      "german": "Alice sah auf, und da stand die Königin vor ihnen, mit über der Brust gekreuzten Armen, schwarzblickend wie ein Gewitter.",
+      "english": "Alice looked up, and there stood the Queen before them, her arms folded across her chest, looking as black as a thunderstorm."
     },
     {
       "id": 45,
-      "german": "Der Greif setzte sich auf und rieb sich die Augen; dann sah er der Königin nach, bis sie außer Sicht war; dann kicherte er.",
-      "english": "The Gryphon sat up and rubbed its eyes; then it watched the Queen until she was out of sight; then it giggled."
+      "german": "»Ein schöner Tag, Majestät!« fing die Herzogin mit leiser schwacher Stimme an.",
+      "english": "\"A fine day, Your Majesty!\" the Duchess began in a low, weak voice."
     },
     {
       "id": 46,
-      "german": "„Zu komisch!“ sagte der Greif halb zu sich, halb zu Alice.",
-      "english": "\"Too funny!\" said the Griffin, half to himself, half to Alice."
+      "german": "»Ich will Sie schön gewarnt haben,« schrie die Königin und stampfte dabei mit dem Fuße: »Fort augenblicklich, entweder mit Ihnen oder mit Ihrem Kopfe!",
+      "english": "\"I give you fair warning,\" shouted the Queen, stamping her foot as she spoke: \"Either you or your head must be off this instant!"
     },
     {
       "id": 47,
-      "german": "„Was ist komisch?“ fragte Alice.",
-      "english": "\"What is funny?\" asked Alice."
+      "german": "Wählen Sie!«",
+      "english": "Take your choice!\""
     },
     {
       "id": 48,
-      "german": "„Na, sie,“ sagte der Greif.",
-      "english": "\"Well, she,\" said the Griffin."
+      "german": "Die Herzogin wählte und verschwand eilig.",
+      "english": "The Duchess took her choice and vanished in a hurry."
     },
     {
       "id": 49,
-      "german": "„Es ist alles in ihrer Einbildung, das: Sie richten nämlich niemals niemanden hin.",
-      "english": "\"It's all in her imagination, you see: she never executes anyone.\""
+      "german": "»Wir wollen weiter spielen,« sagte die Königin zu Alice, und diese, viel zu erschrocken, ein Wort zu erwiedern, folgte ihr langsam nach dem Croquet-Felde.",
+      "english": "\"Let us go on with the game,\" said the Queen to Alice, who, much too frightened to say a word in reply, slowly followed her to the croquet ground."
     },
     {
       "id": 50,
-      "german": "Los, komm!“ „Jeder sagt hier ,komm!´“ dachte Alice, als sie langsam hinterherging.",
-      "english": "\"Come on, let's go!\" \"Everyone says 'come!' here,\" thought Alice as she slowly followed."
+      "german": "Die übrigen Gäste hatten die Abwesenheit der Königin benutzt, um im Schatten auszuruhen; sobald sie sie jedoch kommen sahen, eilten sie augenblicklich zum Spiele zurück, indem die Königin einfach bemerkte, daß eine Minute Verzug ihnen das Leben kosten würde.",
+      "english": "The other guests had taken advantage of the Queen's absence to rest in the shade; but as soon as they saw her coming, they hurried back to the game at once, the Queen simply remarking that a minute's delay would cost them their lives."
     },
     {
       "id": 51,
-      "german": "„Ich bin niemals so herumkomman- diert worden, in meinem ganzen Leben nicht!“ Sie waren nicht weit gegangen, als sie in der Ferne die Falsche Suppenschildkröte traurig und einsam auf ei- nem kleinen Felsvorsprung sitzen sahen, und als sie näher kamen, konnte Alice sie seufzen hören, als breche ihr das Herz.",
-      "english": "\"I have never been commanded around like this in my whole life!\" They had not gone far when they saw the Mock Turtle sitting sadly and lonely on a small rock ledge in the distance, and as they got closer, Alice could hear her sighing as if her heart were breaking."
+      "german": "Die ganze Zeit, wo sie spielten, hörte die Königin nicht auf, mit den andern Spielern zu zanken und zu schreien: »Schlagt ihm den Kopf ab!« oder: »Schlagt ihr den Kopf ab!«",
+      "english": "All the time they were playing, the Queen never stopped quarrelling with the other players and shouting: \"Off with his head!\" or: \"Off with her head!\""
     },
     {
       "id": 52,
-      "german": "Sie tat Alice mächtig leid.",
-      "english": "She felt very sorry for Alice."
+      "german": "Diejenigen, welche sie verurtheilt hatte, wurden von den Soldaten in Verwahrsam geführt, die natürlich dann aufhören mußten, die Bogen zu bilden, so daß nach ungefähr einer halben Stunde keine Bogen mehr übrig waren, und alle Spieler, außer dem Könige, der Königin und Alice, in Verwahrsam und zum Tode verurtheilt waren.",
+      "english": "Those whom she had sentenced were taken into custody by the soldiers, who of course then had to stop being arches, so that after about half an hour there were no arches left, and all the players, except the King, the Queen and Alice, were in custody and sentenced to death."
     },
     {
       "id": 53,
-      "german": "„Was hat sie denn für Kummer?“ fragte sie den Greif.",
-      "english": "\"What is she sad about?\" she asked the Griffin."
+      "german": "Da hörte die Königin, ganz außer Athem, auf, und sagte zu Alice: »Hast du die Falsche Schildkröte schon gesehen?«",
+      "english": "Then the Queen stopped, quite out of breath, and said to Alice: \"Have you seen the Mock Turtle yet?\""
     },
     {
       "id": 54,
-      "german": "Und der Greif antwortete mit fast den gleichen Worten wie zuvor: „Es ist alles in ihrer Einbildung, das: Sie hat nämlich kei- nen Kummer nicht.",
-      "english": "And the Griffin replied with almost the same words as before: \"It's all in her imagination, you see: she has no sorrow at all.\""
+      "german": "»Nein,« sagte Alice.",
+      "english": "\"No,\" said Alice."
     },
     {
       "id": 55,
-      "german": "Los, komm!“ So gingen sie auf die Falsche Suppenschildkröte zu, die sie mit großen, tränenerfüllten Augen ansah, aber nichts sagte.",
-      "english": "\"Come on, let's go!\" So they went towards the Mock Turtle, who looked at them with large, tear-filled eyes but said nothing."
+      "german": "»Ich weiß nicht einmal, was eine Falsche Schildkröte ist.«",
+      "english": "\"I do not even know what a Mock Turtle is.\""
     },
     {
       "id": 56,
-      "german": "„Diese junge Dame hier,“ sagte der Greif, „sie will deine Geschichte will sie hören.“ „Ich werde sie ihr erzählen,“ sagte die Falsche Sup- penschildkröte mit tiefer, hohler Stimme.",
-      "english": "\"This young lady here,\" said the Griffin, \"she wants to hear your story.\" \"I will tell it to her,\" said the Mock Turtle in a deep, hollow voice."
+      "german": "»Es ist das, woraus falsche Schildkrötensuppe gemacht wird,« sagte die Königin.",
+      "english": "\"It is what mock turtle soup is made from,\" said the Queen."
     },
     {
       "id": 57,
-      "german": "„Setzt euch hin, ihr beide, und sprecht kein Wort, bis ich fertig bin.“ So setzten sie sich hin, und für einige Minuten sprach niemand, so daß Alice dachte: „Ich weiß nicht, wie sie jemals fertig werden kann, wenn sie nicht anfängt.“ Aber sie wartete geduldig.",
-      "english": "\"Sit down, both of you, and don't say a word until I am finished.\" So they sat down, and for a few minutes no one spoke, so that Alice thought: \"I don't know how she can ever finish if she doesn't start.\" But she waited patiently."
+      "german": "»Ich habe weder eine gesehen, noch von einer gehört,« sagte Alice.",
+      "english": "\"I have neither seen one nor heard of one,\" said Alice."
     },
     {
       "id": 58,
-      "german": "„Einst,“ sagte endlich die Falsche Suppenschildkröte mit einem tiefen Seufzer, „war ich echt.“ Diesen Worten folgte ein sehr langes Schweigen, das nur von dem gelegentlichen Ausruf „Hjckrr!“ des Greifen und von dem fortwährenden schweren Schluchzen der Falschen Suppenschildkröte unterbrochen wurde.",
-      "english": "\"Once,\" said the Mock Turtle finally with a deep sigh, \"I was real.\" These words were followed by a very long silence, interrupted only by the occasional exclamation of \"Hjckrr!\" from the Griffin and the continuous heavy sobbing of the Mock Turtle."
+      "german": "»Komm schnell,« sagte die Königin, »sie soll dir ihre Geschichte erzählen.«",
+      "english": "\"Come quickly,\" said the Queen, \"it shall tell you its story.\""
     },
     {
       "id": 59,
-      "german": "Alice war nahe daran, aufzustehen und zu sagen: „Danke, Madame, für Ihre interessante Geschichte,“ aber sie konnte nicht anders als glauben, da müsse noch etwas kommen; deshalb blieb sie sitzen und sagte nichts.",
-      "english": "Alice was close to getting up and saying, \"Thank you, madam, for your interesting story,\" but she could not help but believe that there must be more to come; therefore, she remained seated and said nothing."
+      "german": "Als sie mit einander fortgingen, hörte Alice den König leise zu der ganzen Versammlung sagen: »Ihr seid Alle begnadigt!«",
+      "english": "As they walked off together, Alice heard the King say quietly to the whole assembly: \"You are all pardoned!\""
     },
     {
       "id": 60,
-      "german": "„Als wir klein waren,“ fuhr endlich die Falsche Suppenschildkröte ruhiger fort, obwohl sie noch ab und zu ein wenig schluchzte, „gingen wir im Meer zur Schule.",
-      "english": "\"When we were little,\" the Mock Turtle finally continued more calmly, although she still sobbed a little now and then, \"we went to school in the sea.\""
+      "german": "»Ach, das ist ein Glück!« sagte sie für sich, denn sie war über die vielen Enthauptungen, welche die Königin angeordnet hatte, ganz außer sich gewesen.",
+      "english": "\"Oh, that is lucky!\" she said to herself, for she had been quite upset about the many beheadings that the Queen had ordered."
     },
     {
       "id": 61,
-      "german": "Der Lehrer war eine alte Schildkröte – wir pflegten ihn Seeelefant zu nennen –“ „Warum nannten Sie ihn See-Elefant, wenn er keiner war?“ fragte Alice.",
-      "english": "The teacher was an old turtle – we used to call him sea elephant – “Why did you call him sea elephant if he wasn't one?” asked Alice."
+      "german": "Sie kamen bald zu einem Greifen, der in der Sonne lag und schlief.",
+      "english": "They soon came to a Gryphon that was lying asleep in the sun."
     },
     {
       "id": 62,
-      "german": "„Wir nannten ihn Seeelefant, weil er immer sagte, daß er die Meeresschule mit der Seele fand,“ sagte die Fal- sche Suppenschildkröte verärgert, „du bist wirklich sehr dumm!“ „Du solltest dich schämen, eine so simple Frage zu stellen,“ fügte der Greif hinzu, und dann saßen beide schweigend da und sahen die arme Alice an, die am liebsten in die Erde gesunken wäre.",
-      "english": "“We called him sea elephant because he always said that he found the sea school with his soul,” said the false soup turtle angrily, “you are really very stupid!” “You should be ashamed to ask such a simple question,” added the griffin, and then both sat there silently looking at poor Alice, who would have preferred to sink into the ground."
+      "german": "(Wenn ihr nicht wißt, was ein Greif ist, seht euch das Bild an.)",
+      "english": "(If you do not know what a gryphon is, look at the picture.)"
     },
     {
       "id": 63,
-      "german": "Schließlich sagte der Greif zu der Falschen Suppenschildkröte: „Mach weiter, Alte!",
-      "english": "Finally, the griffin said to the false soup turtle: “Go on, old one!"
+      "german": "»Auf, du Faulpelz,« sagte die Königin, »und bringe dies kleine Fräulein zu der falschen Schildkröte, sie möchte gern ihre Geschichte hören.",
+      "english": "\"Get up, you lazybones,\" said the Queen, \"and take this little lady to the Mock Turtle, she would like to hear its story."
     },
     {
       "id": 64,
-      "german": "Vertrödel nicht den ganzen Tag damit!“ und sie fuhr mit diesen Worten fort: – „Ja, wir gingen im Meer zur Schule, obwohl du es vielleicht nicht glaubst –“ „Ich habe nie gesagt, daß ich es nicht glaube!“ unterbrach Alice.",
-      "english": "Don’t waste the whole day on it!” and she continued with these words: – “Yes, we went to school in the sea, although you might not believe it –” “I never said I didn’t believe it!” interrupted Alice."
+      "german": "Ich muß zurück und nach einigen Hinrichtungen sehen, die ich angeordnet habe;« damit ging sie fort und ließ Alice mit dem Greifen allein.",
+      "english": "I must go back and see to some executions that I have ordered;\" with that she went off and left Alice alone with the Gryphon."
     },
     {
       "id": 65,
-      "german": "„Du hast es gesagt,“ sagte die Falsche Suppenschildkröte.",
-      "english": "“You did say it,” said the false soup turtle."
+      "german": "Der Anblick des Thieres gefiel Alice nicht recht; aber im Ganzen genommen, dachte sie, würde es eben so sicher sein, bei ihm zu bleiben, als dieser grausamen Königin zu folgen, sie wartete also.",
+      "english": "Alice did not quite like the look of the animal; but on the whole, she thought, it would be just as safe to stay with it as to follow that cruel Queen, so she waited."
     },
     {
       "id": 66,
-      "german": "„Halt den Mund!“ setzte der Greif hinzu, bevor Alice antworten konnte.",
-      "english": "“Shut up!” added the griffin before Alice could respond."
+      "german": "Der Greif richtete sich auf und rieb sich die Augen: darauf sah er der Königin nach, bis sie verschwunden war; dann schüttelte er sich.",
+      "english": "The Gryphon sat up and rubbed its eyes: then it looked after the Queen until she was out of sight; then it shook itself."
     },
     {
       "id": 67,
-      "german": "Die Falsche Suppenschildkröte fuhr fort: „Wir genossen die beste Ausbildung – wir gingen nämlich jeden Tag zur Schule –“ „Ich war auch in einer Tagesschule“, sagte Alice.",
-      "english": "The false soup turtle continued: “We received the best education – we went to school every day –” “I was also in a day school,” said Alice."
+      "german": "»Ein köstlicher Spaß!« sagte der Greif, halb zu sich selbst, halb zu Alice.",
+      "english": "\"What fun!\" said the Gryphon, half to itself, half to Alice."
     },
     {
       "id": 68,
-      "german": "„Darauf brauchen Sie sich gar nichts einzubilden.“ „Mit Extras?“ fragte die Falsche Suppenschildkröte etwas besorgt.",
-      "english": "“You don’t need to imagine anything about that.” “With extras?” asked the false soup turtle somewhat worried."
+      "german": "»Was ist ein Spaß?« fragte Alice.",
+      "english": "\"What is fun?\" asked Alice."
     },
     {
       "id": 69,
-      "german": "„Ja,“ sagte Alice, „wir hatten Französisch und Musik.“ „Und Wäschewaschen?“ fragte die Falsche Suppenschildkröte.",
-      "english": "“Yes,” said Alice, “we had French and music.” “And laundry?” asked the false soup turtle."
+      "german": "»Sie,« sagte der Greif.",
+      "english": "\"She is,\" said the Gryphon."
     },
     {
       "id": 70,
-      "german": "„Natürlich nicht!“ sagte Alice indigniert.",
-      "english": "“Of course not!” said Alice indignantly."
+      "german": "»Es ist Alles ihre Einbildung, das: Niemand wird niemals nicht hingerichtet.",
+      "english": "\"It is all her imagination, that: nobody never gets executed."
     },
     {
       "id": 71,
-      "german": "„Aha!",
-      "english": "“Aha!"
+      "german": "Komm schnell.«",
+      "english": "Come quickly.\""
     },
     {
       "id": 72,
-      "german": "Dann war deine keine wirklich gute Schule,“ sagte die Falsche Suppenschildkröte mit großer Erleich - terung „Denn bei unserer stand am Ende der Rechnung ,Französisch, Musik und Wäschewaschen – extra´.“ „Das können Sie aber nicht oft benötigt haben,“ sagte Alice, „wenn Sie auf dem Meeresgrund lebten.“ „Ich konnte es mir nicht leisten, es zu lernen,“ sagte die Falsche Suppenschildkröte seufzend.",
-      "english": "Then yours wasn’t really a good school,” said the false soup turtle with great relief “Because at ours, the bill at the end included ‘French, music, and laundry – extra’.” “But you couldn’t have needed that often,” said Alice, “if you lived on the seabed.” “I couldn’t afford to learn it,” said the false soup turtle with a sigh."
+      "german": "»Jeder sagte hier, komm schnell,« dachte Alice, indem sie ihm langsam nachging, »so viel bin ich in meinem Leben nicht hin und her kommandirt worden, nein, in meinem ganzen Leben nicht!«",
+      "english": "\"Everybody here says 'come quickly',\" thought Alice as she slowly followed it, \"I have never been ordered about so much in my life, no, never in my whole life!\""
     },
     {
       "id": 73,
-      "german": "„Ich hatte nur die Pflichtfächer.“ „Welche waren das?“ fragte Alice.",
-      "english": "“I only had the compulsory subjects.” “What were they?” asked Alice."
+      "german": "Sie brauchten nicht weit zu gehen, als sie schon die falsche Schildkröte in der Entfernung sahen, wie sie einsam und traurig auf einem Felsenriffe saß; und als sie näher kamen, hörte Alice sie seufzen, als ob ihr das Herz brechen wollte.",
+      "english": "They did not have to go far before they saw the Mock Turtle in the distance, sitting lonely and sad on a rocky ledge; and as they came nearer, Alice heard it sighing as if its heart would break."
     },
     {
       "id": 74,
-      "german": "„Zunächst natürlich Lehnen und Schreiten,“ erwiderte die Falsche Suppenschildkröte, „und dann die ver - schiedenen Arten der Arithmetik – Wattieren, Suppe rühren, Mutti plissieren und Dirigieren.“ „Ich habe noch nie etwas von ,Mutti plissieren´ gehört,“ sagte Alice.",
-      "english": "“First of all, of course, leaning and striding,” replied the false soup turtle, “and then the various kinds of arithmetic – wattling, stirring soup, mother pleating, and conducting.” “I’ve never heard of ‘mother pleating’,” said Alice."
+      "german": "Sie bedauerte sie herzlich.",
+      "english": "She pitied it with all her heart."
     },
     {
       "id": 75,
-      "german": "„Was ist das?“ Der Greif hob vor Überraschung die Klauen.",
-      "english": "“What is that?” The griffin raised his claws in surprise."
+      "german": "»Was für einen Kummer hat sie?« fragte sie den Greifen, und der Greif antwortete, fast in denselben Worten wie zuvor: »Es ist Alles ihre Einbildung, das; sie hat keinen Kummer nicht.",
+      "english": "\"What is its sorrow?\" she asked the Gryphon, and the Gryphon answered, in almost the same words as before: \"It is all its imagination, that; it hasn't got no sorrow."
     },
     {
       "id": 76,
-      "german": "„Noch nie etwas von ,Mutti plissieren´ gehört!“ rief er aus.",
-      "english": "\"Never heard of 'Mummy pleating'!\" he exclaimed."
+      "german": "Komm schnell.«",
+      "english": "Come quickly.\""
     },
     {
       "id": 77,
-      "german": "„Du weißt aber, was Stoff plissieren ist, nehme ich an?“ „Ja,“ sagte Alice zögernd, „es bedeutet – in den Stoff – viele Falten machen.“ „Na also,“ fuhr der Greif fort, „wenn du nicht weißt, was Mutti plissieren ist, bist du eine dumme Trine.“ Alice fühlte sich nicht ermutigt, weiter danach zu fragen; deshalb wandte sie sich der Falschen Suppenschild- kröte zu und sagte: „Was mußten Sie sonst noch lernen?“ „Also wir hatten hysterische Lektionen,“ erwiderte die Falsche Suppenschildkröte und zählte die Fächer an ihren Flossen ab; „– alte und neue, mit Seeographie; außerdem Hundsunterricht – dieser Lehrer war ein alter Zitteraal, der einmal in der Woche kam: er brachte uns Streicheln und Hundsgeschichte bei, aber auch Prah- len in Mehl.“ „Wie war das denn?“ fragte Alice.",
-      "english": "\"But you know what pleating fabric is, I assume?\" \"Yes,\" Alice said hesitantly, \"it means – making many folds in the fabric.\" \"Well then,\" the Gryphon continued, \"if you don't know what Mummy pleating is, you're a silly Trine.\" Alice did not feel encouraged to ask further; therefore, she turned to the Mock Turtle and said, \"What else did you have to learn?\" \"Well, we had hysterical lessons,\" replied the Mock Turtle, counting the subjects on her flippers; \"– old and new, with seaography; also dog lessons – this teacher was an old eel who came once a week: he taught us petting and dog history, but also boasting in flour.\" \"What was that like?\" Alice asked."
+      "german": "Sie gingen also an die falsche Schildkröte heran, die sie mit thränenschweren Augen anblickte, aber nichts sagte.",
+      "english": "So they went up to the Mock Turtle, which looked at them with eyes heavy with tears but said nothing."
     },
     {
       "id": 78,
-      "german": "„Ich kann dir das jetzt nicht vormachen,“ sagte die Falsche Suppenschildkröte.",
-      "english": "\"I can't demonstrate that to you now,\" said the Mock Turtle."
+      "german": "»Die kleine Mamsell hier,« sprach der Greif, »sie sagt, sie möchte gern deine Geschichte wissen, sagt sie.«",
+      "english": "\"This little miss here,\" said the Gryphon, \"she says she would like to know your story, she says.\""
     },
     {
       "id": 79,
-      "german": "„Ich habe kein Mehl da.",
-      "english": "\"I don't have any flour here.\""
+      "german": "»Ich will sie ihr erzählen,« sprach die falsche Schildkröte mit tiefer, hohler Stimme; »setzt euch beide her und sprecht kein Wort, bis ich fertig bin.«",
+      "english": "\"I will tell it to her,\" said the Mock Turtle in a deep, hollow voice; \"sit down here, both of you, and do not say a word until I have finished.\""
     },
     {
       "id": 80,
-      "german": "Und der Greif hat es gar nicht erst gelernt.“ „Keine Zeit,“ sagte der Greif.",
-      "english": "And the Gryphon never learned it at all.\" \"No time,\" said the Gryphon."
+      "german": "Gut, sie setzten sich hin und Keiner sprach mehre Minuten lang.",
+      "english": "So they sat down, and nobody spoke for several minutes."
     },
     {
       "id": 81,
-      "german": "„Ich ging aber zu dem Klassik-Lehrer.",
-      "english": "\"But I went to the classical teacher."
+      "german": "Alice dachte bei sich: »Ich begreife nicht, wie sie je fertig werden kann, wenn sie nicht anfängt.«",
+      "english": "Alice thought to herself: \"I do not see how it can ever finish if it does not begin.\""
     },
     {
       "id": 82,
-      "german": "Das war ein alter Krebs war das.“ „Ich ging niemals zu ihm,“ sagte die Falsche Suppenschildkröte seufzend.",
-      "english": "That was an old crab.\" \"I never went to him,\" said the Mock Turtle with a sigh."
+      "german": "Aber sie wartete geduldig.",
+      "english": "But she waited patiently."
     },
     {
       "id": 83,
-      "german": "„Er soll nie schiech oder höhnisch gewesen sein, sagt man.“ „Das stimmt, das stimmt,“ sagte der Greif und war nun an der Reihe zu seufzen; und beide Geschöpfe bargen ihre Gesichter in den Pfoten.",
-      "english": "\"He was never said to be nasty or mocking, they say.\" \"That's true, that's true,\" said the Gryphon and it was now his turn to sigh; and both creatures buried their faces in their paws."
+      "german": "»Einst,« sagte die falsche Schildkröte endlich mit einem tiefen Seufzer, »war ich eine wirkliche Schildkröte.«",
+      "english": "\"Once,\" said the Mock Turtle at last with a deep sigh, \"I was a real turtle.\""
     },
     {
       "id": 84,
-      "german": "„Und wieviele Stunden am Tag hatten Sie Unterricht?“ fragte Alice, um schnell das Thema zu wechseln.",
-      "english": "\"And how many hours a day did you have lessons?\" Alice asked to quickly change the subject."
+      "german": "Auf diese Worte folgte ein sehr langes Schweigen, nur hin und wieder unterbrochen durch den Ausruf des Greifen »Hjckrrh!« und durch das heftige Schluchzen der falschen Schildkröte.",
+      "english": "These words were followed by a very long silence, broken only now and then by the Gryphon's cry of \"Hjckrrh!\" and by the violent sobbing of the Mock Turtle."
     },
     {
       "id": 85,
-      "german": "„Zehn Stunden am ersten Tag,“ sagte die Falsche Suppenschildkröte, „neun am nächsten, und so weiter.“ „Was für ein seltsamer Stundenplan!“ rief Alice aus.",
-      "english": "\"Ten hours on the first day,\" said the Mock Turtle, \"nine the next, and so on.\" \"What a strange timetable!\" Alice exclaimed."
+      "german": "Alice wäre beinah aufgestanden und hätte gesagt: »Danke sehr für die interessante Geschichte!« aber sie konnte nicht umhin zu denken, daß doch noch etwas kommen müsse; daher blieb sie sitzen und sagte nichts.",
+      "english": "Alice nearly got up and said: \"Thank you very much for the interesting story!\" but she could not help thinking that there must be something more to come; so she stayed sitting and said nothing."
     },
     {
       "id": 86,
-      "german": "„Deshalb werden sie ja auch Stunden genannt,“ bemerkte der Greif, „weil den Schülern jeden Tag eine wei- tere gestundet wird.“ Das war für Alice eine ganz neue Idee, und sie dachte ein wenig darüber nach, bevor sie ihre nächste Bemer- kung machte.",
-      "english": "\"That's why they're called hours,\" remarked the Gryphon, \"because a further hour is granted to the students every day.\" This was a completely new idea for Alice, and she thought a little about it before making her next remark."
+      "german": "»Als wir klein waren,« sprach die falsche Schildkröte endlich weiter, und zwar ruhiger, obgleich sie noch hin und wieder schluchzte, »gingen wir zur Schule in der See.",
+      "english": "\"When we were little,\" the Mock Turtle went on at last, more calmly, although it still sobbed now and then, \"we went to school in the sea."
     },
     {
       "id": 87,
-      "german": "„Dann muß der elfte Tag ein Ferientag gewesen sein?“ „Natürlich,“ sagte die Falsche Suppenschildkröte.",
-      "english": "\"Then the eleventh day must have been a holiday?\" \"Of course,\" said the Mock Turtle."
+      "german": "Die Lehrerin war eine alte Schildkröte – wir nannten sie Mamsell Schalthier –«",
+      "english": "The teacher was an old turtle – we called her Miss Shellfish –\""
     },
     {
       "id": 88,
-      "german": "„Und wie verfuhren Sie am zwölften?“ fragte Alice gespannt weiter.",
-      "english": "\"And how did you proceed on the twelfth?\" Alice continued eagerly."
+      "german": "»Warum nanntet ihr sie Mamsell Schalthier?« fragte Alice.",
+      "english": "\"Why did you call her Miss Shellfish?\" asked Alice."
     },
     {
       "id": 89,
-      "german": "„Genug davon!“ unterbrach der Greif sehr entschieden.",
-      "english": "\"Enough of that!\" the Gryphon interrupted very decisively."
+      "german": "»Sie schalt hier oder sie schalt da alle Tage, darum,« sagte die falsche Schildkröte ärgerlich; »du bist wirklich sehr dumm.«",
+      "english": "\"She scolded here or she scolded there every day, that is why,\" said the Mock Turtle angrily (\"Schalthier\", shellfish, sounds like \"schalt hier\", scolded here); \"you really are very stupid.\""
     },
     {
       "id": 90,
-      "german": "„Erzähl' ihr jetzt von den Spielen.“",
-      "english": "\"Tell her now about the games.\""
+      "german": "»Du solltest dich schämen, eine so dumme Frage zu thun,« setzte der Greif hinzu, und dann saßen beide und sahen schweigend die arme Alice an, die in die Erde hätte sinken mögen.",
+      "english": "\"You ought to be ashamed of asking such a stupid question,\" added the Gryphon, and then they both sat and looked in silence at poor Alice, who wished she could sink into the ground."
+    },
+    {
+      "id": 91,
+      "german": "Endlich sagte der Greif zu der falschen Schildkröte: »Fahr' zu, alte Kutsche!",
+      "english": "At last the Gryphon said to the Mock Turtle: \"Drive on, old coach!"
+    },
+    {
+      "id": 92,
+      "german": "Laß uns nicht den ganzen Tag warten!«",
+      "english": "Do not keep us waiting all day!\""
+    },
+    {
+      "id": 93,
+      "german": "Und sie fuhr in folgenden Worten fort:",
+      "english": "And it went on in the following words:"
+    },
+    {
+      "id": 94,
+      "german": "»Ja, wir gingen zur Schule, in der See, ob ihr es glaubt oder nicht –«",
+      "english": "\"Yes, we went to school in the sea, whether you believe it or not –\""
+    },
+    {
+      "id": 95,
+      "german": "»Ich habe nicht gesagt, daß ich es nicht glaubte,« unterbrach sie Alice.",
+      "english": "\"I did not say that I did not believe it,\" Alice interrupted."
+    },
+    {
+      "id": 96,
+      "german": "»Ja, das hast du,« sagte die falsche Schildkröte.",
+      "english": "\"Yes, you did,\" said the Mock Turtle."
+    },
+    {
+      "id": 97,
+      "german": "»Halt' den Mund!« fügte der Greif hinzu, ehe Alice antworten konnte.",
+      "english": "\"Hold your tongue!\" added the Gryphon before Alice could answer."
+    },
+    {
+      "id": 98,
+      "german": "Die falsche Schildkröte fuhr fort.",
+      "english": "The Mock Turtle went on."
+    },
+    {
+      "id": 99,
+      "german": "»Wir gingen in die allerbeste Schule; wir hatten vier und zwanzig Stunden regelmäßig jeden Tag.«",
+      "english": "\"We went to the very best school; we had twenty-four hours regularly every day.\""
+    },
+    {
+      "id": 100,
+      "german": "»Das haben wir auf dem Lande auch,« sagte Alice, »darauf brauchst du dir nicht so viel einzubilden.«",
+      "english": "\"We have that on land too,\" said Alice, \"you need not be so proud of that.\""
+    },
+    {
+      "id": 101,
+      "german": "»Habt ihr auch Privatstunden außerdem?« fragte die falsche Schildkröte etwas kleinlaut.",
+      "english": "\"Do you have private lessons besides?\" asked the Mock Turtle, a little subdued."
+    },
+    {
+      "id": 102,
+      "german": "»Ja,« sagte Alice, »Französisch und Klavier.«",
+      "english": "\"Yes,\" said Alice, \"French and piano.\""
+    },
+    {
+      "id": 103,
+      "german": "»Und Wäsche?« sagte die falsche Schildkröte.",
+      "english": "\"And washing?\" said the Mock Turtle."
+    },
+    {
+      "id": 104,
+      "german": "»Ich dächte gar!« sagte Alice entrüstet.",
+      "english": "\"Certainly not!\" said Alice indignantly."
+    },
+    {
+      "id": 105,
+      "german": "»Ah! dann gehst du in keine wirklich gute Schule,« sagte die falsche Schildkröte sehr beruhigt.",
+      "english": "\"Ah! then you do not go to a really good school,\" said the Mock Turtle, greatly relieved."
+    },
+    {
+      "id": 106,
+      "german": "»In unserer Schule stand immer am Ende der Rechnung, »Französisch, Klavierspielen, Wäsche – extra.«",
+      "english": "\"At our school it always said at the end of the bill: 'French, piano playing, washing – extra.'\""
+    },
+    {
+      "id": 107,
+      "german": "»Das könnt ihr nicht sehr nöthig gehabt haben,« sagte Alice, »wenn ihr auf dem Grunde des Meeres wohntet.«",
+      "english": "\"You cannot have needed that very much,\" said Alice, \"if you lived at the bottom of the sea.\""
+    },
+    {
+      "id": 108,
+      "german": "»Ich konnte keine Privatstunden bezahlen,« sagte die falsche Schildkröte mit einem Seufzer.",
+      "english": "\"I could not afford private lessons,\" said the Mock Turtle with a sigh."
+    },
+    {
+      "id": 109,
+      "german": "»Ich nahm nur den regelmäßigen Unterricht.«",
+      "english": "\"I only took the regular course.\""
+    },
+    {
+      "id": 110,
+      "german": "»Und was war das?« fragte Alice.",
+      "english": "\"And what was that?\" asked Alice."
+    },
+    {
+      "id": 111,
+      "german": "»Legen und Treiben, natürlich, zu allererst,« erwiederte die falsche Schildkröte; »und dann die vier Abtheilungen vom Rechnen: Zusehen, Abziehen, Vervielfraßen und Stehlen.«",
+      "english": "\"Laying and Drifting, of course, to begin with,\" replied the Mock Turtle; \"and then the four branches of arithmetic: Watching, Taking Away, Gluttonication and Stealing.\""
+    },
+    {
+      "id": 112,
+      "german": "»Ich habe nie von Vervielfraßen gehört,« warf Alice ein.",
+      "english": "\"I have never heard of Gluttonication,\" Alice put in."
+    },
+    {
+      "id": 113,
+      "german": "»Was ist das?«",
+      "english": "\"What is that?\""
+    },
+    {
+      "id": 114,
+      "german": "Der Greif erhob beide Klauen voller Verwunderung.",
+      "english": "The Gryphon raised both its claws in amazement."
+    },
+    {
+      "id": 115,
+      "german": "»Nie von Vervielfraßen gehört!« rief er aus.",
+      "english": "\"Never heard of Gluttonication!\" it exclaimed."
+    },
+    {
+      "id": 116,
+      "german": "»Du weißt, was Verhungern ist? vermuthe ich.«",
+      "english": "\"You know what starvation is, I suppose?\""
+    },
+    {
+      "id": 117,
+      "german": "»Ja,« sagte Alice unsicher, »es heißt – nichts – essen – und davon – sterben.«",
+      "english": "\"Yes,\" said Alice uncertainly, \"it means – eating – nothing – and – dying of it.\""
+    },
+    {
+      "id": 118,
+      "german": "»Nun,« fuhr der Greif fort, »wenn du nicht verstehst, was Vervielfraßen ist, dann bist du ein Pinsel.«",
+      "english": "\"Well,\" the Gryphon went on, \"if you do not understand what Gluttonication is, then you are a simpleton.\""
+    },
+    {
+      "id": 119,
+      "german": "Alice hatte allen Muth verloren, sich weiter danach zu erkundigen, und wandte sich daher an die falsche Schildkröte mit der Frage: »Was hattet ihr sonst noch zu lernen?«",
+      "english": "Alice had lost all courage to ask any more about it, so she turned to the Mock Turtle with the question: \"What else did you have to learn?\""
+    },
+    {
+      "id": 120,
+      "german": "»Nun, erstens Gewichte,« erwiederte die falsche Schildkröte, indem sie die Gegenstände an den Pfoten aufzählte, »Gewichte, alte und neue, mit Seeographie; dann Springen – der Springelehrer war ein alter Stockfisch, der ein Mal wöchentlich zu kommen pflegte, er lehrte uns Pfoten Reiben und Unarten, meerschwimmig Springen, Schillern und Imponiren.«",
+      "english": "\"Well, first Weights,\" replied the Mock Turtle, counting off the subjects on its paws, \"Weights, ancient and modern, with Seaography; then Jumping – the jumping master was an old dried cod who used to come once a week; he taught us Paw Rubbing and Bad Manners, Jumping in the Guinea Pig Style, Shimmering and Showing Off.\""
+    },
+    {
+      "id": 121,
+      "german": "»Wie war denn das?« fragte Alice.",
+      "english": "\"What was that like?\" asked Alice."
+    },
+    {
+      "id": 122,
+      "german": "»Ich kann es dir nicht selbst zeigen,« sagte die falsche Schildkröte, »ich bin zu steif.",
+      "english": "\"I cannot show it to you myself,\" said the Mock Turtle, \"I am too stiff."
+    },
+    {
+      "id": 123,
+      "german": "Und der Greif hat es nicht gelernt.«",
+      "english": "And the Gryphon never learned it.\""
+    },
+    {
+      "id": 124,
+      "german": "»Hatte keine Zeit,« sagte der Greif; »ich hatte aber Stunden bei dem Lehrer der alten Sprachen.",
+      "english": "\"Had no time,\" said the Gryphon; \"but I had lessons with the teacher of ancient languages."
+    },
+    {
+      "id": 125,
+      "german": "Das war ein alter Barsch, ja, das war er.«",
+      "english": "He was an old perch, yes, that he was.\""
+    },
+    {
+      "id": 126,
+      "german": "»Bei dem bin ich nicht gewesen,« sagte die falsche Schildkröte mit einem Seufzer, »er lehrte Zebräisch und Greifisch, sagten sie immer.«",
+      "english": "\"I never went to him,\" said the Mock Turtle with a sigh, \"he taught Zebrew and Gryphish, they always said.\""
+    },
+    {
+      "id": 127,
+      "german": "»Das that er auch, das that er auch, und besonders Laßsein,« sagte der Greif, indem er ebenfalls seufzte, worauf beide Thiere sich das Gesicht mit den Pfoten bedeckten.",
+      "english": "\"So he did, so he did, and Letting Be especially,\" said the Gryphon, sighing as well, whereupon both animals covered their faces with their paws."
+    },
+    {
+      "id": 128,
+      "german": "»Und wie viel Schüler wart ihr denn in einer Klasse?« sagte Alice, die schnell auf einen andern Gegenstand kommen wollte.",
+      "english": "\"And how many pupils were there in your class?\" said Alice, who wanted to change the subject quickly."
+    },
+    {
+      "id": 129,
+      "german": "»Zehn den ersten Tag,« sagte die falsche Schildkröte, »neun den nächsten, und so fort.«",
+      "english": "\"Ten the first day,\" said the Mock Turtle, \"nine the next, and so on.\""
+    },
+    {
+      "id": 130,
+      "german": "»Was für eine merkwürdige Einrichtung!« rief Alice aus.",
+      "english": "\"What a strange arrangement!\" exclaimed Alice."
+    },
+    {
+      "id": 131,
+      "german": "»Das ist der Grund, warum man Lehrer hält, weil sie die Klasse von Tag zu Tag leeren.«",
+      "english": "\"That is the reason why people keep teachers (\"Lehrer\"), because they empty (\"leeren\") the class from day to day.\""
+    },
+    {
+      "id": 132,
+      "german": "Dies war ein ganz neuer Gedanke für Alice, welchen sie gründlich überlegte, ehe sie wieder eine Bemerkung machte.",
+      "english": "This was quite a new idea to Alice, and she thought it over thoroughly before she made another remark."
+    },
+    {
+      "id": 133,
+      "german": "»Den elften Tag müssen dann Alle frei gehabt haben?«",
+      "english": "\"Then everybody must have had a holiday on the eleventh day?\""
+    },
+    {
+      "id": 134,
+      "german": "»Natürlich!« sagte die falsche Schildkröte.",
+      "english": "\"Of course!\" said the Mock Turtle."
+    },
+    {
+      "id": 135,
+      "german": "»Und wie wurde es den zwölften Tag gemacht?« fuhr Alice eifrig fort.",
+      "english": "\"And how was it done on the twelfth day?\" Alice went on eagerly."
+    },
+    {
+      "id": 136,
+      "german": "»Das ist genug von Stunden,« unterbrach der Greif sehr bestimmt: »erzähle ihr jetzt etwas von den Spielen.«",
+      "english": "\"That is enough about lessons,\" the Gryphon interrupted very firmly: \"tell her something about the games now.\""
     }
   ],
   "bookId": "alice-im-wunderland",

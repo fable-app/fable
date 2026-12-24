@@ -1,390 +1,570 @@
 {
   "id": "alice-im-wunderland-ch8",
-  "titleGerman": "Der Krocketplatz der Königin",
-  "titleEnglish": "The Queen's Croquet-Ground",
+  "titleGerman": "Achtes Kapitel.",
+  "titleEnglish": "Chapter Eight.",
   "author": "Lewis Carroll",
-  "wordCount": 2436,
+  "wordCount": 2421,
   "difficulty": "B2",
   "sentences": [
     {
       "id": 1,
-      "german": "Beim Eingang zum Garten stand ein großer Rosenstock; er trug weiße Rosen, aber drei Gärtner waren eifrig damit beschäftigt, sie rot anzustreichen.",
-      "english": "At the entrance to the garden stood a large rose bush; it bore white roses, but three gardeners were eagerly busy painting them red."
+      "german": "Das Croquetfeld der Königin.",
+      "english": "The Queen's Croquet Ground."
     },
     {
       "id": 2,
-      "german": "Alice kam das sehr merkwürdig vor, und sie näherte sich, um ihnen zuzusehen, und gerade als sie herangekommen war, hörte sie einen von ihnen sagen: „Paß doch auf, Fünf!",
-      "english": "Alice found this very strange, and she approached to watch them, and just as she got closer, she heard one of them say, \"Watch out, Five!"
+      "german": "Ein großer hochstämmiger Rosenstrauch stand nahe bei'm Eingang; die Rosen, die darauf wuchsen, waren weiß, aber drei Gärtner waren damit beschäftigt, sie roth zu malen.",
+      "english": "A large, tall rose tree stood near the entrance; the roses growing on it were white, but three gardeners were busy painting them red."
     },
     {
       "id": 3,
-      "german": "Beklecker mich nicht so mit Farbe!“ „Ich konnte nichts dafür,“ sagte Fünf verdrossen, „Sieben hat mich am Ellbogen gestoßen.“ Worauf Sieben aufblickte und sagte: „So ist's richtig, Fünf!",
-      "english": "Don't splash me with paint!\" \"I couldn't help it,\" said Five sulkily, \"Seven bumped me at the elbow.\" To which Seven looked up and said, \"That's right, Five!"
+      "german": "Alice kam dies wunderbar vor, und da sie näher hinzutrat, um ihnen zuzusehen, hörte sie einen von ihnen sagen: »Nimm dich in Acht, Fünf!",
+      "english": "Alice thought this very strange, and as she went nearer to watch them, she heard one of them say: \"Look out, Five!"
     },
     {
       "id": 4,
-      "german": "Immer den anderen die Schuld in die Schuhe schieben!“ „Du hältst besser den Mund!“ sagte Fünf.",
-      "english": "Always blaming the others!\" \"You'd better shut your mouth!\" said Five."
+      "german": "Bespritze mich nicht so mit Farbe!«",
+      "english": "Do not splash paint on me like that!\""
     },
     {
       "id": 5,
-      "german": "„Erst ge- stern habe ich die Königin sagen hören, du ver- dientest geköpft zu werden!“ „Wofür?“ fragte der, der zuerst gesprochen hatte.",
-      "english": "\"Just yesterday I heard the Queen say you deserved to be beheaded!\" \"For what?\" asked the one who had spoken first."
+      "german": "»Ich konnte nicht dafür,« sagte Fünf in verdrießlichem Tone; »Sieben hat mich an den Ellbogen gestoßen.«",
+      "english": "\"I could not help it,\" said Five in a sulky tone; \"Seven bumped my elbow.\""
     },
     {
       "id": 6,
-      "german": "„Dich geht das gar nichts an, Zwei!“ sagte Sieben.",
-      "english": "\"That's none of your business, Two!\" said Seven."
+      "german": "Worauf Sieben aufsah und sagte: »Recht so, Fünf!",
+      "english": "At which Seven looked up and said: \"That's right, Five!"
     },
     {
       "id": 7,
-      "german": "„Doch, es geht ihn etwas an!“ sagte Fünf.",
-      "english": "\"Yes, it is his business!\" said Five."
+      "german": "Schiebe immer die Schuld auf andre Leute!«",
+      "english": "Always put the blame on other people!\""
     },
     {
       "id": 8,
-      "german": "„Und ich werde es ihm sagen – weil er der Köchin Tulpen- zwiebeln statt Speisezwiebeln gebracht hatte.“ Sieben warf seinen Pinsel auf die Erde und hatte ge- rade angefangen: „Also von all diesen Ungerechtig- keiten –“, als sein Blick zufällig Alice traf, die das- tand und ihnen zusah, und er brach plötzlich ab; auch die anderen drehten sich zu ihr um, und alle verneigten sich tief.",
-      "english": "\"And I will tell him – because he brought the cook tulip bulbs instead of onion bulbs.\" Seven threw his brush to the ground and had just begun: \"So about all these injustices –\", when his gaze accidentally met Alice's, who was standing and watching them, and he suddenly stopped; the others also turned to her, and all bowed deeply."
+      "german": "»Du sei nur ganz still!« sagte Fünf.",
+      "english": "\"You had better keep quiet!\" said Five."
     },
     {
       "id": 9,
-      "german": "„Würden Sie mir bitte sagen,“ sprach Alice ein wenig schüchtern, „warum Sie diese Rosen anstreichen?“ Fünf und Sieben sagten nichts, sondern schauten Zwei an.",
-      "english": "\"Would you please tell me,\" Alice said a little shyly, \"why you are painting these roses?\" Five and Seven said nothing, but looked at Two."
+      "german": "»Gestern erst hörte ich die Königin sagen, du verdientest geköpft zu werden!«",
+      "english": "\"Only yesterday I heard the Queen say you deserved to be beheaded!\""
     },
     {
       "id": 10,
-      "german": "Zwei begann mit leiser Stimme: „Ja, die Sache ist so, sehen Sie, Fräulein, das hier hätte ein roter Rosenstock sein sollen, und aus Versehen haben wir einen weißen gesetzt; und wenn die Königin es merkt, würde man uns allen den Kopf abschlagen, müssen Sie wis- sen.",
-      "english": "Two began in a quiet voice: \"Yes, the thing is, you see, Miss, this was supposed to be a red rose bush, and by mistake we planted a white one; and if the Queen finds out, we would all have our heads chopped off, you must know."
+      "german": "»Wofür?« fragte der, welcher zuerst gesprochen hatte.",
+      "english": "\"What for?\" asked the one who had spoken first."
     },
     {
       "id": 11,
-      "german": "Sie sehen also, Fräulein, wir tun unser Bestes, bevor sie kommt, um –“ In diesem Moment rief Fünf, der ängstlich über den Garten geblickt hatte: „Die Königin!",
-      "english": "So you see, Miss, we are doing our best before she comes to –\" At that moment, Five, who had been anxiously looking over the garden, shouted: \"The Queen!"
+      "german": "»Das geht dich nichts an, Zwei!« sagte Sieben.",
+      "english": "\"That is none of your business, Two!\" said Seven."
     },
     {
       "id": 12,
-      "german": "Die Königin!“ und im Nu warfen sich die drei Gärt- ner flach aufs Gesicht.",
-      "english": "The Queen!\" and in no time the three gardeners threw themselves flat on their faces."
+      "german": "»Ja, es geht ihn an!« sagte Fünf, »und ich werde es ihm sagen – dafür, daß er dem Koch Tulpenzwiebeln statt Küchenzwiebeln gebracht hat.«",
+      "english": "\"Yes, it is his business!\" said Five, \"and I will tell him – it was for bringing the cook tulip bulbs instead of onions.\""
     },
     {
       "id": 13,
-      "german": "Es waren viele Schritte zu hören, und Alice blickte eifrig umher, um die Königin zu entdecken.",
-      "english": "Many footsteps could be heard, and Alice eagerly looked around to spot the Queen."
+      "german": "Sieben warf seinen Pinsel hin und hatte eben angefangen: »Ist je eine ungerechtere Anschuldigung –« als sein Auge zufällig auf Alice fiel, die ihnen zuhörte; er hielt plötzlich inne, die andern sahen sich auch um, und sie verbeugten sich Alle tief.",
+      "english": "Seven threw down his brush and had just begun: \"Of all the unjust accusations –\" when his eye happened to fall on Alice, who was listening to them; he stopped suddenly, the others looked round too, and they all bowed low."
     },
     {
       "id": 14,
-      "german": "Zuerst kamen zehn Soldaten, die Hellebarden trugen; sie waren wie die drei Gärtner geformt: rechteckig und flach, und aus den Ecken wuchsen die Arme und Beine heraus; dann kamen die zehn Höflinge: Sie waren von oben bis unten mit Diamanten dekoriert.",
-      "english": "First came ten soldiers carrying halberds; they were shaped like the three gardeners: rectangular and flat, with arms and legs growing out of the corners; then came the ten courtiers: they were decorated from head to toe with diamonds."
+      "german": "»Wollen Sie so gut sein, mir zu sagen,« sprach Alice etwas furchtsam, »warum Sie diese Rosen malen?«",
+      "english": "\"Would you be so kind as to tell me,\" said Alice a little timidly, \"why you are painting these roses?\""
     },
     {
       "id": 15,
-      "german": "Sie gingen wie die Soldaten immer zu zweit.",
-      "english": "They walked like the soldiers always in pairs."
+      "german": "Fünf und Sieben antworteten nichts, sahen aber Zwei an.",
+      "english": "Five and Seven did not answer, but looked at Two."
     },
     {
       "id": 16,
-      "german": "Nach ihnen kamen die königlichen Kinder, es gab zehn von ihnen, und die lieben Kleinen sprangen paarweise Hand in Hand daher; sie waren alle mit Herzen geschmückt.",
-      "english": "After them came the royal children, there were ten of them, and the dear little ones jumped along hand in hand in pairs; they were all adorned with hearts."
+      "german": "Zwei fing mit leiser Stimme an: »Die Wahrheit zu gestehen, Fräulein, dies hätte hier ein rother Rosenstrauch sein sollen, und wir haben aus Versehen einen weißen gepflanzt, und wenn die Königin es gewahr würde, würden wir Alle geköpft werden, müssen Sie wissen.",
+      "english": "Two began in a low voice: \"To tell the truth, Miss, this should have been a red rose tree here, and we planted a white one by mistake, and if the Queen found out, we should all be beheaded, you must know."
     },
     {
       "id": 17,
-      "german": "Als nächstes kamen die Gäste, meistens Könige und Kö - niginnen, und unter ihnen erkannte Alice das Weiße Kaninchen; es sprach in hastiger, nervöser Weise und lä - chelte über alles, was gesagt wurde; es ging vorbei, ohne sie zu bemerken.",
-      "english": "Next came the guests, mostly kings and queens, and among them Alice recognized the White Rabbit; it spoke in a hurried, nervous manner and smiled at everything that was said; it passed by without noticing her."
+      "german": "So, sehen Sie Fräulein, versuchen wir, so gut es geht, ehe sie kommt –« In dem Augenblick rief Fünf, der ängstlich tiefer in den Garten hinein gesehen hatte: »Die Königin! die Königin!« und die drei Gärtner warfen sich sogleich flach auf's Gesicht.",
+      "english": "So you see, Miss, we are trying, as best we can, before she comes –\" At that moment Five, who had been looking anxiously further into the garden, cried: \"The Queen! the Queen!\" and the three gardeners at once threw themselves flat on their faces."
     },
     {
       "id": 18,
-      "german": "Dann folgte der Herzbube, der die Königskrone auf einem karmesinroten Samtkissen trug, und als letzte in diesem prächtigen Zug kamen DER HERZKÖNIG UND DIE HERZKÖNIGIN.",
-      "english": "Then followed the Knave of Hearts, who carried the royal crown on a crimson velvet cushion, and last in this magnificent procession came THE KING AND QUEEN OF HEARTS."
+      "german": "Es entstand ein Geräusch von vielen Schritten, und Alice blickte neugierig hin, die Königin zu sehen.",
+      "english": "There was a sound of many footsteps, and Alice looked round, curious to see the Queen."
     },
     {
       "id": 19,
-      "german": "Alice wußte nicht recht, ob sie sich auch auf das Gesicht werfen sollte wie die drei Gärtner, aber sie konnte sich nicht erinnern, jemals von einer solchen Vorschrift bei Prozessionen gehört zu haben; „und was hätte außerdem eine Prozession für einen Zweck,“ dachte sie, „wenn sich alle Leute auf das Gesicht legen müßten, so daß sie nichts sehen können?“ Also blieb sie stehen und wartete.",
-      "english": "Alice wasn't quite sure whether she should throw herself on her face like the three gardeners, but she couldn't remember ever hearing of such a rule at processions; \"and what purpose would a procession serve,\" she thought, \"if everyone had to lie on their faces so that they couldn't see anything?\" So she stood still and waited."
+      "german": "Zuerst kamen zehn Soldaten, mit Keulen bewaffnet, sie hatten alle dieselbe Gestalt wie die Gärtner, rechteckig und flach, und an den vier Ecken die Hände und Füße; danach kamen zehn Herren vom Hofe, sie waren über und über mit Diamanten bedeckt und gingen paarweise, wie die Soldaten.",
+      "english": "First came ten soldiers armed with clubs; they all had the same shape as the gardeners, rectangular and flat, with their hands and feet at the four corners; after them came ten gentlemen of the court; they were covered all over with diamonds and walked in pairs, like the soldiers."
     },
     {
       "id": 20,
-      "german": "Als die Prozession vor Alice angelangt war, hielten alle an und schauten auf sie, und die Königin sagte streng: „Wer ist das?“ Sie sagte es zum Herzbuben, der sich zur Antwort nur verneigte und lächelte.",
-      "english": "When the procession reached Alice, everyone stopped and looked at her, and the queen said sternly: \"Who is that?\" She said it to the Knave of Hearts, who only bowed and smiled in response."
+      "german": "Nach diesen kamen die königlichen Kinder, es waren ihrer zehn, und die lieben Kleinen kamen lustig gesprungen Hand in Hand, paarweise, sie waren ganz mit Herzen geschmückt.",
+      "english": "After these came the royal children; there were ten of them, and the little dears came skipping merrily along hand in hand, in pairs; they were all decorated with hearts."
     },
     {
       "id": 21,
-      "german": "„Idiot!“ sagte die Königin und schüttelte unwillig den Kopf, und an Alice gewandt fuhr sie fort: „Wie heißt du, Kind?“ „Mit Verlaub, Majestät, mein Name ist Alice,“ sagte Alice sehr höflich, aber sie fügte bei sich hinzu: „Ach was, es sind ja nur Spielkarten, ich brauche keine Angst vor ihnen zu haben!“ „Und wer sind die da?“ fragte die Königin, wobei sie auf die Gärtner zeigte, die rings um den Rosenstock la- gen; denn da ihre Gesichter unten waren und ihre Rücken dasselbe Muster zeigten wie der Rest der Spielkar - ten, konnte sie nicht wissen, ob es Gärtner waren oder Soldaten oder Höflinge oder drei ihrer eigenen Kin - der.",
-      "english": "\"Idiot!\" said the queen, shaking her head unwillingly, and turning to Alice, she continued: \"What is your name, child?\" \"With all due respect, Your Majesty, my name is Alice,\" said Alice very politely, but she added to herself: \"Oh, come on, they are just playing cards, I don't need to be afraid of them!\" \"And who are those?\" asked the queen, pointing to the gardeners who were lying around the rosebush; for since their faces were down and their backs showed the same pattern as the rest of the playing cards, she could not tell whether they were gardeners or soldiers or courtiers or three of her own children."
+      "german": "Darauf kamen die Gäste, meist Könige und Königinnen, und unter ihnen erkannte Alice das weiße Kaninchen; es unterhielt sich in etwas eiliger und aufgeregter Weise, lächelte bei Allem, was gesagt wurde und ging vorbei, ohne sie zu bemerken.",
+      "english": "Then came the guests, mostly kings and queens, and among them Alice recognised the White Rabbit; it was talking in a rather hurried and excited way, smiled at everything that was said and went by without noticing her."
     },
     {
       "id": 22,
-      "german": "„Woher soll ich das wissen?“sagte Alice, überrascht von ihrer eigenen Courage.",
-      "english": "\"How should I know?\" said Alice, surprised by her own courage."
+      "german": "Darauf folgte der Coeur-Bube, der die königliche Krone auf einem rothen Sammetkissen trug, und zuletzt in diesem großartigen Zuge kamen der Herzenskönig und die Herzenskönigin.",
+      "english": "Then followed the Knave of Hearts, who was carrying the royal crown on a red velvet cushion, and last in this grand procession came the King of Hearts and the Queen of Hearts."
     },
     {
       "id": 23,
-      "german": "„Das geht mich doch nichts an.“ Die Königin wurde rot vor Zorn, und nachdem sie Alice eine Weile gleich einer wilden Bestie angeglotzt hatte, begann sie zu schreien: „Herunter mit ihrem Kopf!",
-      "english": "\"That doesn't concern me.\" The queen turned red with anger, and after staring at Alice for a while like a wild beast, she began to scream: \"Off with their heads!"
+      "german": "Alice wußte nicht recht, ob sie sich nicht flach auf's Gesicht legen müsse, wie die drei Gärtner; aber sie konnte sich nicht erinnern, je von einer solchen Sitte bei Festzügen gehört zu haben.",
+      "english": "Alice did not quite know whether she ought to lie down flat on her face like the three gardeners; but she could not remember ever having heard of such a custom at processions."
     },
     {
       "id": 24,
-      "german": "Herunter mit –“ „Blödsinn!“ sagte Alice sehr laut und entschieden, und die Königin verstummte.",
-      "english": "Off with –\" \"Nonsense!\" said Alice very loudly and firmly, and the queen fell silent."
+      "german": "»Und außerdem, wozu gäbe es überhaupt Aufzüge,« dachte sie, »wenn alle Leute flach auf dem Gesichte liegen müßten, so daß sie sie nicht sehen könnten?«",
+      "english": "\"And besides, what would be the use of processions at all,\" she thought, \"if everybody had to lie flat on their faces, so that they could not see them?\""
     },
     {
       "id": 25,
-      "german": "Der König legte ihr seine Hand auf den Arm und sagte schüchtern: „Bedenke doch, meine Liebe: sie ist nur ein Kind!“ Die Königin wandte sich wütend von ihm ab und sagte zu dem Buben: „Dreh sie um!“ Der Bube tat es sehr vorsichtig mit einem Fuß.",
-      "english": "The king placed his hand on her arm and said shyly: \"Consider, my dear: she is only a child!\" The queen angrily turned away from him and said to the Knave: \"Turn her around!\" The Knave did so very carefully with one foot."
+      "german": "Sie blieb also stehen, wo sie war, und wartete.",
+      "english": "So she stayed standing where she was and waited."
     },
     {
       "id": 26,
-      "german": "„Steht auf!“ sagte die Königin mit schriller, lauter Stimme, und die drei Gärtner sprangen sofort auf die Füße und begannen, sich vor dem König, der Königin, den königlichen Kindern und jedem anderen zu verbeugen.",
-      "english": "\"Get up!\" said the queen in a shrill, loud voice, and the three gardeners immediately jumped to their feet and began to bow before the king, the queen, the royal children, and everyone else."
+      "german": "Als der Zug bei ihr angekommen war, blieben Alle stehen und sahen sie an, und die Königin sagte strenge: »Wer ist das?«",
+      "english": "When the procession reached her, everybody stopped and looked at her, and the Queen said sternly: \"Who is that?\""
     },
     {
       "id": 27,
-      "german": "„Laßt das sein!“ kreischte die Königin.",
-      "english": "\"Stop that!\" screeched the queen."
+      "german": "Sie hatte den Coeur-Buben gefragt, der statt aller Antwort nur lächelte und Kratzfüße machte.",
+      "english": "She had asked the Knave of Hearts, who only smiled and bowed and scraped instead of answering."
     },
     {
       "id": 28,
-      "german": "„Ihr macht mich schwindlig.“ Und dann fuhr sie, zu dem Rosenstock tretend, fort: „Was habt ihr hier gemacht?“ „Mit Verlaub, Majestät,“ sagte Zwei sehr demütig und ließ sich auf ein Knie nieder, während er sprach, „wir haben versucht –“ „Ich sehe schon!“ sagte die Königin, die inzwischen die Rosen untersucht hatte.",
-      "english": "\"You make me dizzy.\" And then, stepping towards the rosebush, she continued: \"What have you done here?\" \"With all due respect, Your Majesty,\" said Two very humbly and knelt down while he spoke, \"we tried –\" \"I can see that!\" said the queen, who had meanwhile examined the roses."
+      "german": "»Schafskopf!« sagte die Königin, den Kopf ungeduldig zurückwerfend; und zu Alice gewandt fuhr sie fort: »Wie heißt du, Kind?«",
+      "english": "\"Blockhead!\" said the Queen, throwing her head back impatiently; and turning to Alice she went on: \"What is your name, child?\""
     },
     {
       "id": 29,
-      "german": "„Herunter mit ihren Köp- fen!“ Und der Zug setzte sich wieder in Bewegung, nur drei Soldaten blieben zurück, um die unglücklichen Gärtner hinzurichten, die schutzsuchend zu Alice rannten.",
-      "english": "\"Off with their heads!\" And the procession started moving again, only three soldiers stayed behind to execute the unfortunate gardeners who ran to Alice for protection."
+      "german": "»Mein Name ist Alice, Euer Majestät zu dienen!« sagte Alice sehr höflich; aber sie dachte bei sich: »Ach was, es ist ja nur ein Pack Karten.",
+      "english": "\"My name is Alice, at Your Majesty's service!\" said Alice very politely; but she thought to herself: \"Why, they are only a pack of cards."
     },
     {
       "id": 30,
-      "german": "„Ihr sollt nicht geköpft werden!“ sagte Alice, und sie steckte sie in einen großen Blumentopf, der in der Nähe stand.",
-      "english": "\"You shall not be executed!\" said Alice, and she put them into a large flower pot that was standing nearby."
+      "german": "Ich brauche mich nicht vor ihnen zu fürchten!«",
+      "english": "I need not be afraid of them!\""
     },
     {
       "id": 31,
-      "german": "Die drei Soldaten rannten eine Weile umher und hielten nach ihnen Ausschau, dann marschierten sie ruhig hinter den anderen hinterher.",
-      "english": "The three soldiers ran around for a while and looked for them, then they marched calmly behind the others."
+      "german": "»Und wer sind diese drei?« fuhr die Königin fort, indem sie auf die drei Gärtner zeigte, die um den Rosenstrauch lagen; denn natürlich, da sie auf dem Gesichte lagen und das Muster auf ihrer Rückseite dasselbe war wie für das ganze Pack, so konnte sie nicht wissen, ob es Gärtner oder Soldaten oder Herren vom Hofe oder drei von ihren eigenen Kindern waren.",
+      "english": "\"And who are these three?\" the Queen went on, pointing at the three gardeners who were lying round the rose tree; for of course, as they were lying on their faces and the pattern on their backs was the same as that of the whole pack, she could not know whether they were gardeners or soldiers or gentlemen of the court or three of her own children."
     },
     {
       "id": 32,
-      "german": "„Sind ihre Köpfe ab?“ rief die Königin „Ihre Köpfe sind ab, wie es Eurer Majestät beliebte!“ riefen die Soldaten zur Antwort.",
-      "english": "\"Are their heads off?\" shouted the queen. \"Their heads are off, as Your Majesty wished!\" the soldiers replied."
+      "german": "»Woher soll ich das wissen?« sagte Alice, indem sie sich selbst über ihren Muth wunderte.",
+      "english": "\"How should I know that?\" said Alice, surprised at her own courage."
     },
     {
       "id": 33,
-      "german": "„So ist's recht!“ rief die Königin.",
-      "english": "\"That's right!\" shouted the queen."
+      "german": "»Es ist nicht meines Amtes.«",
+      "english": "\"It is not my job.\""
     },
     {
       "id": 34,
-      "german": "„Kannst du Krocket spielen?“ Die Soldaten schwiegen und sahen Alice an, da die Frage offensichtlich ihr galt.",
-      "english": "\"Can you play croquet?\" The soldiers were silent and looked at Alice, as the question was obviously directed at her."
+      "german": "Die Königin wurde purpurroth vor Wuth, und nachdem sie sie einen Augenblick wie ein wildes Thier angestarrt hatte, fing sie an zu brüllen: »Ihren Kopf ab! ihren Kopf –«",
+      "english": "The Queen turned crimson with rage, and after glaring at her for a moment like a wild beast, she began to roar: \"Off with her head! off with her –\""
     },
     {
       "id": 35,
-      "german": "„Ja!“ rief Alice.",
-      "english": "\"Yes!\" shouted Alice."
+      "german": "»Unsinn!« sagte Alice sehr laut und bestimmt, und die Königin war still.",
+      "english": "\"Nonsense!\" said Alice very loudly and firmly, and the Queen was silent."
     },
     {
       "id": 36,
-      "german": "„Dann komm her!“ brüllte die Königin, und Alice schloß sich der Prozession an, neugierig, was als nächstes geschehen würde.",
-      "english": "\"Then come here!\" roared the queen, and Alice joined the procession, curious about what would happen next."
+      "german": "Der König legte seine Hand auf ihren Arm und sagte milde: »Bedenke, meine Liebe, es ist nur ein Kind!«",
+      "english": "The King laid his hand on her arm and said gently: \"Consider, my dear, she is only a child!\""
     },
     {
       "id": 37,
-      "german": "„Ein – ein sehr schöner Tag heute!“ sagte eine schüchterne Stimme an ihrer Seite.",
-      "english": "\"A - a very nice day today!\" said a shy voice at her side."
+      "german": "Die Königin wandte sich ärgerlich von ihm ab und sagte zu dem Buben: »Dreh' sie um!«",
+      "english": "The Queen turned away from him angrily and said to the Knave: \"Turn them over!\""
     },
     {
       "id": 38,
-      "german": "Sie ging neben dem Wei - ßen Kaninchen her, das ihr ängstlich ins Gesicht blickte.",
-      "english": "She walked alongside the White Rabbit, who looked anxiously at her face."
+      "german": "Der Bube that es, sehr sorgfältig, mit einem Fuße.",
+      "english": "The Knave did so, very carefully, with one foot."
     },
     {
       "id": 39,
-      "german": "„Sehr schön,“ sagte Alice, „wo ist die Herzogin?“ „Pst!",
-      "english": "\"Very nice,\" said Alice, \"where is the Duchess?\" \"Pst!"
+      "german": "»Steht auf!« schrie die Königin mit durchdringender Stimme, und die drei Gärtner sprangen sogleich auf und fingen an sich zu verneigen vor dem König, der Königin, den königlichen Kindern, und Jedermann.",
+      "english": "\"Get up!\" shouted the Queen in a piercing voice, and the three gardeners jumped up at once and began bowing to the King, the Queen, the royal children and everybody else."
     },
     {
       "id": 40,
-      "german": "Pst!“ sagte das Kaninchen hastig und leise.",
-      "english": "Pst!\" said the rabbit hastily and quietly."
+      "german": "»Laßt das sein!« eiferte die Königin.",
+      "english": "\"Stop that!\" stormed the Queen."
     },
     {
       "id": 41,
-      "german": "Es schaute angstvoll über seine Schulter, während es sprach, dann erhob es sich auf die Zehenspitzen, hielt den Mund dicht an ihr Ohr und flüsterte: „Sie ist zum Tode verurteilt.“ „Weshalb?“ sagte Alice.",
-      "english": "It looked fearfully over its shoulder as it spoke, then it rose up on its tiptoes, held its mouth close to her ear, and whispered: \"She is sentenced to death.\" \"Why?\" said Alice."
+      "german": "»Ihr macht mich schwindlig.«",
+      "english": "\"You are making me dizzy.\""
     },
     {
       "id": 42,
-      "german": "„Hast du ,wie schade!´ gesagt?“ fragte das Kaninchen.",
-      "english": "\"Did you say 'how sad'?\" asked the rabbit."
+      "german": "Und dann, sich nach dem Rosenstrauch umdrehend, fuhr sie fort: »Was habt ihr hier gethan?«",
+      "english": "And then, turning to the rose tree, she went on: \"What have you been doing here?\""
     },
     {
       "id": 43,
-      "german": "„Nein!“ sagte Alice.",
-      "english": "\"No!\" said Alice."
+      "german": "»Euer Majestät zu dienen,« sagte Zwei in sehr demüthigem Tone und sich auf ein Knie niederlassend, »wir haben versucht –«",
+      "english": "\"May it please Your Majesty,\" said Two in a very humble tone, going down on one knee, \"we were trying –\""
     },
     {
       "id": 44,
-      "german": "„Ich finde keineswegs, daß es schade ist.",
-      "english": "\"I don't think it's sad at all."
+      "german": "»Ich sehe!« sagte die Königin, die unterdessen die Rosen untersucht hatte.",
+      "english": "\"I see!\" said the Queen, who had meanwhile been examining the roses."
     },
     {
       "id": 45,
-      "german": "Ich habe ,weshalb?´ gesagt.“ „Sie hat die Königin geohrfeigt –“ begann das Kaninchen.",
-      "english": "I said 'why?'\" \"She slapped the queen - \" began the rabbit."
+      "german": "»Ihre Köpfe ab!« und der Zug bewegte sich fort, während drei von den Soldaten zurückblieben um die unglücklichen Gärtner zu enthaupten, welche zu Alice liefen und sie um Schutz baten.",
+      "english": "\"Off with their heads!\" and the procession moved on, while three of the soldiers stayed behind to behead the unhappy gardeners, who ran to Alice and begged her for protection."
     },
     {
       "id": 46,
-      "german": "Alice schrie vor Lachen auf.",
-      "english": "Alice screamed with laughter."
+      "german": "»Ihr sollt nicht getödtet werden!« sagte Alice, und damit steckte sie sie in einen großen Blumentopf, der in der Nähe stand.",
+      "english": "\"You shall not be killed!\" said Alice, and with that she put them into a large flowerpot that stood near by."
     },
     {
       "id": 47,
-      "german": "„Oh, pst!“ flüsterte das Kaninchen furchtsam.",
-      "english": "\"Oh, hush!\" whispered the rabbit fearfully."
+      "german": "Die drei Soldaten gingen ein Weilchen hier- und dorthin, um sie zu suchen, und dann schlossen sie sich ruhig wieder den Andern an.",
+      "english": "The three soldiers went here and there for a little while, looking for them, and then quietly joined the others again."
     },
     {
       "id": 48,
-      "german": "„Die Königin wird dich hören!",
-      "english": "\"The queen will hear you!\""
+      "german": "»Sind ihre Köpfe gefallen?« schrie die Königin sie an.",
+      "english": "\"Are their heads off?\" the Queen shouted at them."
     },
     {
       "id": 49,
-      "german": "Sie kam nämlich ziemlich spät, und die Königin sagte –“ „Geht auf eure Plätze!“ rief die Königin mit donnernder Stimme, und die Leute begannen, in alle Richtungen zu rennen, wobei sie sich gegenseitig anrempelten; nach ein paar Minuten hatten sie sich jedoch aufgestellt, und das Spiel begann.",
-      "english": "She had come quite late, and the queen said – \"Get to your places!\" the queen shouted with a thundering voice, and the people began to run in all directions, bumping into each other; after a few minutes, however, they had lined up, and the game began."
+      "german": "»Ihre Köpfe sind fort, zu Euer Majestät Befehl!« schrien die Soldaten als Antwort.",
+      "english": "\"Their heads are gone, at Your Majesty's command!\" the soldiers shouted in reply."
     },
     {
       "id": 50,
-      "german": "Alice hatte noch nie in ihrem Leben, wie sie glaubte, einen so seltsamen Krocketplatz gesehen; er bestand nur aus Hügeln und Furchen; die Bälle waren lebende Igel und die Schläger lebende Flamingos, und die Sol- daten mußten sich bücken und auf Händen und Füßen stehen, um die Tore zu bilden.",
-      "english": "Alice had never seen such a strange croquet ground in her life, as she believed; it consisted only of hills and ditches; the balls were live hedgehogs and the mallets were live flamingos, and the soldiers had to bend down and stand on their hands and feet to form the goals."
+      "german": "»Das ist gut!« schrie die Königin.",
+      "english": "\"That is good!\" shouted the Queen."
     },
     {
       "id": 51,
-      "german": "Die Hauptschwierigkeit, fand Alice als erstes heraus, war, ihren Flamingo zu handhaben: es gelang ihr, seinen Körper recht bequem unter den Arm zu klemmen, wobei seine Beine herunterhingen, aber meistens, wenn sein Hals gerade schön ausgestreckt war und sie mit seinem Kopf dem Igel einen Schlag versetzen wollte, drehte der Flamingo sich um und blickte ihr mit solch einem verwirrten Ausdruck ins Gesicht, daß sie in Lachen ausbrechen mußte, und wenn sie seinen Kopf hinuntergebogen hatte und von neuem beginnen wollte, war es geradezu empörend festzustellen, daß der Igel sich entrollt hatte und im Begriff war, davonzukriechen; überdies war gewöhn- lich ein Hügel oder eine Furche immer dort im Wege, wo sie den Igel hinschicken wollte, und da sich die bückenden Soldaten immerzu aufrichteten und an andere Stellen des Platzes gingen, kam Alice bald zu dem Schluß, daß es in der Tat ein sehr schwieriges Spiel war.",
-      "english": "The main difficulty, Alice discovered first, was handling her flamingo: she managed to tuck its body quite comfortably under her arm, with its legs hanging down, but mostly, when its neck was nicely stretched out and she wanted to hit the hedgehog with its head, the flamingo turned around and looked at her with such a confused expression that she had to burst out laughing, and when she had bent its head down and wanted to start again, it was downright outrageous to find that the hedgehog had unrolled and was about to crawl away; moreover, there was usually a hill or a ditch right in the way where she wanted to send the hedgehog, and since the bending soldiers kept straightening up and moving to other parts of the ground, Alice soon concluded that it was indeed a very difficult game."
+      "german": "»Kannst du Croquet spielen?«",
+      "english": "\"Can you play croquet?\""
     },
     {
       "id": 52,
-      "german": "Die Teilnehmer spielten alle gleichzeitig, ohne zu warten, bis sie an die Reihe kamen; sie stritten sich andau- ernd und balgten sich um die Igel; und in sehr kurzer Zeit war die Königin in furchtbarer Laune und lief stampfend umher, wobei sie wenigstens einmal in jeder Minute rief: „Herunter mit seinem Kopf!",
-      "english": "The participants all played at the same time, without waiting for their turn; they constantly argued and wrestled over the hedgehogs; and in a very short time, the queen was in a terrible mood and stomped around, shouting at least once every minute: \"Off with his head!\""
+      "german": "Die Soldaten waren still und sahen Alice an, da die Frage augenscheinlich an sie gerichtet war.",
+      "english": "The soldiers were silent and looked at Alice, as the question was evidently meant for her."
     },
     {
       "id": 53,
-      "german": "Herunter mit ihrem Kopf!“ Alice fing an, sich unbehaglich zu fühlen; bisher hatte sie zwar noch keine Auseinandersetzung mit der Kö- nigin gehabt, aber sie wußte, daß es jede Minute geschehen konnte, „und was,“ dachte sie, „würde dann aus mir werden?",
-      "english": "\"Off with her head!\" Alice began to feel uncomfortable; so far, she had not had any confrontation with the queen, but she knew it could happen at any moment, \"and what,\" she thought, \"would become of me then?"
+      "german": "»Ja!« schrie Alice.",
+      "english": "\"Yes!\" shouted Alice."
     },
     {
       "id": 54,
-      "german": "Man köpft hier die Leute so furchtbar gern; es ist ein großes Wunder, daß überhaupt noch je - mand am Leben ist!“ Sie sah sich nach einem Fluchtweg um und überlegte, wie sie entwischen könnte, ohne gesehen zu werden, als sie eine seltsame Erscheinung in der Luft wahrnahm; zuerst verwirrte es sie sehr, aber nachdem sie eine Weile hingeschaut hatte, erkannte sie es als Grinsen, und sie sagte sich: „Es ist die Cheshire-Katze; jetzt wer - de ich jemanden haben, mit dem ich mich unterhalten kann.“ „Wie kommst du zurecht?“ fragte die Katze, sobald genug Mund zum Sprechen da war.",
-      "english": "They love to behead people here so terribly; it's a great wonder that anyone is still alive!\" -- She looked around for an escape route and wondered how she could slip away without being seen when she noticed a strange appearance in the air; at first, it confused her greatly, but after watching for a while, she recognized it as a grin, and she said to herself, \"It's the Cheshire Cat; now I will have someone to talk to.\" \"How are you doing?\" asked the cat as soon as there was enough mouth to speak."
+      "german": "»Dann komm mit!« brüllte die Königin, und Alice schloß sich dem Zuge an, sehr neugierig, was nun geschehen werde.",
+      "english": "\"Come along, then!\" roared the Queen, and Alice joined the procession, very curious to know what would happen now."
     },
     {
       "id": 55,
-      "german": "Alice wartete, bis die Augen erschienen, und nickte dann.",
-      "english": "Alice waited until the eyes appeared, and then nodded."
+      "german": "»Es ist – es ist ein sehr schöner Tag!« sagte eine schüchterne Stimme neben ihr.",
+      "english": "\"It is – it is a very fine day!\" said a timid voice beside her."
     },
     {
       "id": 56,
-      "german": "„Es hat keinen Zweck zu sprechen,“ dachte sie, „ehe ihre Ohren oder wenigstens eins da sind.“ Nach einer weiteren Minute war der ganze Kopf erschienen und Alice setzte ihren Flamingo ab und begann, von dem Spiel zu berichten, sehr froh, daß sie jemanden hat - te, der ihr zuhörte.",
-      "english": "\"There's no point in speaking,\" she thought, \"before her ears or at least one is there.\" After another minute, the whole head had appeared, and Alice set down her flamingo and began to report on the game, very glad that she had someone to listen to her."
+      "german": "Sie ging neben dem weißen Kaninchen, das ihr ängstlich in's Gesicht sah.",
+      "english": "She was walking next to the White Rabbit, who was looking anxiously into her face."
     },
     {
       "id": 57,
-      "german": "Die Katze meinte anscheinend, daß genug von ihr in Sicht war, und es erschien nichts weiter.",
-      "english": "The cat seemed to think that enough of her was in sight, and nothing further appeared."
+      "german": "»Sehr,« sagte Alice; – »wo ist die Herzogin?«",
+      "english": "\"Very,\" said Alice; – \"where is the Duchess?\""
     },
     {
       "id": 58,
-      "german": "„Ich glaube nicht, daß sie alle fair spielen,“ beschwerte sich Alice, „und sie streiten sich alle so furchtbar, daß man sein eigenes Wort nicht versteht – und vor allem scheinen sie keine Regeln zu haben; jedenfalls beach- ten sie sie nicht, wenn es welche gibt – und du kannst dir nicht vorstellen, wie verwirrend es mit dem leben - den Spielgerät ist: zum Beispiel läuft das Tor, durch das ich als nächstes muß, am anderen Ende des Platzes herum – und gerade jetzt hätte ich den Igel der Königin krockieren sollen, aber als er mich kommen sah, rannte er weg!“ „Wie gefällt dir die Königin?“ fragte die Katze leise.",
-      "english": "\"I don't think they all play fair,\" complained Alice, \"and they all argue so terribly that you can't understand your own word – and above all, they seem to have no rules; at least they don't follow them if there are any – and you can't imagine how confusing it is with the living equipment: for example, the goal I have to go through next is running around at the other end of the ground – and right now I should have croqueted the queen's hedgehog, but when he saw me coming, he ran away!\" \"How do you like the queen?\" asked the cat quietly."
+      "german": "»Still! still!« sagte das Kaninchen in einem leisen, schnellen Tone.",
+      "english": "\"Hush! hush!\" said the Rabbit in a low, hurried tone."
     },
     {
       "id": 59,
-      "german": "„Überhaupt nicht,“ sagte Alice, „sie ist so überaus –“ In diesem Moment bemerkte sie, daß die Königin dicht hinter ihr stand und zuhörte, deshalb fuhr sie fort: „– nahe daran zu gewinnen, daß es sich kaum lohnt, zu Ende zu spielen.“ Die Königin lächelte und ging weiter.",
-      "english": "\"Not at all,\" said Alice, \"she is so exceedingly –\" At that moment, she noticed that the queen was standing right behind her and listening, so she continued: \"– close to winning that it's hardly worth finishing the game.\" The queen smiled and moved on."
+      "german": "Es sah dabei ängstlich über seine Schulter, stellte sich dann auf die Zehen, hielt den Mund dicht an Alice's Ohr und wisperte: »Sie ist zum Tode verurtheilt.«",
+      "english": "It looked anxiously over its shoulder as it spoke, then stood on tiptoe, put its mouth close to Alice's ear and whispered: \"She has been sentenced to death.\""
     },
     {
       "id": 60,
-      "german": "„Mit wem sprichst du denn da?“ sagte der König und näherte sich Alice; er betrachtete die Katze mit großer Neugier.",
-      "english": "\"Who are you talking to?\" said the king, approaching Alice; he looked at the cat with great curiosity."
+      "german": "»Wofür?« fragte diese.",
+      "english": "\"What for?\" she asked."
     },
     {
       "id": 61,
-      "german": "„Das ist eine Freundin von mir – eine Cheshire-Katze,“ sagte Alice, „erlaubt, daß ich sie Euch vorstelle.“ „Ihr Blick gefällt mir ganz und gar nicht,“ sagte der König, „sie darf jedoch meine Hand küssen, wenn sie möchte.“ „Ich möchte lieber nicht,“ bemerkte die Katze.",
-      "english": "\"This is a friend of mine – a Cheshire cat,\" said Alice, \"allow me to introduce her to you.\" \"I don't like her look at all,\" said the king, \"but she may kiss my hand if she wishes.\" \"I would rather not,\" remarked the cat."
+      "german": "»Sagtest du: wie Schade?« fragte das Kaninchen.",
+      "english": "\"Did you say: what a pity?\" asked the Rabbit."
     },
     {
       "id": 62,
-      "german": "„Sei nicht unverschämt,“ sagte der König, „und sieh mich nicht so an!“ Während er sprach, stellte er sich hinter Alice.",
-      "english": "\"Don't be rude,\" said the king, \"and don't look at me like that!\" As he spoke, he positioned himself behind Alice."
+      "german": "»Nein, das sagte ich nicht,« sagte Alice, »ich finde gar nicht, daß es Schade ist.",
+      "english": "\"No, I did not say that,\" said Alice, \"I do not think it is a pity at all."
     },
     {
       "id": 63,
-      "german": "„Eine Katze darf einen König ansehen,“ sagte Alice, „ich habe das in einem Buch gelesen, aber ich weiß nicht mehr, in welchem.“ „Gleichviel, sie muß entfernt werden,“ sagte der König sehr entschieden; und er rief der Königin zu, die ge- rade vorüberkam: „Meine Liebe!",
-      "english": "\"A cat may look at a king,\" said Alice, \"I read that in a book, but I don't remember which one.\" \"No matter, she must be removed,\" said the king very decisively; and he called out to the queen, who was just passing by: \"My dear!"
+      "german": "Ich sagte: wofür?«",
+      "english": "I said: what for?\""
     },
     {
       "id": 64,
-      "german": "Ich möchte gern, daß du diese Katze entfernen läßt!“ Die Königin hatte nur eine Methode, alle Schwierigkeiten, ob groß oder klein, zu beseitigen: „Herunter mit ihrem Kopf!“ sagte sie, ohne auch nur hinzusehen „Ich werden selbst den Scharfrichter holen,“ sagte der König eifrig und eilte davon.",
-      "english": "I would like you to have this cat removed!\" The queen had only one method to eliminate all difficulties, whether big or small: \"Off with her head!\" she said, without even looking. \"I will fetch the executioner myself,\" said the king eagerly and hurried away."
+      "german": "»Sie hat der Königin eine Ohrfeige gegeben –« fing das Kaninchen an.",
+      "english": "\"She boxed the Queen's ears –\" the Rabbit began."
     },
     {
       "id": 65,
-      "german": "Alice dachte, sie könnte ebenfalls zurückgehen und sehen, wie das Spiel stand, als sie von fern die Königin voller Wut schreien hörte.",
-      "english": "Alice thought she could also go back and see how the game was going when she heard the queen screaming in rage from afar."
+      "german": "Alice lachte hörbar.",
+      "english": "Alice laughed out loud."
     },
     {
       "id": 66,
-      "german": "Sie hatte schon vernommen, daß drei Spieler zur Hinrichtung verurteilt wurden, weil sie nicht gemerkt hatten, daß sie an der Reihe waren, und diese Lage der Dinge gefiel ihr gar nicht, weil das Spiel so verworren war, daß sie niemals wußte, ob sie nun an der Reihe war oder nicht.",
-      "english": "She had already heard that three players had been sentenced to execution because they hadn't realized it was their turn, and she didn't like this situation at all because the game was so confusing that she never knew whether it was her turn or not."
+      "german": "»Oh still!« flüsterte das Kaninchen in sehr erschreckten Tone.",
+      "english": "\"Oh, hush!\" whispered the Rabbit in a very frightened tone."
     },
     {
       "id": 67,
-      "german": "Deshalb ging sie ihren Igel suchen.",
-      "english": "Therefore, she went to look for her hedgehog."
+      "german": "»Die Königin wird dich hören!",
+      "english": "\"The Queen will hear you!"
     },
     {
       "id": 68,
-      "german": "Der Igel war in einen Kampf mit einem anderen Igel verwickelt, was Alice eine gute Gele- genheit zu sein schien, den einen mit dem anderen zu krockieren; nur erhob sich dabei die Schwierigkeit, daß sich ihr Flamin-go auf die andere Seite des Gartens begeben hatte, wo ihn Alice sehen konnte, wie er in hilfloser Weise auf einen Baum zu fliegen versuchte.",
-      "english": "The hedgehog was involved in a fight with another hedgehog, which seemed to Alice a good opportunity to croquet one with the other; only the difficulty arose that her flamingo had gone to the other side of the garden, where Alice could see it trying helplessly to fly up into a tree."
+      "german": "Sie kam nämlich etwas spät, und die Königin sagte –«",
+      "english": "You see, she came rather late, and the Queen said –\""
     },
     {
       "id": 69,
-      "german": "Als sie den Flamingo eingefangen und zurückgebracht hatte, war der Kampf vorüber und beide Igel waren außer Sicht; „aber das spielt keine große Rolle,“ dachte Alice, „weil alle Tore von dieser Seite des Platzes verschwunden sind.“ So klemmte sie den Flamingo unter den Arm, damit er nicht wieder flüchtete, und ging zurück, um noch ein wenig mit ihrer Freundin zu plaudern.",
-      "english": "When she had caught the flamingo and brought it back, the fight was over and both hedgehogs were out of sight; \"but that doesn't matter much,\" thought Alice, \"because all the gates have disappeared from this side of the court.\" So she tucked the flamingo under her arm to prevent it from escaping again and went back to chat a little more with her friend."
+      "german": "»Macht, daß ihr an eure Plätze kommt!« donnerte die Königin, und Alle fingen an in allen Richtungen durcheinander zu laufen, wobei sie Einer über den Andern stolperten; jedoch nach ein bis zwei Minuten waren sie in Ordnung, und das Spiel fing an.",
+      "english": "\"Get to your places!\" thundered the Queen, and everybody began to run about in all directions, stumbling over one another; however, after a minute or two they were in order, and the game began."
     },
     {
       "id": 70,
-      "german": "Als sie zu der Cheshire-Katze zurückkam, fand sie zu ihrer Überraschung eine große Menge um sie ver- sammelt; zwischen dem Scharfrichter, dem König und der Königin, die alle gleichzeitig sprachen, fand ein Disput statt, während die übrigen ganz still waren und sehr betreten aussahen.",
-      "english": "When she returned to the Cheshire cat, she found, to her surprise, a large crowd gathered around her; a dispute was taking place between the executioner, the king, and the queen, who were all speaking at once, while the others were completely silent and looked very embarrassed."
+      "german": "Alice dachte bei sich, ein so merkwürdiges Croquet-Feld habe sie in ihrem Leben nicht gesehen; es war voller Erhöhungen und Furchen, die Kugeln waren lebendige Igel, und die Schlägel lebendige Flamingos, und die Soldaten mußten sich umbiegen und auf Händen und Füßen stehen, um die Bogen zu bilden.",
+      "english": "Alice thought to herself that she had never seen such a strange croquet ground in her life; it was full of ridges and furrows, the balls were live hedgehogs and the mallets live flamingos, and the soldiers had to bend over and stand on their hands and feet to make the arches."
     },
     {
       "id": 71,
-      "german": "Alice war kaum hinzugekommen, als sie von allen dreien aufgefordert wurde, den Streit zu schlichten, und sie wiederholten ihre Argumente für sie, weil aber alle gleichzeitig sprachen, war es für sie sehr schwierig, genau auszumachen, was sie sagten.",
-      "english": "Alice had hardly arrived when she was asked by all three to settle the dispute, and they repeated their arguments for her, but since they were all speaking at once, it was very difficult for her to make out exactly what they were saying."
+      "german": "Die Hauptschwierigkeit, die Alice zuerst fand, war, den Flamingo zu handhaben; sie konnte zwar ziemlich bequem seinen Körper unter ihrem Arme festhalten, so daß die Füße herunterhingen, aber wenn sie eben seinen Hals schön ausgestreckt hatte, und dem Igel nun einen Schlag mit seinem Kopf geben wollte, so richtete er sich auf und sah ihr mit einem so verdutzten Ausdruck in's Gesicht, daß sie sich nicht enthalten konnte laut zu lachen.",
+      "english": "The main difficulty that Alice found at first was handling the flamingo; she could, it is true, hold its body quite comfortably under her arm, so that its feet hung down, but just when she had got its neck nicely stretched out and wanted to give the hedgehog a blow with its head, it would straighten up and look into her face with such a puzzled expression that she could not help laughing out loud."
     },
     {
       "id": 72,
-      "german": "Das Argument des Scharfrichters war, daß man kei- nen Kopf abschlagen könne, wenn kein Körper da ist, von dem er abzuschlagen sei, daß er niemals zu- vor so etwas getan habe und nicht daran denke, in seinem Alter noch damit anzufangen.",
-      "english": "The executioner's argument was that one could not behead someone if there was no body from which to behead it, that he had never done such a thing before, and did not intend to start doing so at his age."
+      "german": "Wenn sie nun seinen Kopf herunter gebogen hatte und eben wieder anfangen wollte zu spielen, so fand sie zu ihrem großen Verdruß, daß der Igel sich aufgerollt hatte und eben fortkroch; außerdem war gewöhnlich eine Erhöhung oder eine Furche gerade da im Wege, wo sie den Igel hinrollen wollte, und da die umgebogenen Soldaten fortwährend aufstanden und an eine andere Stelle des Grasplatzes gingen, so kam Alice bald zu der Ueberzeugung, daß es wirklich ein sehr schweres Spiel sei.",
+      "english": "And when she had bent its head down and was just about to begin playing again, she found to her great annoyance that the hedgehog had unrolled itself and was crawling away; besides, there was usually a ridge or a furrow in the way just where she wanted to roll the hedgehog, and as the bent-over soldiers kept getting up and walking to another part of the lawn, Alice soon came to the conclusion that it really was a very difficult game."
     },
     {
       "id": 73,
-      "german": "Das Argument des Königs war, daß alles, was einen Kopf hat, geköpft werden könne, und daß man kei- nen Unsinn reden solle.",
-      "english": "The king's argument was that anything with a head could be beheaded, and that one should not talk nonsense."
+      "german": "Die Spieler spielten Alle zugleich, ohne zu warten, bis sie an der Reihe waren; dabei stritten sie sich immerfort und zankten um die Igel, und in sehr kurzer Zeit war die Königin in der heftigsten Wuth, stampfte mit den Füßen und schrie: »Schlagt ihr den Kopf ab!« ungefähr ein Mal jede Minute.",
+      "english": "The players all played at once without waiting for their turns; they argued the whole time and quarrelled over the hedgehogs, and in a very short time the Queen was in a furious rage, stamping her feet and shouting: \"Off with her head!\" about once every minute."
     },
     {
       "id": 74,
-      "german": "Das Argument der Königin war, daß sie, wenn nicht sofort etwas geschehe, alle wie sie dastanden köpfen las- se.",
-      "english": "The queen's argument was that if something did not happen immediately, she would have them all beheaded as they stood."
+      "german": "Alice fing an, sich sehr unbehaglich zu fühlen, sie hatte zwar noch keinen Streit mit der Königin gehabt, aber sie wußte, daß sie keinen Augenblick sicher davor war, »und was,« dachte sie, »würde dann aus mir werden? die Leute hier scheinen schrecklich gern zu köpfen; es ist das größte Wunder, daß überhaupt noch welche am Leben geblieben sind!«",
+      "english": "Alice began to feel very uncomfortable; she had not had a quarrel with the Queen yet, it is true, but she knew that she was not safe from one for a moment, \"and what,\" she thought, \"would become of me then? the people here seem to be terribly fond of beheading; the greatest wonder is that there are any left alive at all!\""
     },
     {
       "id": 75,
-      "german": "(Es war diese letzte Bemerkung, welche die ganze Gesellschaft so ernst und ängstlich aussehen ließ.) Alice fiel nichts anderes ein, als zu sagen: „Sie gehört der Herzogin; vielleicht solltet Ihr sie deswegen fragen.“ „Sie ist im Gefängnis,“ sagte die Königin zum Scharfrichter, „hol sie her.“ Und der Scharfrichter sauste davon wie ein Pfeil.",
-      "english": "(It was this last remark that made the whole company look so serious and anxious.) Alice could think of nothing else to say than, \"She belongs to the Duchess; perhaps you should ask her about it.\" \"She is in prison,\" said the queen to the executioner, \"bring her here.\" And the executioner dashed away like an arrow."
+      "german": "Sie sah sich nach einem Ausgange um und überlegte, ob sie sich wohl ohne gesehen zu werden, fortschleichen könne, als sie eine merkwürdige Erscheinung in der Luft wahrnahm: sie schien ihr zuerst ganz räthselhaft, aber nachdem sie sie ein Paar Minuten beobachtet hatte, erkannte sie, daß es ein Grinsen war, und sagte bei sich: »Es ist die Grinse-Katze; jetzt werde ich Jemand haben, mit dem ich sprechen kann.«",
+      "english": "She looked around for a way out and was wondering whether she could slip away without being seen, when she noticed a strange appearance in the air: at first it puzzled her completely, but after she had watched it for a minute or two, she realised that it was a grin, and said to herself: \"It is the Grinning Cat; now I shall have somebody to talk to.\""
     },
     {
       "id": 76,
-      "german": "Sowie er weg war, begann der Kopf der Katze zu verblassen, und als der Scharfrichter mit der Herzogin zu- rückkam, war er völlig verschwunden; der König und der Scharfrichter rannten wild hin und her, um nach ihm zu suchen, während die übrigen zum Spiel zurückkehrten.",
-      "english": "As soon as he was gone, the cat's head began to fade, and when the executioner returned with the duchess, it had completely disappeared; the king and the executioner ran wildly back and forth to search for it, while the others returned to the game."
+      "german": "»Wie geht es dir?« sagte die Katze, sobald Mund genug da war, um damit zu sprechen.",
+      "english": "\"How are you getting on?\" said the Cat, as soon as there was enough mouth for it to speak with."
+    },
+    {
+      "id": 77,
+      "german": "Alice wartete, bis die Augen erschienen, und nickte ihr zu.",
+      "english": "Alice waited until the eyes appeared, and nodded to it."
+    },
+    {
+      "id": 78,
+      "german": "»Es nützt nichts mit ihr zu reden,« dachte sie, »bis ihre Ohren gekommen sind, oder wenigstens eins.«",
+      "english": "\"It is no use talking to it,\" she thought, \"until its ears have come, or at least one of them.\""
+    },
+    {
+      "id": 79,
+      "german": "Den nächsten Augenblick erschien der ganze Kopf; da setzte Alice ihren Flamingo nieder und fing ihren Bericht von dem Spiele an, sehr froh, daß sie Jemand zum Zuhören hatte.",
+      "english": "The next moment the whole head appeared; then Alice put down her flamingo and began her report of the game, very glad that she had somebody to listen to her."
+    },
+    {
+      "id": 80,
+      "german": "Die Katze schien zu glauben, daß jetzt genug von ihr sichtbar sei, und es erschien weiter nichts.",
+      "english": "The Cat seemed to think that enough of it was visible now, and nothing more appeared."
+    },
+    {
+      "id": 81,
+      "german": "»Ich glaube, sie spielen gar nicht gerecht,« fing Alice in etwas klagendem Tone an, »und sie zanken sich Alle so entsetzlich, daß man sein eigenes Wort nicht hören kann – und dann haben sie gar keine Spielregeln, wenigstens wenn sie welche haben, so beobachtet sie Niemand – und du hast keine Idee, wie es Einen verwirrt, daß alle Croquet-Sachen lebendig sind; zum Beispiel da ist der Bogen, durch den ich das nächste Mal spielen muß, und geht am andern Ende des Grasplatzes spazieren – und ich hätte den Igel der Königin noch eben treffen können, nur daß er fortrannte, als er meinen kommen sah!«",
+      "english": "\"I do not think they play at all fairly,\" Alice began in a rather complaining tone, \"and they all quarrel so dreadfully that you cannot hear yourself speak – and then they have no rules at all, or at least if they have any, nobody follows them – and you have no idea how confusing it is that all the croquet things are alive; for example, there is the arch I have to go through next, walking about at the other end of the lawn – and I could have hit the Queen's hedgehog just now, only it ran away when it saw mine coming!\""
+    },
+    {
+      "id": 82,
+      "german": "»Wie gefällt dir die Königin?« fragte die Katze leise.",
+      "english": "\"How do you like the Queen?\" asked the Cat quietly."
+    },
+    {
+      "id": 83,
+      "german": "»Ganz und gar nicht,« sagte Alice, »sie hat so sehr viel –« da bemerkte sie eben, daß die Königin dicht hinter ihr war und zuhörte, also setzte sie hinzu: »Aussicht zu gewinnen, daß es kaum der Mühe werth ist, das Spiel auszuspielen.«",
+      "english": "\"Not at all,\" said Alice, \"she is so very –\" just then she noticed that the Queen was close behind her, listening, so she added: \"likely to win that it is hardly worth the trouble of finishing the game.\""
+    },
+    {
+      "id": 84,
+      "german": "Die Königin lächelte und ging weiter.",
+      "english": "The Queen smiled and walked on."
+    },
+    {
+      "id": 85,
+      "german": "»Mit wem redest du da?« sagte der König, indem er an Alice herantrat und mit großer Neugierde den Katzenkopf ansah.",
+      "english": "\"Who are you talking to there?\" said the King, coming up to Alice and looking at the Cat's head with great curiosity."
+    },
+    {
+      "id": 86,
+      "german": "»Es ist einer meiner Freunde – ein Grinse-Kater,« sagte Alice; »erlauben Eure Majestät, daß ich ihn Ihnen vorstelle.«",
+      "english": "\"It is one of my friends – a Grinning Cat,\" said Alice; \"allow me to introduce him to Your Majesty.\""
+    },
+    {
+      "id": 87,
+      "german": "»Sein Aussehen gefällt mir gar nicht,« sagte der König; »er mag mir jedoch die Hand küssen, wenn er will.«",
+      "english": "\"I do not like the look of him at all,\" said the King; \"however, he may kiss my hand if he likes.\""
+    },
+    {
+      "id": 88,
+      "german": "»O, lieber nicht!« versetzte der Kater.",
+      "english": "\"Oh, I would rather not!\" replied the Cat."
+    },
+    {
+      "id": 89,
+      "german": "»Sei nicht so impertinent,« sagte der König, »und sieh mich nicht so an!«",
+      "english": "\"Do not be so impertinent,\" said the King, \"and do not look at me like that!\""
+    },
+    {
+      "id": 90,
+      "german": "Er stellte sich hinter Alice, als er dies sagte.",
+      "english": "He got behind Alice as he said this."
+    },
+    {
+      "id": 91,
+      "german": "»Der Kater sieht den König an, der König sieht den Kater an,« sagte Alice, »das habe ich irgendwo gelesen, ich weiß nur nicht mehr wo.«",
+      "english": "\"The cat looks at the king, the king looks at the cat,\" said Alice, \"I have read that somewhere, I just do not remember where.\""
+    },
+    {
+      "id": 92,
+      "german": "»Fort muß er,« sagte der König sehr entschieden, und rief der Königin zu, die gerade vorbeiging: »Meine Liebe! ich wollte, du ließest diesen Kater fortschaffen!«",
+      "english": "\"He must go,\" said the King very decidedly, and called to the Queen, who was just passing: \"My dear! I wish you would have this cat removed!\""
+    },
+    {
+      "id": 93,
+      "german": "Die Königin kannte nur eine Art, alle Schwierigkeiten, große und kleine, zu beseitigen.",
+      "english": "The Queen knew only one way of getting rid of all difficulties, great and small."
+    },
+    {
+      "id": 94,
+      "german": "»Schlagt ihm den Kopf ab!« sagte sie, ohne sich einmal umzusehen.",
+      "english": "\"Off with his head!\" she said, without even looking round."
+    },
+    {
+      "id": 95,
+      "german": "»Ich werde den Henker selbst holen,« sagte der König eifrig und eilte fort.",
+      "english": "\"I will fetch the executioner myself,\" said the King eagerly and hurried off."
+    },
+    {
+      "id": 96,
+      "german": "Alice dachte, sie wollte lieber zurück gehen und sehen, wie es mit dem Spiele stehe, da sie in der Entfernung die Stimme der Königin hörte, die vor Wuth außer sich war.",
+      "english": "Alice thought she had better go back and see how the game was going, as she heard the voice of the Queen in the distance, beside herself with rage."
+    },
+    {
+      "id": 97,
+      "german": "Sie hatte sie schon drei Spieler zum Tode verurtheilen hören, weil sie ihre Reihe verfehlt hatten, und der Stand der Dinge behagte ihr gar nicht, da das Spiel in solcher Verwirrung war, daß sie nie wußte, ob sie an der Reihe sei oder nicht.",
+      "english": "She had already heard her sentence three players to death for missing their turns, and she did not like the state of things at all, as the game was in such confusion that she never knew whether it was her turn or not."
+    },
+    {
+      "id": 98,
+      "german": "Sie ging also, sich nach ihrem Igel umzusehen.",
+      "english": "So she went to look for her hedgehog."
+    },
+    {
+      "id": 99,
+      "german": "Der Igel war im Kampfe mit einem andern Igel, was Alice eine vortreffliche Gelegenheit schien, einen mit dem andern zu treffen; die einzige Schwierigkeit war, daß ihr Flamingo nach dem andern Ende des Gartens gegangen war, wo Alice eben sehen konnte, wie er höchst ungeschickt versuchte, auf einen Baum zu fliegen.",
+      "english": "The hedgehog was fighting with another hedgehog, which seemed to Alice an excellent opportunity to hit one with the other; the only difficulty was that her flamingo had gone to the other end of the garden, where Alice could just see it trying very clumsily to fly up into a tree."
+    },
+    {
+      "id": 100,
+      "german": "Als sie den Flamingo gefangen und zurückgebracht hatte, war der Kampf vorüber und die beiden Igel nirgends zu sehen.",
+      "english": "When she had caught the flamingo and brought it back, the fight was over and the two hedgehogs were nowhere to be seen."
+    },
+    {
+      "id": 101,
+      "german": "»Aber es kommt nicht drauf an,« dachte Alice, »da alle Bogen auf dieser Seite des Grasplatzes fortgegangen sind.«",
+      "english": "\"But it does not matter,\" thought Alice, \"as all the arches have gone away from this side of the lawn.\""
+    },
+    {
+      "id": 102,
+      "german": "Sie steckte also ihren Flamingo unter den Arm, damit er nicht wieder fortliefe, und ging zurück, um mit ihrem Freunde weiter zu schwatzen.",
+      "english": "So she tucked her flamingo under her arm so that it would not run away again, and went back to have some more chat with her friend."
+    },
+    {
+      "id": 103,
+      "german": "Als sie zum Cheshire-Kater zurück kam, war sie sehr erstaunt, einen großen Auflauf um ihn versammelt zu sehen: es fand ein großer Wortwechsel statt zwischen dem Henker, dem Könige und der Königin, welche alle drei zugleich sprachen, während die Uebrigen ganz still waren und sehr ängstlich aussahen.",
+      "english": "When she came back to the Cheshire Cat, she was very surprised to see a large crowd gathered round him: there was a great dispute going on between the executioner, the King and the Queen, who were all three talking at once, while the others were quite silent and looked very anxious."
+    },
+    {
+      "id": 104,
+      "german": "Sobald Alice erschien, wurde sie von allen dreien aufgefordert, den streitigen Punkt zu entscheiden, und sie wiederholten ihr ihre Beweisgründe, obgleich, da alle zugleich sprachen, man kaum verstehen konnte, was jeder Einzelne sagte.",
+      "english": "As soon as Alice appeared, all three called on her to settle the question, and they repeated their arguments to her, although, as they were all speaking at once, it was hardly possible to understand what each of them said."
+    },
+    {
+      "id": 105,
+      "german": "Der Henker behauptete, daß man keinen Kopf abschneiden könne, wo kein Körper sei, von dem man ihn abschneiden könne; daß er so etwas noch nie gethan habe, und jetzt über die Jahre hinaus sei, wo man etwas Neues lerne.",
+      "english": "The executioner's argument was that you could not cut off a head where there was no body to cut it off from; that he had never done such a thing before, and was now past the age for learning something new."
+    },
+    {
+      "id": 106,
+      "german": "Der König behauptete, daß Alles, was einen Kopf habe, geköpft werden könne, und daß man nicht so viel Unsinn schwatzen solle.",
+      "english": "The King's argument was that anything that had a head could be beheaded, and that people should not talk so much nonsense."
+    },
+    {
+      "id": 107,
+      "german": "Die Königin behauptete, daß wenn nicht in weniger als keiner Frist etwas geschehe, sie die ganze Gesellschaft würde köpfen lassen.",
+      "english": "The Queen's argument was that if something was not done about it in less than no time, she would have the whole company beheaded."
+    },
+    {
+      "id": 108,
+      "german": "(Diese letztere Bemerkung hatte der Versammlung ein so ernstes und ängstliches Aussehen gegeben.)",
+      "english": "(It was this last remark that had made the assembly look so grave and anxious.)"
+    },
+    {
+      "id": 109,
+      "german": "Alice wußte nichts Besseres zu sagen als: \"Er gehört der Herzogin, es wäre am besten sie zu fragen.\"",
+      "english": "Alice could think of nothing better to say than: \"He belongs to the Duchess, it would be best to ask her.\""
+    },
+    {
+      "id": 110,
+      "german": "\"Sie ist im Gefängnis,\" sagte die Königin zum Henker, \"hole sie her.\"",
+      "english": "\"She is in prison,\" said the Queen to the executioner, \"fetch her here.\""
+    },
+    {
+      "id": 111,
+      "german": "Und der Henker lief davon wie ein Pfeil.",
+      "english": "And the executioner ran off like an arrow."
+    },
+    {
+      "id": 112,
+      "german": "Da wurde der Kopf des Katers undeutlicher und undeutlicher; und gerade in dem Augenblicke, als der Henker mit der Herzogin zurück kam, verschwand er gänzlich; der König und der Henker liefen ganz wild umher, ihn zu suchen, während die übrige Gesellschaft zum Spiele zurückging.",
+      "english": "Then the Cat's head grew fainter and fainter; and just at the moment when the executioner came back with the Duchess, it vanished completely; the King and the executioner ran wildly about looking for it, while the rest of the company went back to the game."
     }
   ],
   "bookId": "alice-im-wunderland",

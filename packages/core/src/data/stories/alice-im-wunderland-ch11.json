@@ -1,390 +1,555 @@
 {
   "id": "alice-im-wunderland-ch11",
-  "titleGerman": "Wer hat die Törtchen gestohlen?",
-  "titleEnglish": "Who Stole the Tarts?",
+  "titleGerman": "Elftes Kapitel.",
+  "titleEnglish": "Chapter Eleven.",
   "author": "Lewis Carroll",
-  "wordCount": 1808,
+  "wordCount": 1799,
   "difficulty": "B2",
   "sentences": [
     {
       "id": 1,
-      "german": "Als sie eintrafen, saßen der Herzkönig und die Herzkönigin auf ihrem Thron und eine große Menge war um sie versammelt: alle Arten kleiner Tiere sowie das ganze Kartenspiel; der Herzbube stand in Ketten vor ih - nen, an jeder Seite einen Soldaten, der ihn bewachte, und neben dem König stand das Weiße Kaninchen, in der einen Hand eine Trompete und in der anderen eine Pergamentrolle.",
-      "english": "When they arrived, the King and Queen of Hearts were sitting on their throne, and a large crowd had gathered around them: all kinds of small animals as well as the entire deck of cards; the Knave of Hearts was in chains before them, with a soldier guarding him on each side, and next to the King stood the White Rabbit, holding a trumpet in one hand and a scroll of parchment in the other."
+      "german": "Wer hat die Kuchen gestohlen?",
+      "english": "Who Stole the Tarts?"
     },
     {
       "id": 2,
-      "german": "Genau in der Mitte des Gerichtssaals befand sich ein Tisch, und auf ihm stand ein großer Teller mit Törtchen: sie sahen so lecker aus, daß Alice vom Hinschauen ganz hungrig wurde – „Ich wünschte, sie wären mit der Verhandlung fertig,“ dachte sie, „und reichten die Erfrischungen herum!“ Aber darauf schien keine Aussicht zu bestehen; so begann sie, alles ringsumher zu betrachten, um sich die Zeit zu vertreiben.",
-      "english": "Right in the middle of the courtroom stood a table, and on it was a large plate of tarts: they looked so delicious that Alice became quite hungry just from looking at them – “I wish they would finish the trial,” she thought, “and pass around the refreshments!” But there seemed to be no chance of that; so she began to look around at everything to pass the time."
+      "german": "Der König und die Königin der Herzen saßen auf ihrem Throne, als sie ankamen, und eine große Menge war um sie versammelt – allerlei kleine Vögel und Thiere, außerdem das ganze Pack Karten: der Bube stand vor ihnen, in Ketten, einen Soldaten an jeder Seite, um ihn zu bewachen; dicht bei dem Könige befand sich das weiße Kaninchen, eine Trompete in einer Hand, in der andern eine Pergamentrolle.",
+      "english": "The King and Queen of Hearts were sitting on their throne when they arrived, and a great crowd was gathered around them – all sorts of little birds and animals, as well as the whole pack of cards: the Knave was standing before them in chains, with a soldier on each side to guard him; close to the King was the White Rabbit, with a trumpet in one hand and a scroll of parchment in the other."
     },
     {
       "id": 3,
-      "german": "Alice war nie zuvor in einem Gerichtssaal gewesen, aber sie hatte darüber in Büchern gelesen, und sie war recht erfreut, als sie merkte, daß sie von fast allem die Bezeichnung kannte.",
-      "english": "Alice had never been in a courtroom before, but she had read about them in books, and she was quite pleased when she realized that she knew the names of almost everything."
+      "german": "Im Mittelpunkte des Gerichtshofes stand ein Tisch mit einer Schüssel voll Torten: sie sahen so appetitlich aus, daß der bloße Anblick Alice ganz hungrig darauf machte. – »Ich wünschte, sie machten schnell mit dem Verhör und reichten die Erfrischungen herum.«",
+      "english": "In the middle of the courtroom stood a table with a dish full of tarts: they looked so delicious that the mere sight of them made Alice quite hungry for them. – \"I wish they would hurry up with the trial and hand round the refreshments.\""
     },
     {
       "id": 4,
-      "german": "„Das ist der Richter,“ sagte sie sich, „man erkennt ihn an seiner großen Perücke.“ Richter war übrigens der König, und da er seine Krone über der Perücke trug (seht euch das Titelbild an, wenn ihr wissen wollt, wie er das machte), schien ihm äußerst unbehaglich zumute zu sein, und kleidsam war es gewiß nicht.",
-      "english": "“That’s the judge,” she said to herself, “you can tell by his big wig.” By the way, the judge was the King, and since he wore his crown over the wig (look at the cover picture if you want to know how he did that), he seemed to be feeling extremely uncomfortable, and it certainly wasn’t becoming."
+      "german": "Aber dazu schien wenig Aussicht zu sein, so daß sie anfing, Alles genau in Augenschein zu nehmen, um sich die Zeit zu vertreiben.",
+      "english": "But there seemed to be little chance of that, so she began to look at everything closely to pass the time."
     },
     {
       "id": 5,
-      "german": "„Und das ist die Geschworenenbank,“ dachte Alice, „und diese zwölf Geschöpfe“ (es handelte sich um klei- ne Säugetiere, Vögel und andere) „sind die Geschworenen.“ Sie sprach dieses letzte Wort zwei- oder dreimal vor sich hin und war recht stolz darauf, denn sie dachte, und auch mit Recht, daß nur wenige kleine Mäd - chen ihres Alters die Bedeutung von alledem kannten.",
-      "english": "“And that’s the jury,” thought Alice, “and these twelve creatures” (they were small mammals, birds, and others) “are the jurors.” She repeated this last word to herself two or three times and was quite proud of it, for she thought, and rightly so, that very few little girls her age knew the meaning of all that."
+      "german": "Alice war noch nie in einem Gerichtshofe gewesen, aber sie hatte in ihren Büchern davon gelesen und bildete sich etwas Rechtes darauf ein, daß sie Alles, was sie dort sah, bei Namen zu nennen wußte.",
+      "english": "Alice had never been in a courtroom before, but she had read about them in her books, and she was quite proud of herself for knowing the names of everything she saw there."
     },
     {
       "id": 6,
-      "german": "„Juroren“ wäre jedoch genauso gut gewesen.",
-      "english": "“Jurors” would have been just as good."
+      "german": "»Das ist der Richter,« sagte sie für sich, »wegen seiner großen Perrücke.«",
+      "english": "\"That is the judge,\" she said to herself, \"because of his big wig.\""
     },
     {
       "id": 7,
-      "german": "Die zwölf Geschworenen schrieben alle sehr eifrig auf Tafeln.",
-      "english": "The twelve jurors were all writing very eagerly on their slates."
+      "german": "Der Richter war übrigens der König, und er trug die Krone über der Perücke (seht euch das Titelbild an, wenn ihr wissen wollt, wie), es sah nicht aus, als sei es ihm bequem, und sicherlich stand es ihm nicht gut.",
+      "english": "The judge, by the way, was the King, and he wore his crown over the wig (look at the picture at the front of the book if you want to know how); it did not look as if he were comfortable, and it certainly did not suit him."
     },
     {
       "id": 8,
-      "german": "„Was machen sie da?“ flüsterte Alice dem Greif zu.",
-      "english": "“What are they doing?” Alice whispered to the Gryphon."
+      "german": "»Und jene zwölf kleinen Thiere da sind vermuthlich die Geschwornen,« dachte Alice.",
+      "english": "\"And those twelve little animals there are the jurors, I suppose,\" thought Alice."
     },
     {
       "id": 9,
-      "german": "„Es gibt doch nichts zu schreiben, bevor die Verhandlung begonnen hat.“ „Sie schreiben sich ihre Namen auf,“ flüsterte der Greif zurück, „aus Furcht, sie könnten sie vergessen, ehe der Prozeß beendet ist.“ „Dummköpfe!“ fing Alice ungehalten mit lauter Stimme an, aber sie hielt rasch inne, denn das Weiße Kanin- chen schrie: „Ruhe im Gerichtssaal!“, und der König setzte seine Brille auf und blickte verstört umher, um festzustellen, wer da sprach.",
-      "english": "“There’s nothing to write before the trial has begun.” “They’re writing down their names,” the Gryphon whispered back, “for fear they might forget them before the trial is over.” “Nincompoops!” Alice began loudly, but she quickly stopped, for the White Rabbit shouted, “Silence in the courtroom!” and the King put on his glasses and looked around in confusion to see who had spoken."
+      "german": "Sie wiederholte sich selbst dies Wort zwei bis drei Mal, weil sie so stolz darauf war; denn sie glaubte, und das mit Recht, daß wenig kleine Mädchen ihres Alters überhaupt etwas von diesen Sachen wissen würden.",
+      "english": "She repeated this word to herself two or three times because she was so proud of it; for she believed, and rightly so, that few little girls of her age would know anything about these things at all."
     },
     {
       "id": 10,
-      "german": "Alice konnte sehen – so gut als blickte sie ihnen über die Schultern –, daß alle Geschworenen „Dumm- köpfe!“ auf ihre Tafeln schrieben, und sie konnte sogar sehen, daß einer von ihnen nicht wußte, wie man es buchstabiert, und seinen Nachbarn danach fragen mußte.",
-      "english": "Alice could see – as well as if she were looking over their shoulders – that all the jurors were writing “Nincompoops!” on their slates, and she could even see that one of them didn’t know how to spell it and had to ask his neighbor."
+      "german": "Die zwölf Geschwornen schrieben alle sehr eifrig auf Schiefertafeln.",
+      "english": "The twelve jurors were all writing very busily on slates."
     },
     {
       "id": 11,
-      "german": "„Auf ihren Tafeln wird ein schönes Durcheinander sein, bevor noch die Verhandlung vorüber ist!“ dachte Alice.",
-      "english": "“There will be a nice mess on their slates before the trial is over!” thought Alice."
+      "german": "»Was thun sie?« fragte Alice den Greifen in's Ohr.",
+      "english": "\"What are they doing?\" Alice whispered in the Gryphon's ear."
     },
     {
       "id": 12,
-      "german": "Einer der Geschworenen hatte einen Griffel, der quietschte.",
-      "english": "One of the jurors had a pencil that squeaked."
+      "german": "»Sie können ja noch nichts aufzuschreiben haben, ehe das Verhör beginnt.«",
+      "english": "\"They cannot have anything to write down yet, before the trial begins.\""
     },
     {
       "id": 13,
-      "german": "Natürlich konnte Alice dies nicht ertragen; sie ging um den Saal herum, stellte sich hinter ihn und fand bald eine Gelegenheit, den Griffel wegzunehmen.",
-      "english": "Of course, Alice couldn’t stand this; she went around the hall, stood behind him, and soon found an opportunity to take the pencil away."
+      "german": "»Sie schreiben ihre Namen auf,« sagte ihr der Greif in's Ohr, »weil sie bange sind, sie zu vergessen, ehe das Verhör zu Ende ist.«",
+      "english": "\"They are writing down their names,\" the Gryphon whispered in her ear, \"because they are afraid they will forget them before the trial is over.\""
     },
     {
       "id": 14,
-      "german": "Sie tat dies so schnell, daß der arme kleine Geschworene (es war Bill, die Eidechse) überhaupt nicht fest- stellen konnte, was aus dem Griffel geworden war; nachdem er ihn überall gesucht hatte, war er schließlich gezwungen, für den Rest des Tages mit dem Finger zu schreiben, und das hatte sehr wenig Zweck, weil es keine Spur auf der Tafel hinterließ.",
-      "english": "She did this so quickly that the poor little juror (it was Bill, the lizard) couldn’t even tell what had happened to the pencil; after searching for it everywhere, he was finally – 65 of 161 – forced to write with his finger for the rest of the day, and that was very little use because it left no mark on the slate."
+      "german": "»Dumme Dinger!« fing Alice entrüstet ganz laut an; aber sie hielt augenblicklich inne, denn das weiße Kaninchen rief aus: »Ruhe im Saal!« und der König setzte seine Brille auf und blickte spähend umher, um zu sehen, wer da gesprochen habe.",
+      "english": "\"Stupid things!\" Alice began quite loudly and indignantly; but she stopped at once, for the White Rabbit called out: \"Silence in court!\" and the King put on his spectacles and peered around to see who had been speaking."
     },
     {
       "id": 15,
-      "german": "„Herold, verlies die Anklage!“ sagte der König.",
-      "english": "\"Herald, drop the charges!\" said the king."
+      "german": "Alice konnte ganz deutlich sehen, daß alle Geschworne »dumme Dinger!« auf ihre Tafeln schrieben, und sie merkte auch, daß Einer von ihnen nicht wußte, wie es geschrieben wird, und seinen Nachbar fragen mußte.",
+      "english": "Alice could see quite clearly that all the jurors were writing \"stupid things!\" on their slates, and she also noticed that one of them did not know how to spell it and had to ask his neighbour."
     },
     {
       "id": 16,
-      "german": "Darauf stieß das Weiße Kaninchen dreimal in die Trompete, entrollte das Pergament und las wie folgt: – „Ein Meister darin, hat die Herzkönigin Die leckersten Törtchen gemacht.",
-      "english": "Thereupon, the White Rabbit blew the trumpet three times, unrolled the parchment, and read as follows: - \"A master at it, the Queen of Hearts made the tastiest tarts."
+      "german": "»Die Tafeln werden in einem schönen Zustande sein, wenn das Verhör vorüber ist!« dachte Alice.",
+      "english": "\"The slates will be in a fine state by the time the trial is over!\" thought Alice."
     },
     {
       "id": 17,
-      "german": "Mit Diebstahl im Sinn schlich der Herzbube hin Und hat sie fortgebracht.“ „Fällt euer Urteil,“ sagte der König zu den Geschworenen.",
-      "english": "With theft in mind, the Knave of Hearts sneaked in and took them away.\" \"What is your verdict,\" said the king to the jurors."
+      "german": "Einer der Geschwornen hatte einen Tafelstein, der quiekste.",
+      "english": "One of the jurors had a slate pencil that squeaked."
     },
     {
       "id": 18,
-      "german": "„Noch nicht, noch nicht,“ fiel das Kaninchen hastig ein, „da kommt noch eine ganze Menge vorher!“ „Ruft den ersten Zeugen!“ sagte der König, und das Weiße Kaninchen stieß dreimal in die Trompete und rief: „Erster Zeuge!“ Der erste Zeuge war der Hutmacher.",
-      "english": "\"Not yet, not yet,\" the rabbit hastily interjected, \"there's still a whole lot more to come!\" \"Call the first witness!\" said the king, and the White Rabbit blew the trumpet three times and called out: \"First witness!\" The first witness was the Mad Hatter."
+      "german": "Das konnte Alice natürlich nicht aushalten, sie ging auf die andere Seite des Saales, gelangte dicht hinter ihn und fand sehr bald eine Gelegenheit, den Tafelstein fortzunehmen.",
+      "english": "This, of course, Alice could not stand; she went round to the other side of the room, got close behind him and very soon found an opportunity to take the slate pencil away."
     },
     {
       "id": 19,
-      "german": "Er kam mit einer Tasse Tee in der einen Hand und mit einem Butterbrot in der anderen herein.",
-      "english": "He came in with a cup of tea in one hand and a buttered bread in the other."
+      "german": "Sie hatte es so schnell gethan, daß der arme kleine Geschworne (es war Wabbel), durchaus nicht begreifen konnte, wo sein Griffel hingekommen war; nachdem er ihn also überall gesucht hatte, mußte er sich endlich entschließen, mit einem Finger zu schreiben, und das war von sehr geringem Nutzen, da es keine Spuren auf der Tafel zurückließ.",
+      "english": "She had done it so quickly that the poor little juror (it was Bill) could not understand at all where his pencil had gone; so after he had looked for it everywhere, he finally had to make up his mind to write with one finger, and that was of very little use, as it left no marks on the slate."
     },
     {
       "id": 20,
-      "german": "„Ich bitte um Verzeihung, Majestät,“ begann er, „daß ich dies hier mit hereinbringe, aber ich war noch nicht mit Teetrinken fertig, als ich vorgeladen wurde.“ „Du solltest aber fertig sein,“ sagte der König.",
-      "english": "\"I beg your pardon, Your Majesty,\" he began, \"for bringing this in, but I hadn't finished my tea when I was summoned.\" \"But you should be finished,\" said the king."
+      "german": "»Herold, verlies die Anklage!« sagte der König.",
+      "english": "\"Herald, read out the charge!\" said the King."
     },
     {
       "id": 21,
-      "german": "„Wann hast du denn angefangen?“ Der Hutmacher sah den Märzhasen an, der, Arm in Arm mit der Haselmaus, ihm in den Gerichtssaal gefolgt war.",
-      "english": "\"When did you start?\" The Hatter looked at the March Hare, who had followed him into the courtroom, arm in arm with the Dormouse."
+      "german": "Da blies das weiße Kaninchen drei Mal in die Trompete, entfaltete darauf die Pergamentrolle und las wie folgt: –",
+      "english": "Then the White Rabbit blew the trumpet three times, unrolled the parchment scroll and read as follows: –"
     },
     {
       "id": 22,
-      "german": "„Am vierzehnten März, glaube ich,“ sagte er.",
-      "english": "\"On the fourteenth of March, I believe,\" he said."
+      "german": "»Coeur-Königin, sie buk Kuchen, Juchheisasah, juchhe!",
+      "english": "\"The Queen of Hearts, she baked some tarts, tra-la-la, hurrah!"
     },
     {
       "id": 23,
-      "german": "„Am fünfzehnten,“ sagte der Märzhase.",
-      "english": "\"On the fifteenth,\" said the March Hare."
+      "german": "Coeur-Bube kam, die Kuchen nahm.",
+      "english": "The Knave of Hearts came and took the tarts."
     },
     {
       "id": 24,
-      "german": "„Sechzehnten,“ sagte die Haselmaus.",
-      "english": "\"Sixteenth,\" said the Dormouse."
+      "german": "Wo sind sie nun?",
+      "english": "Where are they now?"
     },
     {
       "id": 25,
-      "german": "„Schreibt das auf,“ sagte der König zu den Geschworenen, und diese notierten emsig auf ihren Tafeln alle drei Daten, addierten sie und rechneten die Summe in Schilling und Pence um.",
-      "english": "\"Write that down,\" said the king to the jurors, and they diligently noted all three dates on their tablets, added them up, and converted the sum into shillings and pence."
+      "german": "O weh!«",
+      "english": "Oh dear!\""
     },
     {
       "id": 26,
-      "german": "„Nimm deinen Hut ab,“ sagte der König zum Hutmacher.",
-      "english": "\"Take off your hat,\" said the king to the Hatter."
+      "german": "»Gebt euer Urtheil ab!« sprach der König zu den Geschwornen.",
+      "english": "\"Give your verdict!\" said the King to the jurors."
     },
     {
       "id": 27,
-      "german": "„Er gehört mir nicht,“ sagte der Hutmacher.",
-      "english": "\"It doesn't belong to me,\" said the Hatter."
+      "german": "»Noch nicht, noch nicht!« unterbrach ihn das Kaninchen schnell.",
+      "english": "\"Not yet, not yet!\" the Rabbit quickly interrupted him."
     },
     {
       "id": 28,
-      "german": "„Gestohlen!“ rief der König aus und wandte sich zu den Geschworenen, die sofort eine Notiz über den Tat- bestand machten.",
-      "english": "\"Stolen!\" the king exclaimed and turned to the jurors, who immediately made a note of the offense."
+      "german": "»Da kommt noch Vielerlei erst.«",
+      "english": "\"There is a great deal to come first.\""
     },
     {
       "id": 29,
-      "german": "„Ich biete sie feil,“ fügte der Hutmacher als Erklärung hinzu.",
-      "english": "\"I offer it for sale,\" the Hatter added as an explanation."
+      "german": "»Laßt den ersten Zeugen eintreten!« sagte der König, worauf das Kaninchen drei Mal in die Trompete blies und ausrief: »Erster Zeuge!«",
+      "english": "\"Let the first witness come in!\" said the King, whereupon the Rabbit blew the trumpet three times and called out: \"First witness!\""
     },
     {
       "id": 30,
-      "german": "„Ich habe keinen eigenen.",
-      "english": "\"I don't have my own.\""
+      "german": "Der erste Zeuge war der Hutmacher.",
+      "english": "The first witness was the Hatter."
     },
     {
       "id": 31,
-      "german": "Ich bin ein Hut- macher.“ Hier setzte die Königin ihre Brille auf und begann, den Hutmacher unverwandt anzustarren, der bleich und unruhig wurde.",
-      "english": "\"I am a hat maker.\" Here the Queen put on her glasses and began to stare intently at the hat maker, who became pale and restless."
+      "german": "Er kam herein, eine Tasse in einer Hand und in der andern ein Stück Butterbrot haltend.",
+      "english": "He came in holding a cup in one hand and a piece of bread and butter in the other."
     },
     {
       "id": 32,
-      "german": "„Mach deine Aussage,“ fuhr der König fort, „und sei nicht nervös, sonst lasse ich dich auf der Stelle hinrich - ten.“ Dies schien den Zeugen keineswegs zu ermutigen; er trat weiter von einem Fuß auf den andern, sah be- klommen nach der Königin, und in seiner Verwirrung biß er ein großes Stück aus der Teetasse statt aus dem Butterbrot.",
-      "english": "\"Make your statement,\" the King continued, \"and don't be nervous, or I will have you executed on the spot.\" This did not seem to encourage the witness at all; he continued to shift from one foot to the other, looked anxiously at the Queen, and in his confusion bit a large piece out of the teacup instead of the sandwich."
+      "german": "»Ich bitte um Verzeihung, Eure Majestät, daß ich das mitbringe; aber ich war nicht ganz fertig mit meinem Thee, als nach mir geschickt wurde.«",
+      "english": "\"I beg your pardon, Your Majesty, for bringing these with me; but I had not quite finished my tea when I was sent for.\""
     },
     {
       "id": 33,
-      "german": "Gerade in diesem Moment befiel Alice ein seltsames Gefühl, das sie sich nicht erklären konnte, bis sie merk- te, was es war: Sie begann, wieder größer zu werden, und ihr erster Gedanke war, aufzustehen und den Saal zu verlassen; aber dann entschloß sie sich dazubleiben, solange genug Platz für sie war.",
-      "english": "Just at that moment, Alice was seized by a strange feeling that she could not explain until she realized what it was: she began to grow larger again, and her first thought was to stand up and leave the hall; but then she decided to stay as long as there was enough space for her."
+      "german": "»Du hättest aber damit fertig sein sollen,« sagte der König.",
+      "english": "\"But you ought to have finished it,\" said the King."
     },
     {
       "id": 34,
-      "german": "„Ich wünschte, du würdest nicht so drängeln,“ sagte die Haselmaus, die neben ihr saß.",
-      "english": "\"I wish you wouldn't push so,\" said the dormouse, who was sitting next to her."
+      "german": "»Wann hast du damit angefangen?«",
+      "english": "\"When did you begin it?\""
     },
     {
       "id": 35,
-      "german": "„Ich kann kaum atmen.“ „Ich kann nichts dafür,“ sagte Alice sehr kleinlaut, „ich wachse.“ „Du hast kein Recht, hier zu wachsen,“ sagte die Haselmaus.",
-      "english": "\"I can hardly breathe.\" \"It's not my fault,\" said Alice very quietly, \"I'm growing.\" \"You have no right to grow here,\" said the dormouse."
+      "german": "Der Hutmacher sah den Faselhasen an, der ihm in den Gerichtssaal gefolgt war, Arm in Arm mit dem Murmelthier.",
+      "english": "The Hatter looked at the March Hare, who had followed him into the courtroom, arm in arm with the Dormouse."
     },
     {
       "id": 36,
-      "german": "„Rede doch keinen Unsinn,“ erwiderte Alice schon dreister, „wie du weißt, wächst du selber.“ „Ja, aber ich wachse in vernünftigem Tempo,“ sagte die Haselmaus, „nicht auf diese lächerliche Weise.“ Und sie stand sehr verdrossen auf und ging zur anderen Seite des Gerichtssaals hinüber.",
-      "english": "\"Don't talk nonsense,\" Alice replied bolder, \"as you know, you are growing too.\" \"Yes, but I'm growing at a reasonable pace,\" said the dormouse, \"not in this ridiculous way.\" And she stood up very grumpily and walked to the other side of the courtroom."
+      "german": "»Vierzehnten März, glaube ich war es,« sagte er.",
+      "english": "\"The fourteenth of March, I think it was,\" he said."
     },
     {
       "id": 37,
-      "german": "Währenddessen hatte die Königin den Hutmacher unausgesetzt an- gestarrt und sagte, gerade als die Haselmaus den Saal durchquerte, zu einem der Gerichtsdiener: „Bring mir die Liste der Sänger vom letzten Konzert!“, worauf der unglückliche Hutmacher so zu zit- tern anfing, daß er beide Schuhe verlor.",
-      "english": "Meanwhile, the Queen had been staring at the hat maker continuously and said, just as the dormouse crossed the hall, to one of the court attendants: \"Bring me the list of singers from the last concert!\", whereupon the unfortunate hat maker began to tremble so much that he lost both shoes."
+      "german": "»Funfzehnten,« sagte der Faselhase.",
+      "english": "\"The fifteenth,\" said the March Hare."
     },
     {
       "id": 38,
-      "german": "„Mach deine Aussage,“ wiederholte der König ärgerlich, „oder ich lasse dich hinrichten, ob du nervös bist oder nicht!“ „Ich bin ein armer Mann, Majestät,“ begann der Hutmacher mit bebender Stimme, „und ich hatte kaum mit Teetrinken angefangen – höchstens für eine Woche oder so – und das Butterbrot wurde so spärlich – und das Flimmern des Tees –“ „Das Flimmern des was?“ sagte der König.",
-      "english": "\"Make your statement,\" the King repeated angrily, \"or I will have you executed, whether you are nervous or not!\" \"I am a poor man, Your Majesty,\" began the hat maker in a trembling voice, \"and I had hardly started drinking tea - at most for a week or so - and the sandwich became so sparse - and the flickering of the tea - \" \"The flickering of what?\" said the King."
+      "german": "»Sechzehnten,« fügte das Murmelthier hinzu.",
+      "english": "\"The sixteenth,\" added the Dormouse."
     },
     {
       "id": 39,
-      "german": "„Es fing mit dem Tee an,“ erwiderte der Hutmacher.",
-      "english": "\"It started with the tea,\" replied the hat maker."
+      "german": "»Nehmt das zu Protokoll,« sagte der König zu den Geschwornen, und die Geschwornen schrieben eifrig die drei Daten auf ihre Tafeln, addirten sie dann und machten die Summe zu Groschen und Pfennigen.",
+      "english": "\"Write that down,\" said the King to the jurors, and the jurors eagerly wrote the three dates on their slates, then added them up and turned the total into groschen and pfennigs."
     },
     {
       "id": 40,
-      "german": "„Seit wann fängt Flimmern mit T an?“ sagte der König scharf.",
-      "english": "\"Since when does flickering start with T?\" said the King sharply."
+      "german": "»Nimm deinen Hut ab,« sagte der König zum Hutmacher.",
+      "english": "\"Take off your hat,\" said the King to the Hatter."
     },
     {
       "id": 41,
-      "german": "„Willst du mich für dumm verkaufen?",
-      "english": "\"Are you trying to make a fool of me?\""
+      "german": "»Es ist nicht meiner,« sagte der Hutmacher.",
+      "english": "\"It is not mine,\" said the Hatter."
     },
     {
       "id": 42,
-      "german": "Weiter!“ „Ich bin ein armer Mann,“ fuhr der Hutmacher fort, „und viele Dinge flimmerten schließlich – aber der Märzhase sagte –“ „Sagte ich nicht!“ unterbrach der Märzhase eilig.",
-      "english": "\"Go on!\" \"I am a poor man,\" the hat maker continued, \"and many things flickered after all - but the March Hare said - \" \"Did I not say!\" interrupted the March Hare hastily."
+      "german": "»Gestohlen!« rief der König zu den Geschwornen gewendet aus, welche sogleich die Thatsache notirten.",
+      "english": "\"Stolen!\" exclaimed the King, turning to the jurors, who at once made a note of the fact."
     },
     {
       "id": 43,
-      "german": "„Doch!“ sagte der Hutmacher.",
-      "english": "\"Yes!\" said the hat maker."
+      "german": "»Ich halte sie zum Verkauf,« fügte der Hutmacher als Erklärung hinzu, »ich habe keinen eigenen.",
+      "english": "\"I keep them to sell,\" the Hatter added as an explanation, \"I have none of my own."
     },
     {
       "id": 44,
-      "german": "„Ich streite es ab!“ versetzte der Märzhase.",
-      "english": "\"I deny it!\" replied the March Hare."
+      "german": "Ich bin ein Hutmacher.«",
+      "english": "I am a hatter.\""
     },
     {
       "id": 45,
-      "german": "„Er streitet es ab,“ sagte der König, „laß das weg.“ „Nun, jedenfalls sagte die Haselmaus –“ fuhr der Hutmacher fort und blickte ängstlich umher, um zu sehen, ob auch sie es abstreite; aber die Haselmaus stritt nichts ab, weil sie fest eingeschlafen war.",
-      "english": "\"He denies it,\" said the King, \"leave that out.\" \"Well, anyway, the dormouse said—\" continued the Hatter, looking around anxiously to see if she would deny it too; but the dormouse denied nothing because it was fast asleep."
+      "german": "Da setzte sich die Königin die Brille auf und fing an, den Hutmacher scharf zu beobachten, was ihn sehr blaß und unruhig machte.",
+      "english": "Then the Queen put on her spectacles and began to stare hard at the Hatter, which made him very pale and uneasy."
     },
     {
       "id": 46,
-      "german": "„Danach,“ sprach der Hutmacher weiter, „schmierte ich noch mehr Butterbrote –“ „Aber was hat die Haselmaus gesagt?“ fragte einer der Geschworenen.",
-      "english": "\"After that,\" the Hatter continued, \"I spread more buttered bread—\" \"But what did the dormouse say?\" asked one of the jurors."
+      "german": "»Gieb du deine Aussage,« sprach der König, »und sei nicht ängstlich, oder ich lasse dich auf der Stelle hängen.«",
+      "english": "\"Give your evidence,\" said the King, \"and do not be nervous, or I will have you hanged on the spot.\""
     },
     {
       "id": 47,
-      "german": "„Daran kann ich mich nicht erinnern,“ sagte der Hutmacher.",
-      "english": "\"I can't remember that,\" said the Hatter."
+      "german": "Dies beruhigte den Zeugen augenscheinlich nicht; er stand abwechselnd auf dem linken und rechten Fuße, sah die Königin mit großem Unbehagen an, und in seiner Befangenheit biß er ein großes Stück aus seiner Theetasse statt aus seinem Butterbrot.",
+      "english": "This clearly did not calm the witness; he stood first on his left foot and then on his right, looked at the Queen very uneasily, and in his confusion bit a large piece out of his teacup instead of his bread and butter."
     },
     {
       "id": 48,
-      "german": "„Du mußt dich erinnern,“ bemerkte der König, „sonst lasse ich dich hinrichten.“ Der bedauernswerte Hutmacher ließ die Teetasse und das Butterbrot fallen und sich selbst auf ein Knie nie- der.",
-      "english": "\"You must remember,\" remarked the King, \"otherwise I will have you executed.\" The unfortunate Hatter dropped the teacup and the buttered bread and knelt down."
+      "german": "Gerade in diesem Augenblick spürte Alice eine seltsame Empfindung, die sie sich durchaus nicht erklären konnte, bis sie endlich merkte, was es war: sie fing wieder an zu wachsen, und sie wollte sogleich aufstehen und den Gerichtshof verlassen; aber nach weiterer Ueberlegung beschloß sie zu bleiben, wo sie war, so lange sie Platz genug hatte.",
+      "english": "Just at this moment Alice had a strange feeling, which she could not explain to herself at all until she finally noticed what it was: she was beginning to grow again, and at first she wanted to get up at once and leave the courtroom; but after thinking it over, she decided to stay where she was as long as there was enough room for her."
     },
     {
       "id": 49,
-      "german": "„Ich bin ein armseliger Mann, Majestät,“ begann er.",
-      "english": "\"I am a miserable man, Your Majesty,\" he began."
+      "german": "»Du brauchtest mich wirklich nicht so zu drängen,« sagte das Murmelthier, welches neben ihr saß.",
+      "english": "\"You really need not squeeze me like that,\" said the Dormouse, which was sitting next to her."
     },
     {
       "id": 50,
-      "german": "„Du bist ein sehr armseliger Redner,“ sagte der König.",
-      "english": "\"You are a very miserable speaker,\" said the King."
+      "german": "»Ich kann kaum athmen.«",
+      "english": "\"I can hardly breathe.\""
     },
     {
       "id": 51,
-      "german": "Hier brach eines der Meerschweinchen in Hochrufe aus und wurde sofort von den Gerichtsdienern unterbun- den.",
-      "english": "Here one of the guinea pigs broke into cheers and was immediately silenced by the court attendants."
+      "german": "»Ich kann nicht dafür,« sagte Alice bescheiden, »ich wachse.«",
+      "english": "\"I cannot help it,\" said Alice meekly, \"I am growing.\""
     },
     {
       "id": 52,
-      "german": "(Da dies ein ziemlich hartes Wort ist, möchte ich euch kurz erklären, wie es gemacht wurde.",
-      "english": "(Since this is quite a harsh word, I would like to briefly explain how it was done.)"
+      "german": "»Du hast kein Recht dazu, hier zu wachsen,« sagte das Murmelthier.",
+      "english": "\"You have no right to grow here,\" said the Dormouse."
     },
     {
       "id": 53,
-      "german": "Sie hatten einen großen Leinensack, der oben mit Stricken zugebunden wurde: da steckten sie das Meerschweinchen, Kopf voran, hinein und setzten sich drauf.) „Ich bin froh, daß ich das sehe,“ dachte Alice.",
-      "english": "They had a large linen sack that was tied at the top with strings: they put the guinea pig in headfirst and sat on it.) \"I am glad to see this,\" thought Alice."
+      "german": "»Rede nicht solchen Unsinn,« sagte Alice dreister; »du weißt recht gut, daß du auch wächst.«",
+      "english": "\"Do not talk such nonsense,\" said Alice more boldly; \"you know very well that you are growing too.\""
     },
     {
       "id": 54,
-      "german": "„Ich habe so oft am Ende eines Prozesses in den Zeitungen ge- lesen ,Es gab Versuche von Beifallskundgebungen, die sofort von den Gerichtsdienern unterbunden wurden´, und bis jetzt hatte ich nie verstanden, was das hieß.“ „Wenn das alles ist, was du darüber weißt, kannst du dich niederlassen,“ fuhr der König fort.",
-      "english": "\"I have read so often at the end of a trial in the newspapers, 'There were attempts at applause that were immediately suppressed by the court attendants,' and until now I had never understood what that meant.\" \"If that's all you know about it, you may sit down,\" continued the King."
+      "german": "»Ja, aber ich wachse in vernünftigem Maßstabe,« sagte das Murmelthier, »nicht auf so lächerliche Art.«",
+      "english": "\"Yes, but I grow at a reasonable rate,\" said the Dormouse, \"not in such a ridiculous way.\""
     },
     {
       "id": 55,
-      "german": "„Tiefer geht es nicht,“ sagte der Hutmacher, „ich bin ja schon am Boden.“ „Dann kannst du dich niedersetzen,“ erwiderte der König.",
-      "english": "\"It can't go any deeper,\" said the Hatter, \"I'm already on the ground.\" \"Then you may sit down,\" replied the King."
+      "german": "Dabei stand es verdrießlich auf und ging an die andere Seite des Saales.",
+      "english": "With that it got up sulkily and went over to the other side of the room."
     },
     {
       "id": 56,
-      "german": "Hier brach das andere Meerschweinchen in Hochrufe aus und wurde unterbunden.",
-      "english": "Here the other guinea pig broke into cheers and was silenced."
+      "german": "Die ganze Zeit über hatte die Königin unablässig den Hutmacher angestarrt, und gerade als das Murmelthier durch den Saal ging, sprach sie zu einem der Gerichtsbeamten: »Bringe mir die Liste der Sänger im letzten Concerte!« worauf der unglückliche Hutmacher so zitterte, daß ihm beide Schuhe abflogen.",
+      "english": "All this time the Queen had never stopped staring at the Hatter, and just as the Dormouse was crossing the courtroom, she said to one of the officers of the court: \"Bring me the list of the singers at the last concert!\" whereupon the unhappy Hatter trembled so much that both his shoes flew off."
     },
     {
       "id": 57,
-      "german": "„So, die Meerschweinchen sind wir los,“ dachte Alice, „jetzt werden wir besser vorankommen.“ „Ich würde lieber meinen Tee zu Ende trinken,“ sagte der Hutmacher mit einem ängstlichen Blick auf die Königin, die noch immer in der Liste der Sänger las.",
-      "english": "\"So, we are rid of the guinea pigs,\" thought Alice, \"now we will make better progress.\" \"I would rather finish my tea,\" said the Hatter with an anxious glance at the Queen, who was still reading from the list of singers."
+      "german": "»Gieb deine Aussage,« wiederholte der König ärgerlich, »oder ich werde dich hinrichten lassen, ob du dich ängstigst oder nicht.«",
+      "english": "\"Give your evidence,\" the King repeated angrily, \"or I will have you executed, whether you are nervous or not.\""
     },
     {
       "id": 58,
-      "german": "„Du kannst gehen,“ sagte der König, und der Hutmacher verließ eilig den Saal, ohne daß er sich wenigstens die Zeit genommen hätte, seine Schuhe anzuziehen.",
-      "english": "\"You may go,\" said the King, and the Hatter hurriedly left the hall without even taking the time to put on his shoes."
+      "german": "»Ich bin ein armer Mann, Eure Majestät,« begann der Hutmacher mit zitternder Stimme, »und ich hatte eben erst meinen Thee angefangen – nicht länger als eine Woche ungefähr – und da die Butterbrote so dünn wurden – und es Teller und Töpfe in den Thee schneite.«",
+      "english": "\"I am a poor man, Your Majesty,\" began the Hatter in a trembling voice, \"and I had only just begun my tea – not more than a week or so ago – and with the bread and butter getting so thin – and it snowing plates and pots into the tea.\""
     },
     {
       "id": 59,
-      "german": "„– und schlag ihm draußen gleich den Kopf ab,“ setzte die Königin zu einem der Gerichtsdiener ge- wandt hinzu, aber bevor der zur Tür kam, war der Hutmacher außer Sicht.",
-      "english": "\"—and behead him right outside,\" the Queen added to one of the court attendants, but before he reached the door, the Hatter was out of sight."
+      "german": "»Teller und Töpfe – was?« fragte der König.",
+      "english": "\"Plates and pots – what?\" asked the King."
     },
     {
       "id": 60,
-      "german": "„Ruft den nächsten Zeugen!“ befahl der König.",
-      "english": "\"Call the next witness!\" commanded the king."
+      "german": "»Es fing mit dem Thee an,« erwiederte der Hutmacher.",
+      "english": "\"It began with the tea,\" replied the Hatter."
     },
     {
       "id": 61,
-      "german": "Nächster Zeuge war die herzogliche Köchin.",
-      "english": "The next witness was the duchess's cook."
+      "german": "»Natürlich fangen Teller und Töpfe mit einem T an.",
+      "english": "\"Of course plates (\"Teller\") and pots (\"Töpfe\") begin with a T."
     },
     {
       "id": 62,
-      "german": "Sie hielt den Pfefferstreuer in der Hand, und schon bevor sie in den Saal kam, hatte Alice erraten, wer es war, denn die Leute an der Tür begannen alle gleichzeitig zu niesen.",
-      "english": "She held the pepper shaker in her hand, and even before she entered the hall, Alice had guessed who it was, for the people at the door all began to sneeze at once."
+      "german": "Hältst du mich für einen Esel?",
+      "english": "Do you take me for a donkey?"
     },
     {
       "id": 63,
-      "german": "„Mach deine Aussage!“ sprach der König.",
-      "english": "\"Make your statement!\" said the king."
+      "german": "Rede weiter!«",
+      "english": "Go on!\""
     },
     {
       "id": 64,
-      "german": "„Nö,“ sagte die Köchin.",
-      "english": "\"No,\" said the cook."
+      "german": "»Ich bin ein armer Mann,« fuhr der Hutmacher fort, »und seitdem schneite Alles – der Faselhase sagte nur –«",
+      "english": "\"I am a poor man,\" the Hatter went on, \"and since then everything has been snowing – only the March Hare said –\""
     },
     {
       "id": 65,
-      "german": "Der König blickte besorgt zum Weißen Kaninchen, das mit leiser Stimme sagte: „Eure Majestät müssen die- se Zeugin ins Kreuzverhör nehmen.“ „Ja, wenn ich muß, muß ich,“ sagte der König in melancholischem Ton, und nachdem er die Arme gekreuzt und die Brauen so sehr gerunzelt hatte, daß seine Augen kaum zu sehen waren, sagte er mit tiefer Stimme: „Woraus werden Törtchen gemacht?“ „Aus Pfeffer, hauptsächlich,“ sagte die Köchin.",
-      "english": "The king looked worriedly at the White Rabbit, who said in a quiet voice: \"Your Majesty must cross-examine this witness.\" \"Yes, if I must, I must,\" said the king in a melancholic tone, and after crossing his arms and furrowing his brow so much that his eyes were hardly visible, he said in a deep voice: \"What are tarts made of?\" \"Of pepper, mainly,\" said the cook."
+      "german": "»Nein, ich hab's nicht gesagt!« unterbrach ihn der Faselhase schnell.",
+      "english": "\"No, I didn't say it!\" the March Hare quickly interrupted him."
     },
     {
       "id": 66,
-      "german": "„Sirup,“ sagte eine verschlafene Stimme hinter ihr.",
-      "english": "\"Syrup,\" said a sleepy voice behind her."
+      "german": "»Du hast's wohl gesagt!« rief der Hutmacher.",
+      "english": "\"You did say it!\" cried the Hatter."
     },
     {
       "id": 67,
-      "german": "„Packt diese Haselmaus am Kragen!“ kreischte die Königin.",
-      "english": "\"Grab that dormouse by the collar!\" shrieked the queen."
+      "german": "»Ich läugne es!« sagte der Faselhase.",
+      "english": "\"I deny it!\" said the March Hare."
     },
     {
       "id": 68,
-      "german": "„Köpft diese Haselmaus!",
-      "english": "\"Behead that dormouse!\""
+      "german": "»Er läugnet es!« sagte der König: »laßt den Theil der Aussage fort.«",
+      "english": "\"He denies it!\" said the King: \"leave out that part of the evidence.\""
     },
     {
       "id": 69,
-      "german": "Werft diese Haselmaus aus dem Saal!",
-      "english": "\"Throw that dormouse out of the hall!\""
+      "german": "»Gut, auf jeden Fall hat's das Murmelthier gesagt –« fuhr der Hutmacher fort, indem er sich ängstlich umsah, ob es auch läugnen würde; aber das Murmelthier läugnete nichts, denn es war fest eingeschlafen.",
+      "english": "\"Well, at any rate the Dormouse said –\" the Hatter went on, looking round anxiously to see whether it would deny it too; but the Dormouse denied nothing, for it was fast asleep."
     },
     {
       "id": 70,
-      "german": "Unterbindet sie!",
-      "english": "\"Stop her!\""
+      "german": "»Dann,« sprach der Hutmacher weiter, »schnitt ich noch etwas Butterbrot –«",
+      "english": "\"Then,\" the Hatter went on, \"I cut some more bread and butter –\""
     },
     {
       "id": 71,
-      "german": "Zwickt sie!",
-      "english": "\"Pinch her!\""
+      "german": "»Aber was hat das Murmelthier gesagt?« fragte einer der Geschwornen.",
+      "english": "\"But what did the Dormouse say?\" asked one of the jurors."
     },
     {
       "id": 72,
-      "german": "Herunter mit ihrem Schnurrbart!“ Für einige Minuten, während die Haselmaus hinausgeworfen wurde, geriet der ganze Gerichtssaal durch- einander, und als sie alle wieder saßen, war die Köchin verschwunden.",
-      "english": "\"Down with her whiskers!\" For a few minutes, while the dormouse was being thrown out, the whole courtroom was in chaos, and when they all sat down again, the cook had disappeared."
+      "german": "»Das ist mir ganz entfallen,« sagte der Hutmacher.",
+      "english": "\"I have completely forgotten that,\" said the Hatter."
     },
     {
       "id": 73,
-      "german": "„Macht nichts!“ sagte der König im Ton großer Erleichterung.",
-      "english": "\"It doesn't matter!\" said the king in a tone of great relief."
+      "german": "»Aber es muß dir wieder einfallen,« sagte der König, »sonst lasse ich dich köpfen.«",
+      "english": "\"But you must remember it,\" said the King, \"or I will have you beheaded.\""
     },
     {
       "id": 74,
-      "german": "„Ruft den nächsten Zeugen.“ Und halblaut sprach er zur Königin: „Wirklich, meine Liebe, den nächsten Zeugen mußt du ins Kreuzverhör nehmen.",
-      "english": "\"Call the next witness.\" And he spoke softly to the queen: \"Really, my dear, you must cross-examine the next witness.\""
+      "german": "Der unglückliche Hutmacher ließ Tasse und Butterbrot fallen und ließ sich auf ein Knie nieder.",
+      "english": "The unhappy Hatter dropped his cup and his bread and butter and went down on one knee."
     },
     {
       "id": 75,
-      "german": "Mir bereitet es Kopfschmerzen.“ Alice beobachtete das Weiße Kaninchen, wie es die Liste durchging, und war sehr neugierig, wer der nächste Zeuge sein werde, „– denn bisher ist noch nicht viel ausgesagt worden,“ sagte sie sich.",
-      "english": "\"It gives me a headache.\" Alice watched the White Rabbit as it went through the list and was very curious about who the next witness would be, \"– because not much has been said so far,\" she said to herself."
+      "german": "»Ich bin ein armseliger Mann, Eure Majestät,« fing er an.",
+      "english": "\"I am a poor man, Your Majesty,\" he began."
     },
     {
       "id": 76,
-      "german": "Stellt euch ihre Über- raschung vor, als das Weiße Kaninchen mit der ganzen Kraft seiner schrillen kleinen Stimme ausrief: „Alice!“",
-      "english": "Imagine their surprise when the White Rabbit exclaimed with all the power of its shrill little voice: \"Alice!\""
+      "german": "»Du bist ein sehr armseliger Redner,« sagte der König.",
+      "english": "\"You are a very poor speaker,\" said the King."
+    },
+    {
+      "id": 77,
+      "german": "Hier klatschte eins der Meerschweinchen Beifall, was sofort von den Gerichtsdienern unterdrückt wurde.",
+      "english": "Here one of the guinea pigs clapped its hands, which was immediately suppressed by the officers of the court."
+    },
+    {
+      "id": 78,
+      "german": "(Da dies ein etwas schweres Wort ist, so will ich beschreiben, wie es gemacht wurde.",
+      "english": "(As this is a rather difficult word, I will describe how it was done."
+    },
+    {
+      "id": 79,
+      "german": "Es war ein großer Leinwandsack bei der Hand, mit Schnüren zum Zusammenziehen: da hinein wurde das Meerschweinchen gesteckt, den Kopf nach unten, und dann saßen sie darauf.)",
+      "english": "There was a large canvas bag at hand, with strings to pull it shut: the guinea pig was put into it, head first, and then they sat on it.)"
+    },
+    {
+      "id": 80,
+      "german": "»Es ist mir lieb, daß ich das gesehen habe,« dachte Alice, »ich habe so oft in der Zeitung am Ende eines Verhörs gelesen: 'Das Publikum fing an, Beifall zu klatschen, was aber sofort von den Gerichtsdienern unterdrückt wurde,' und ich konnte bis jetzt nie verstehen, was es bedeutete.«",
+      "english": "\"I am glad I have seen that,\" thought Alice, \"I have so often read in the newspaper at the end of a trial: 'The audience began to applaud, but this was immediately suppressed by the officers of the court,' and until now I could never understand what it meant.\""
+    },
+    {
+      "id": 81,
+      "german": "»Wenn dies Alles ist, was du zu sagen weißt, so kannst du abtreten,« fuhr der König fort.",
+      "english": "\"If that is all you have to say, you can stand down,\" the King went on."
+    },
+    {
+      "id": 82,
+      "german": "»Ich kann nichts mehr abtreten,« sagte der Hutmacher: »ich stehe so schon auf den Strümpfen.«",
+      "english": "\"I cannot wear down anything more,\" said the Hatter (\"abtreten\" means both to stand down and to wear out by walking): \"I am standing in my stockings as it is.\""
+    },
+    {
+      "id": 83,
+      "german": "»Dann kannst du abwarten, bis du wieder gefragt wirst,« erwiederte der König.",
+      "english": "\"Then you can wait until you are questioned again,\" replied the King."
+    },
+    {
+      "id": 84,
+      "german": "Hier klatschte das zweite Meerschweinchen und wurde unterdrückt.",
+      "english": "Here the second guinea pig clapped and was suppressed."
+    },
+    {
+      "id": 85,
+      "german": "»Ha, nun sind die Meerschweinchen besorgt,« dachte Alice, »nun wird es besser vorwärts gehen.«",
+      "english": "\"Ha, that takes care of the guinea pigs,\" thought Alice, \"now we shall get on better.\""
+    },
+    {
+      "id": 86,
+      "german": "»Ich möchte lieber zu meinem Thee zurückgehen,« sagte der Hutmacher mit einem ängstlichen Blicke auf die Königin, welche die Liste der Sänger durchlas.",
+      "english": "\"I would rather go back to my tea,\" said the Hatter with an anxious look at the Queen, who was reading through the list of singers."
+    },
+    {
+      "id": 87,
+      "german": "»Du kannst gehen,« sagte der König, worauf der Hutmacher eilig den Gerichtssaal verließ, ohne sich einmal Zeit zu nehmen, seine Schuhe anzuziehen.",
+      "english": "\"You may go,\" said the King, whereupon the Hatter hurriedly left the courtroom, without even taking the time to put his shoes on."
+    },
+    {
+      "id": 88,
+      "german": "»– und draußen schneidet ihm doch den Kopf ab,« fügte die Königin zu einem der Beamten gewandt hinzu; aber der Hutmacher war nicht mehr zu sehen, als der Beamte die Thür erreichte.",
+      "english": "\"– and just cut his head off outside,\" added the Queen, turning to one of the officers; but the Hatter was out of sight by the time the officer reached the door."
+    },
+    {
+      "id": 89,
+      "german": "»Ruft den nächsten Zeugen!« sagte der König.",
+      "english": "\"Call the next witness!\" said the King."
+    },
+    {
+      "id": 90,
+      "german": "Der nächste Zeuge war die Köchin der Herzogin.",
+      "english": "The next witness was the Duchess's cook."
+    },
+    {
+      "id": 91,
+      "german": "Sie trug die Pfefferbüchse in der Hand, und Alice errieth, schon ehe sie in den Saal trat, wer es sei, weil alle Leute in der Nähe der Thür mit einem Male anfingen zu niesen.",
+      "english": "She was carrying the pepper pot in her hand, and Alice guessed who it was even before she came into the courtroom, because all the people near the door suddenly began to sneeze."
+    },
+    {
+      "id": 92,
+      "german": "»Gieb deine Aussage,« sagte der König.",
+      "english": "\"Give your evidence,\" said the King."
+    },
+    {
+      "id": 93,
+      "german": "»Ne!« antwortete die Köchin.",
+      "english": "\"Shan't!\" answered the cook."
+    },
+    {
+      "id": 94,
+      "german": "Der König sah ängstlich das weiße Kaninchen an, welches leise sprach: »Eure Majestät müssen diesen Zeugen einem Kreuzverhör unterwerfen.«",
+      "english": "The King looked anxiously at the White Rabbit, which said quietly: \"Your Majesty must cross-examine this witness.\""
+    },
+    {
+      "id": 95,
+      "german": "»Wohl, wenn ich muß, muß ich,« sagte der König trübsinnig, und nachdem er die Arme gekreuzt und die Augenbraunen so fest zusammengezogen hatte, daß seine Augen kaum mehr zu sehen waren, sagte er mit tiefer Stimme: »Wovon macht man kleine Kuchen?«",
+      "english": "\"Well, if I must, I must,\" said the King gloomily, and after folding his arms and frowning so hard that his eyes could hardly be seen any more, he said in a deep voice: \"What are tarts made of?\""
+    },
+    {
+      "id": 96,
+      "german": "»Pfeffer, hauptsächlich,« sagte die Köchin.",
+      "english": "\"Pepper, mostly,\" said the cook."
+    },
+    {
+      "id": 97,
+      "german": "»Syrup,« sagte eine schläfrige Stimme hinter ihr.",
+      "english": "\"Syrup,\" said a sleepy voice behind her."
+    },
+    {
+      "id": 98,
+      "german": "»Nehmt dieses Murmelthier fest!« heulte die Königin.",
+      "english": "\"Arrest that Dormouse!\" howled the Queen."
+    },
+    {
+      "id": 99,
+      "german": "»Köpft dieses Murmelthier!",
+      "english": "\"Behead that Dormouse!"
+    },
+    {
+      "id": 100,
+      "german": "Schafft dieses Murmelthier aus dem Saale!",
+      "english": "Get that Dormouse out of the courtroom!"
+    },
+    {
+      "id": 101,
+      "german": "Unterdrückt es!",
+      "english": "Suppress it!"
+    },
+    {
+      "id": 102,
+      "german": "Kneift es!",
+      "english": "Pinch it!"
+    },
+    {
+      "id": 103,
+      "german": "Brennt ihm den Bart ab!«",
+      "english": "Burn off its whiskers!\""
+    },
+    {
+      "id": 104,
+      "german": "Einige Minuten lang war das ganze Gericht in Bewegung, um das Murmelthier fortzuschaffen; und als endlich Alles wieder zur Ruhe gekommen war, war die Köchin verschwunden.",
+      "english": "For some minutes the whole court was in commotion getting the Dormouse out; and when everything had finally settled down again, the cook had vanished."
+    },
+    {
+      "id": 105,
+      "german": "»Schadet nichts!« sagte der König und sah aus, als falle ihm ein Stein vom Herzen.",
+      "english": "\"Never mind!\" said the King, looking as if a weight had been lifted from his heart."
+    },
+    {
+      "id": 106,
+      "german": "»Ruft den nächsten Zeugen.«",
+      "english": "\"Call the next witness.\""
+    },
+    {
+      "id": 107,
+      "german": "Und zu der Königin gewandt, fügte er leise hinzu: »Wirklich, meine Liebe, du mußt das nächste Kreuzverhör übernehmen, meine Arme sind schon ganz lahm.«",
+      "english": "And turning to the Queen, he added quietly: \"Really, my dear, you must do the next cross-examination, my arms are quite worn out already.\""
+    },
+    {
+      "id": 108,
+      "german": "Alice beobachtete das weiße Kaninchen, das die Liste durchsuchte, da sie sehr neugierig war, wer wohl der nächste Zeuge sein möchte, – »denn sie haben noch nicht viel Beweise,« sagte sie für sich.",
+      "english": "Alice watched the White Rabbit searching through the list, as she was very curious to know who the next witness might be – \"for they have not got much evidence yet,\" she said to herself."
+    },
+    {
+      "id": 109,
+      "german": "Denkt euch ihre Ueberraschung, als das weiße Kaninchen mit seiner höchsten Kopfstimme vorlas: »Alice!«",
+      "english": "Imagine her surprise when the White Rabbit read out at the top of its shrill voice: \"Alice!\""
     }
   ],
   "bookId": "alice-im-wunderland",

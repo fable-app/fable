@@ -8,5 +8,15 @@
     "difficulty": "C1",
     "chapterPattern": "^I{1,3}\\.$",
     "start": "I."
+  },
+  {
+    "id": "alice-im-wunderland",
+    "gutenberg": 19778,
+    "titleGerman": "Alice im Wunderland",
+    "titleEnglish": "Alice in Wonderland",
+    "author": "Lewis Carroll",
+    "difficulty": "B2",
+    "chapterPattern": "^\\p{L}+ Kapitel\\.?$",
+    "start": "Erstes Kapitel"
   }
 ]
