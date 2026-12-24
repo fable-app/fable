@@ -19,9 +19,8 @@ const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
 const writeJson = (file, value) => fs.writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
 const books = () => readJson(path.join(contentDir, 'books.json'));
 
-// gutenberg.org blocks scripts and points them to its mirrors. This one is run by
-// Project Gutenberg and carries the generated plain text files.
-const mirror = 'https://gutenberg.pglaf.org/cache/epub';
+// gutenberg.org blocks scripts and points them to its listed mirrors. This is one of them.
+const mirror = 'https://mirror.cs.odu.edu/gutenberg-epub';
 
 async function download(id) {
   const url = `${mirror}/${id}/pg${id}.txt`;

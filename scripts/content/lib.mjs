@@ -6,7 +6,10 @@ export function stripGutenberg(raw) {
   const start = text.match(/^\*\*\* ?START OF .*\*\*\*$/m);
   const end = text.match(/^\*\*\* ?END OF .*\*\*\*$/m);
   if (!start || !end) throw new Error('Project Gutenberg START/END markers not found');
-  return text.slice(start.index + start[0].length, end.index).trim();
+  return text
+    .slice(start.index + start[0].length, end.index)
+    .trim()
+    .replace(/\n\s*End of (the )?Project Gutenberg[\s\S]{0,200}$/, ''); // older files repeat the marker
 }
 
 /** Paragraphs with line breaks joined and plain-text markup (_italic_, =bold=) removed. */

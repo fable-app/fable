@@ -71,3 +71,8 @@ test('build writes a book, and leaves the app untouched when a pair is wrong', (
   assert.deepEqual(read('stories/buch-ch1.json'), good);
   fs.rmSync(tmp, { recursive: true });
 });
+
+test('the older closing line is removed with the footer', () => {
+  const raw = '*** START OF X ***\nText.\n\nEnd of Project Gutenberg\'s X, by Y\n\n*** END OF X ***';
+  assert.equal(stripGutenberg(raw), 'Text.');
+});

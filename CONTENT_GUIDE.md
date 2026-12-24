@@ -54,8 +54,9 @@ changed or the name is not used under their trademark terms.
 npm run content fetch die-verwandlung
 ```
 
-This downloads the book from `gutenberg.pglaf.org`, a mirror run by Project Gutenberg.
-The main site [blocks scripts](https://www.gutenberg.org/policy/robot_access.html).
+This downloads the book from Old Dominion University's mirror, one of those
+[listed by Project Gutenberg](https://www.gutenberg.org/MIRRORS.ALL). The main site
+[blocks scripts](https://www.gutenberg.org/policy/robot_access.html).
 Each chapter becomes a file with the title on line 0 and one sentence on each line
 after it. Read the result before translating: a wrong `chapterPattern`, `start` or
 `end` shows up here. A book that already has translations is not fetched again.
