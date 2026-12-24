@@ -3,7 +3,7 @@
   "titleGerman": "Der Nachbar",
   "titleEnglish": "The Neighbor",
   "author": "Original",
-  "wordCount": 88,
+  "wordCount": 77,
   "difficulty": "A2",
   "sentences": [
     {
@@ -24,12 +24,12 @@
     {
       "id": 4,
       "german": "Sie klopfte eines Tages an seine Tür.",
-      "english": "She knocked on his door one day."
+      "english": "One day she knocked on his door."
     },
     {
       "id": 5,
       "german": "Sie bot ihm an, für ihn einzukaufen.",
-      "english": "She offered to shop for him."
+      "english": "She offered to do his shopping for him."
     },
     {
       "id": 6,

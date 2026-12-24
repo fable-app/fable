@@ -3,7 +3,7 @@
   "titleGerman": "Die Reise nach Berlin",
   "titleEnglish": "The Journey to Berlin",
   "author": "Original",
-  "wordCount": 112,
+  "wordCount": 92,
   "difficulty": "B1",
   "sentences": [
     {
@@ -14,7 +14,7 @@
     {
       "id": 2,
       "german": "Endlich hatte sie genug Geld gespart und buchte eine Zugfahrt.",
-      "english": "Finally she had saved enough money and booked a train ride."
+      "english": "Finally she had saved enough money and booked a train trip."
     },
     {
       "id": 3,
@@ -28,8 +28,8 @@
     },
     {
       "id": 5,
-      "german": "In Berlin angekommen, war sie überwältigt von der Größe der Stadt.",
-      "english": "Arriving in Berlin, she was overwhelmed by the size of the city."
+      "german": "In Berlin angekommen, war sie von der Größe der Stadt überwältigt.",
+      "english": "When she arrived in Berlin, she was overwhelmed by the size of the city."
     },
     {
       "id": 6,
@@ -54,7 +54,7 @@
     {
       "id": 10,
       "german": "Sie wusste schon, dass sie bald zurückkehren würde.",
-      "english": "She already knew that she would return soon."
+      "english": "She already knew that she would come back soon."
     }
   ]
 }

@@ -3,7 +3,7 @@
   "titleGerman": "Die Entscheidung",
   "titleEnglish": "The Decision",
   "author": "Original",
-  "wordCount": 128,
+  "wordCount": 102,
   "difficulty": "B2",
   "sentences": [
     {
@@ -13,23 +13,23 @@
     },
     {
       "id": 2,
-      "german": "Er hatte zwei Jobangebote erhalten, die unterschiedlicher nicht sein konnten.",
-      "english": "He had received two job offers that couldn't be more different."
+      "german": "Er hatte zwei Jobangebote erhalten, die unterschiedlicher nicht hätten sein können.",
+      "english": "He had received two job offers that could not have been more different."
     },
     {
       "id": 3,
       "german": "Das erste war in einem etablierten Unternehmen mit hohem Gehalt und Sicherheit.",
-      "english": "The first was at an established company with high salary and security."
+      "english": "The first was at an established company, with a high salary and security."
     },
     {
       "id": 4,
-      "german": "Das zweite bei einem Start-up, riskant aber voller Möglichkeiten.",
-      "english": "The second at a startup, risky but full of possibilities."
+      "german": "Das zweite kam von einem Start-up: riskant, aber voller Möglichkeiten.",
+      "english": "The second came from a startup: risky, but full of possibilities."
     },
     {
       "id": 5,
       "german": "Seine Familie riet ihm zur Sicherheit, sein Herz zum Abenteuer.",
-      "english": "His family advised him to choose security, his heart toward adventure."
+      "english": "His family advised him to choose security; his heart, adventure."
     },
     {
       "id": 6,
@@ -44,7 +44,7 @@
     {
       "id": 8,
       "german": "Er entschied sich für das Start-up und nahm die Unsicherheit in Kauf.",
-      "english": "He decided on the startup and accepted the uncertainty."
+      "english": "He chose the startup and accepted the uncertainty."
     },
     {
       "id": 9,
@@ -53,7 +53,7 @@
     },
     {
       "id": 10,
-      "german": "Nicht weil sie richtig war, sondern weil er sie selbst getroffen hatte.",
+      "german": "Nicht, weil sie richtig war, sondern weil er sie selbst getroffen hatte.",
       "english": "Not because it was right, but because he had made it himself."
     }
   ]

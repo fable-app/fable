@@ -3,7 +3,7 @@
   "titleGerman": "Zwischen den Welten",
   "titleEnglish": "Between Worlds",
   "author": "Original",
-  "wordCount": 158,
+  "wordCount": 124,
   "difficulty": "C2",
   "sentences": [
     {
@@ -19,12 +19,12 @@
     {
       "id": 3,
       "german": "In der Schule war sie die Türkin, bei Verwandtenbesuchen in Istanbul die Deutsche.",
-      "english": "At school she was the Turk, during family visits in Istanbul the German."
+      "english": "At school she was the Turkish girl; when visiting relatives in Istanbul, the German one."
     },
     {
       "id": 4,
       "german": "Diese doppelte Fremdheit hatte sie zunächst als Last empfunden, als unüberwindbare Dichotomie.",
-      "english": "This double foreignness she had initially felt as a burden, as an insurmountable dichotomy."
+      "english": "At first she had felt this double foreignness as a burden, as an insurmountable dichotomy."
     },
     {
       "id": 5,
@@ -34,17 +34,17 @@
     {
       "id": 6,
       "german": "Sie erkannte, dass ihre vermeintliche Zerrissenheit eigentlich eine seltene Gabe war.",
-      "english": "She recognized that her supposed torn state was actually a rare gift."
+      "english": "She realized that what seemed like being torn in two was actually a rare gift."
     },
     {
       "id": 7,
-      "german": "Sie besaß die Fähigkeit, zwischen Welten zu navigieren, Brücken zu bauen wo andere Mauern sahen.",
-      "english": "She possessed the ability to navigate between worlds, to build bridges where others saw walls."
+      "german": "Sie besaß die Fähigkeit, zwischen Welten zu navigieren und Brücken zu bauen, wo andere Mauern sahen.",
+      "english": "She had the ability to navigate between worlds and to build bridges where others saw walls."
     },
     {
       "id": 8,
       "german": "Ihre Mehrsprachigkeit war nicht nur linguistischer, sondern existenzieller Natur.",
-      "english": "Her multilingualism was not only linguistic but existential in nature."
+      "english": "Her multilingualism was not only linguistic but also existential in nature."
     },
     {
       "id": 9,

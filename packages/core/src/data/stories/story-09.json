@@ -1,9 +1,9 @@
 {
   "id": "story-09",
-  "titleGerman": "Die Verlorene Zeit",
+  "titleGerman": "Die verlorene Zeit",
   "titleEnglish": "The Lost Time",
   "author": "Original",
-  "wordCount": 145,
+  "wordCount": 114,
   "difficulty": "C1",
   "sentences": [
     {
@@ -14,7 +14,7 @@
     {
       "id": 2,
       "german": "Jede Minute ihres Tages war durchgeplant, jede Sekunde einem Zweck untergeordnet.",
-      "english": "Every minute of her day was scheduled, every second subordinated to a purpose."
+      "english": "Every minute of her day was planned, every second made to serve a purpose."
     },
     {
       "id": 3,
@@ -34,17 +34,17 @@
     {
       "id": 6,
       "german": "Ohne Absicht, ohne Ziel, ohne die ständige Frage nach dem Warum.",
-      "english": "Without intention, without goal, without the constant question of why."
+      "english": "Without a purpose, without a goal, without the constant question of why."
     },
     {
       "id": 7,
-      "german": "An diesem Tag beschloss sie, eine Stunde ihrer Zeit zu 'verlieren'.",
-      "english": "On that day she decided to 'lose' an hour of her time."
+      "german": "An diesem Tag beschloss sie, eine Stunde ihrer Zeit zu »verlieren«.",
+      "english": "On that day she decided to \"lose\" an hour of her time."
     },
     {
       "id": 8,
       "german": "Sie saß im Park, beobachtete die Wolken und tat bewusst nichts.",
-      "english": "She sat in the park, watched the clouds and consciously did nothing."
+      "english": "She sat in the park, watched the clouds and deliberately did nothing."
     },
     {
       "id": 9,
@@ -54,7 +54,7 @@
     {
       "id": 10,
       "german": "Sie hatte die verlorene Zeit wiedergefunden, indem sie aufhörte, sie zu jagen.",
-      "english": "She had found the lost time again by stopping chasing it."
+      "english": "She had found the lost time again by no longer chasing it."
     }
   ]
 }
