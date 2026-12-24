@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "die-verwandlung",
+    "gutenberg": 22367,
+    "titleGerman": "Die Verwandlung",
+    "titleEnglish": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "difficulty": "C1",
+    "chapterPattern": "^I{1,3}\\.$",
+    "start": "I."
+  }
+]

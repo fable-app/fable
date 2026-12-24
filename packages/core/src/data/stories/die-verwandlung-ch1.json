@@ -1,0 +1,1387 @@
+{
+  "id": "die-verwandlung-ch1",
+  "titleGerman": "I.",
+  "titleEnglish": "I.",
+  "author": "Franz Kafka",
+  "wordCount": 6104,
+  "difficulty": "C1",
+  "sentences": [
+    {
+      "id": 1,
+      "german": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+      "english": "When Gregor Samsa woke one morning from uneasy dreams, he found himself transformed in his bed into a monstrous vermin."
+    },
+    {
+      "id": 2,
+      "german": "Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum noch erhalten konnte.",
+      "english": "He was lying on his hard, armour-like back and, when he raised his head a little, he saw his domed brown belly, divided by arched ridges, on top of which the blanket, ready to slide off completely, could barely keep its place."
+    },
+    {
+      "id": 3,
+      "german": "Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.",
+      "english": "His many legs, pitifully thin compared with the rest of his bulk, flickered helplessly before his eyes."
+    },
+    {
+      "id": 4,
+      "german": "»Was ist mit mir geschehen?« dachte er.",
+      "english": "\"What has happened to me?\" he thought."
+    },
+    {
+      "id": 5,
+      "german": "Es war kein Traum.",
+      "english": "It was no dream."
+    },
+    {
+      "id": 6,
+      "german": "Sein Zimmer, ein richtiges, nur etwas zu kleines Menschenzimmer, lag ruhig zwischen den vier wohlbekannten Wänden.",
+      "english": "His room, a proper human room, only a little too small, lay quietly between the four familiar walls."
+    },
+    {
+      "id": 7,
+      "german": "Über dem Tisch, auf dem eine auseinandergepackte Musterkollektion von Tuchwaren ausgebreitet war – Samsa war Reisender –, hing das Bild, das er vor kurzem aus einer illustrierten Zeitschrift ausgeschnitten und in einem hübschen, vergoldeten Rahmen untergebracht hatte.",
+      "english": "Above the table, on which an unpacked collection of cloth samples was spread out – Samsa was a travelling salesman – hung the picture he had recently cut out of an illustrated magazine and put in a pretty gilt frame."
+    },
+    {
+      "id": 8,
+      "german": "Es stellte eine Dame dar, die, mit einem Pelzhut und einer Pelzboa versehen, aufrecht dasaß und einen schweren Pelzmuff, in dem ihr ganzer Unterarm verschwunden war, dem Beschauer entgegenhob.",
+      "english": "It showed a lady with a fur hat and a fur boa who sat upright, holding out towards the viewer a heavy fur muff into which her whole forearm had disappeared."
+    },
+    {
+      "id": 9,
+      "german": "Gregors Blick richtete sich dann zum Fenster, und das trübe Wetter – man hörte Regentropfen auf das Fensterblech aufschlagen – machte ihn ganz melancholisch.",
+      "english": "Gregor's gaze then turned to the window, and the gloomy weather – raindrops could be heard hitting the metal window ledge – made him quite melancholy."
+    },
+    {
+      "id": 10,
+      "german": "»Wie wäre es, wenn ich noch ein wenig weiterschliefe und alle Narrheiten vergäße,« dachte er, aber das war gänzlich undurchführbar, denn er war gewöhnt, auf der rechten Seite zu schlafen, konnte sich aber in seinem gegenwärtigen Zustand nicht in diese Lage bringen.",
+      "english": "\"How would it be if I went on sleeping a little longer and forgot all this foolishness,\" he thought, but that was quite impossible, for he was used to sleeping on his right side and in his present state could not get into that position."
+    },
+    {
+      "id": 11,
+      "german": "Mit welcher Kraft er sich auch auf die rechte Seite warf, immer wieder schaukelte er in die Rückenlage zurück.",
+      "english": "However hard he threw himself onto his right side, he always rocked back onto his back."
+    },
+    {
+      "id": 12,
+      "german": "Er versuchte es wohl hundertmal, schloß die Augen, um die zappelnden Beine nicht sehen zu müssen, und ließ erst ab, als er in der Seite einen noch nie gefühlten, leichten, dumpfen Schmerz zu fühlen begann.",
+      "english": "He tried it perhaps a hundred times, closed his eyes so as not to have to see the wriggling legs, and only stopped when he began to feel a slight, dull pain in his side that he had never felt before."
+    },
+    {
+      "id": 13,
+      "german": "»Ach Gott,« dachte er, »was für einen anstrengenden Beruf habe ich gewählt!",
+      "english": "\"Oh God,\" he thought, \"what a strenuous profession I have chosen!"
+    },
+    {
+      "id": 14,
+      "german": "Tag aus, Tag ein auf der Reise.",
+      "english": "Day in, day out on the road."
+    },
+    {
+      "id": 15,
+      "german": "Die geschäftlichen Aufregungen sind viel größer, als im eigentlichen Geschäft zu Hause, und außerdem ist mir noch diese Plage des Reisens auferlegt, die Sorgen um die Zuganschlüsse, das unregelmäßige, schlechte Essen, ein immer wechselnder, nie andauernder, nie herzlich werdender menschlicher Verkehr.",
+      "english": "The strains of business are much greater than at the actual firm back home, and on top of that this plague of travelling is imposed on me: the worries about train connections, the irregular, bad food, human contact that is always changing, never lasting, never becoming warm."
+    },
+    {
+      "id": 16,
+      "german": "Der Teufel soll das alles holen!«",
+      "english": "The devil take it all!\""
+    },
+    {
+      "id": 17,
+      "german": "Er fühlte ein leichtes Jucken oben auf dem Bauch; schob sich auf dem Rücken langsam näher zum Bettpfosten, um den Kopf besser heben zu können; fand die juckende Stelle, die mit lauter kleinen weißen Pünktchen besetzt war, die er nicht zu beurteilen verstand; und wollte mit einem Bein die Stelle betasten, zog es aber gleich zurück, denn bei der Berührung umwehten ihn Kälteschauer.",
+      "english": "He felt a slight itch on the top of his belly; slowly pushed himself on his back closer to the bedpost so that he could lift his head better; found the itching spot, which was covered with lots of little white dots that he did not know what to make of; and wanted to feel the spot with one leg, but drew it back at once, for at the touch cold shivers ran over him."
+    },
+    {
+      "id": 18,
+      "german": "Er glitt wieder in seine frühere Lage zurück.",
+      "english": "He slid back into his former position."
+    },
+    {
+      "id": 19,
+      "german": "»Dies frühzeitige Aufstehen«, dachte er, »macht einen ganz blödsinnig.",
+      "english": "\"This getting up early,\" he thought, \"makes you quite stupid."
+    },
+    {
+      "id": 20,
+      "german": "Der Mensch muß seinen Schlaf haben.",
+      "english": "A person must have his sleep."
+    },
+    {
+      "id": 21,
+      "german": "Andere Reisende leben wie Haremsfrauen.",
+      "english": "Other travelling salesmen live like harem women."
+    },
+    {
+      "id": 22,
+      "german": "Wenn ich zum Beispiel im Laufe des Vormittags ins Gasthaus zurückgehe, um die erlangten Aufträge zu überschreiben, sitzen diese Herren erst beim Frühstück.",
+      "english": "When, for example, I go back to the inn during the morning to write up the orders I have obtained, these gentlemen are only just sitting down to breakfast."
+    },
+    {
+      "id": 23,
+      "german": "Das sollte ich bei meinem Chef versuchen; ich würde auf der Stelle hinausfliegen.",
+      "english": "I should try that with my boss; I would be thrown out on the spot."
+    },
+    {
+      "id": 24,
+      "german": "Wer weiß übrigens, ob das nicht sehr gut für mich wäre.",
+      "english": "Who knows, by the way, whether that would not be very good for me."
+    },
+    {
+      "id": 25,
+      "german": "Wenn ich mich nicht wegen meiner Eltern zurückhielte, ich hätte längst gekündigt, ich wäre vor den Chef hingetreten und hätte ihm meine Meinung von Grund des Herzens aus gesagt.",
+      "english": "If I were not holding back because of my parents, I would have given notice long ago; I would have gone up to the boss and told him my opinion from the bottom of my heart."
+    },
+    {
+      "id": 26,
+      "german": "Vom Pult hätte er fallen müssen!",
+      "english": "He would have fallen off his desk!"
+    },
+    {
+      "id": 27,
+      "german": "Es ist auch eine sonderbare Art, sich auf das Pult zu setzen und von der Höhe herab mit dem Angestellten zu reden, der überdies wegen der Schwerhörigkeit des Chefs ganz nahe herantreten muß.",
+      "english": "It is a strange way to behave, too, sitting on the desk and talking down from that height to the employee, who moreover has to come right up close because the boss is hard of hearing."
+    },
+    {
+      "id": 28,
+      "german": "Nun, die Hoffnung ist noch nicht gänzlich aufgegeben, habe ich einmal das Geld beisammen, um die Schuld der Eltern an ihn abzuzahlen – es dürfte noch fünf bis sechs Jahre dauern –, mache ich die Sache unbedingt.",
+      "english": "Well, hope is not entirely lost yet; once I have got the money together to pay off my parents' debt to him – it will probably take another five or six years – I will do it without fail."
+    },
+    {
+      "id": 29,
+      "german": "Dann wird der große Schnitt gemacht.",
+      "english": "Then the big break will be made."
+    },
+    {
+      "id": 30,
+      "german": "Vorläufig allerdings muß ich aufstehen, denn mein Zug fährt um fünf.«",
+      "english": "For the time being, though, I have to get up, for my train leaves at five.\""
+    },
+    {
+      "id": 31,
+      "german": "Und er sah zur Weckuhr hinüber, die auf dem Kasten tickte.",
+      "english": "And he looked over at the alarm clock ticking on the chest of drawers."
+    },
+    {
+      "id": 32,
+      "german": "»Himmlischer Vater!« dachte er, Es war halb sieben Uhr, und die Zeiger gingen ruhig vorwärts, es war sogar halb vorüber, es näherte sich schon dreiviertel.",
+      "english": "\"Heavenly Father!\" he thought. It was half past six, and the hands were moving quietly forward; it was even past half past, it was already approaching a quarter to seven."
+    },
+    {
+      "id": 33,
+      "german": "Sollte der Wecker nicht geläutet haben?",
+      "english": "Could the alarm clock not have rung?"
+    },
+    {
+      "id": 34,
+      "german": "Man sah vom Bett aus, daß er auf vier Uhr richtig eingestellt war; gewiß hatte er auch geläutet.",
+      "english": "One could see from the bed that it was correctly set for four o'clock; surely it had rung, too."
+    },
+    {
+      "id": 35,
+      "german": "Ja, aber war es möglich, dieses möbelerschütternde Läuten ruhig zu verschlafen?",
+      "english": "Yes, but was it possible to sleep peacefully through that furniture-shaking ringing?"
+    },
+    {
+      "id": 36,
+      "german": "Nun, ruhig hatte er ja nicht geschlafen, aber wahrscheinlich desto fester.",
+      "english": "Well, he had not slept peacefully, but probably all the more deeply."
+    },
+    {
+      "id": 37,
+      "german": "Was aber sollte er jetzt tun?",
+      "english": "But what was he to do now?"
+    },
+    {
+      "id": 38,
+      "german": "Der nächste Zug ging um sieben Uhr; um den einzuholen, hätte er sich unsinnig beeilen müssen, und die Kollektion war noch nicht eingepackt, und er selbst fühlte sich durchaus nicht besonders frisch und beweglich.",
+      "english": "The next train left at seven o'clock; to catch it he would have had to hurry like mad, and the sample collection was not packed yet, and he himself did not feel particularly fresh and agile at all."
+    },
+    {
+      "id": 39,
+      "german": "Und selbst wenn er den Zug einholte, ein Donnerwetter des Chefs war nicht zu vermeiden, denn der Geschäftsdiener hatte beim Fünfuhrzug gewartet und die Meldung von seiner Versäumnis längst erstattet.",
+      "english": "And even if he caught the train, a thundering row from the boss could not be avoided, for the firm's errand man had been waiting at the five o'clock train and had long since reported his absence."
+    },
+    {
+      "id": 40,
+      "german": "Es war eine Kreatur des Chefs, ohne Rückgrat und Verstand.",
+      "english": "He was the boss's creature, without backbone or brains."
+    },
+    {
+      "id": 41,
+      "german": "Wie nun, wenn er sich krank meldete?",
+      "english": "What if he reported sick?"
+    },
+    {
+      "id": 42,
+      "german": "Das wäre aber äußerst peinlich und verdächtig, denn Gregor war während seines fünfjährigen Dienstes noch nicht einmal krank gewesen.",
+      "english": "But that would be extremely embarrassing and suspicious, for in his five years of service Gregor had not been ill even once."
+    },
+    {
+      "id": 43,
+      "german": "Gewiß würde der Chef mit dem Krankenkassenarzt kommen, würde den Eltern wegen des faulen Sohnes Vorwürfe machen und alle Einwände durch den Hinweis auf den Krankenkassenarzt abschneiden, für den es ja überhaupt nur ganz gesunde, aber arbeitsscheue Menschen gibt.",
+      "english": "The boss would certainly come with the health insurance doctor, would reproach his parents for their lazy son and cut short all objections by referring to the insurance doctor, for whom, after all, there are only perfectly healthy but work-shy people."
+    },
+    {
+      "id": 44,
+      "german": "Und hätte er übrigens in diesem Falle so ganz unrecht?",
+      "english": "And would he, incidentally, be so entirely wrong in this case?"
+    },
+    {
+      "id": 45,
+      "german": "Gregor fühlte sich tatsächlich, abgesehen von einer nach dem langen Schlaf wirklich überflüssigen Schläfrigkeit, ganz wohl und hatte sogar einen besonders kräftigen Hunger.",
+      "english": "Apart from a drowsiness that was really superfluous after his long sleep, Gregor did in fact feel quite well and was even especially hungry."
+    },
+    {
+      "id": 46,
+      "german": "Als er dies alles in größter Eile überlegte, ohne sich entschließen zu können, das Bett zu verlassen – gerade schlug der Wecker dreiviertel sieben – klopfte es vorsichtig an die Tür am Kopfende seines Bettes.",
+      "english": "As he was considering all this in the greatest hurry, without being able to decide to leave the bed – the alarm clock was just striking a quarter to seven – there was a cautious knock at the door by the head of his bed."
+    },
+    {
+      "id": 47,
+      "german": "»Gregor,« rief es – es war die Mutter –, »es ist dreiviertel sieben.",
+      "english": "\"Gregor,\" a voice called – it was his mother – \"it is a quarter to seven."
+    },
+    {
+      "id": 48,
+      "german": "Wolltest du nicht wegfahren?«",
+      "english": "Didn't you want to set off?\""
+    },
+    {
+      "id": 49,
+      "german": "Die sanfte Stimme!",
+      "english": "That gentle voice!"
+    },
+    {
+      "id": 50,
+      "german": "Gregor erschrak, als er seine antwortende Stimme hörte, die wohl unverkennbar seine frühere war, in die sich aber, wie von unten her, ein nicht zu unterdrückendes, schmerzliches Piepsen mischte, das die Worte förmlich nur im ersten Augenblick in ihrer Deutlichkeit beließ, um sie im Nachklang derart zu zerstören, daß man nicht wußte, ob man recht gehört hatte.",
+      "english": "Gregor was startled when he heard his own voice answering; it was unmistakably his former voice, but mixed into it, as if from below, was an irrepressible, painful squeaking, which left the words clear only in the very first moment and then so destroyed them as they died away that one did not know whether one had heard correctly."
+    },
+    {
+      "id": 51,
+      "german": "Gregor hatte ausführlich antworten und alles erklären wollen, beschränkte sich aber bei diesen Umständen darauf, zu sagen: »Ja, ja, danke, Mutter, ich stehe schon auf.«",
+      "english": "Gregor had wanted to answer at length and explain everything, but in these circumstances he limited himself to saying: \"Yes, yes, thank you, Mother, I am getting up now.\""
+    },
+    {
+      "id": 52,
+      "german": "Infolge der Holztür war die Veränderung in Gregors Stimme draußen wohl nicht zu merken, denn die Mutter beruhigte sich mit dieser Erklärung und schlürfte davon.",
+      "english": "Because of the wooden door the change in Gregor's voice was probably not noticeable outside, for his mother was reassured by this explanation and shuffled away."
+    },
+    {
+      "id": 53,
+      "german": "Aber durch das kleine Gespräch waren die anderen Familienmitglieder darauf aufmerksam geworden, daß Gregor wider Erwarten noch zu Hause war, und schon klopfte an der einen Seitentür der Vater, schwach, aber mit der Faust.",
+      "english": "But the little conversation had made the other members of the family aware that Gregor, contrary to expectation, was still at home, and already his father was knocking at one side door, softly, but with his fist."
+    },
+    {
+      "id": 54,
+      "german": "»Gregor, Gregor,« rief er, »was ist denn?«",
+      "english": "\"Gregor, Gregor,\" he called, \"what is the matter?\""
+    },
+    {
+      "id": 55,
+      "german": "Und nach einer kleinen Weile mahnte er nochmals mit tieferer Stimme: »Gregor!",
+      "english": "And after a little while he urged him again in a deeper voice: \"Gregor!"
+    },
+    {
+      "id": 56,
+      "german": "Gregor!«",
+      "english": "Gregor!\""
+    },
+    {
+      "id": 57,
+      "german": "An der anderen Seitentür aber klagte leise die Schwester: »Gregor?",
+      "english": "At the other side door, however, his sister lamented softly: \"Gregor?"
+    },
+    {
+      "id": 58,
+      "german": "Ist dir nicht wohl?",
+      "english": "Are you not well?"
+    },
+    {
+      "id": 59,
+      "german": "Brauchst du etwas?«",
+      "english": "Do you need anything?\""
+    },
+    {
+      "id": 60,
+      "german": "Nach beiden Seiten hin antwortete Gregor: »Bin schon fertig,« und bemühte sich, durch die sorgfältigste Aussprache und durch Einschaltung von langen Pausen zwischen den einzelnen Worten seiner Stimme alles Auffallende zu nehmen.",
+      "english": "Gregor answered in both directions: \"I am just ready,\" and tried, by pronouncing the words with the greatest care and putting long pauses between them, to remove anything conspicuous from his voice."
+    },
+    {
+      "id": 61,
+      "german": "Der Vater kehrte auch zu seinem Frühstück zurück, die Schwester aber flüsterte: »Gregor, mach auf, ich beschwöre dich.«",
+      "english": "His father went back to his breakfast, but his sister whispered: \"Gregor, open the door, I beg you.\""
+    },
+    {
+      "id": 62,
+      "german": "Gregor aber dachte gar nicht daran aufzumachen, sondern lobte die vom Reisen her übernommene Vorsicht, auch zu Hause alle Türen während der Nacht zu versperren.",
+      "english": "But Gregor had no thought of opening it; instead he praised the caution, acquired from travelling, of locking all the doors at night even at home."
+    },
+    {
+      "id": 63,
+      "german": "Zunächst wollte er ruhig und ungestört aufstehen, sich anziehen und vor allem frühstücken, und dann erst das Weitere überlegen, denn, das merkte er wohl, im Bett würde er mit dem Nachdenken zu keinem vernünftigen Ende kommen.",
+      "english": "First he wanted to get up quietly and undisturbed, get dressed and above all have breakfast, and only then think about the rest, for he could see that in bed his thinking would not come to any sensible conclusion."
+    },
+    {
+      "id": 64,
+      "german": "Er erinnerte sich, schon öfters im Bett irgendeinen vielleicht durch ungeschicktes Liegen erzeugten, leichten Schmerz empfunden zu haben, der sich dann beim Aufstehen als reine Einbildung herausstellte, und er war gespannt, wie sich seine heutigen Vorstellungen allmählich auflösen würden.",
+      "english": "He remembered that he had often felt some slight pain in bed, perhaps caused by lying awkwardly, which then turned out to be pure imagination when he got up, and he was curious to see how today's fancies would gradually dissolve."
+    },
+    {
+      "id": 65,
+      "german": "Daß die Veränderung der Stimme nichts anderes war als der Vorbote einer tüchtigen Verkühlung, einer Berufskrankheit der Reisenden, daran zweifelte er nicht im geringsten.",
+      "english": "That the change in his voice was nothing but the first sign of a proper cold, an occupational illness of travelling salesmen, he did not doubt in the least."
+    },
+    {
+      "id": 66,
+      "german": "Die Decke abzuwerfen war ganz einfach; er brauchte sich nur ein wenig aufzublasen und sie fiel von selbst.",
+      "english": "Throwing off the blanket was quite simple; he only needed to puff himself up a little and it fell off by itself."
+    },
+    {
+      "id": 67,
+      "german": "Aber weiterhin wurde es schwierig, besonders weil er so ungemein breit war.",
+      "english": "But after that it became difficult, especially because he was so extraordinarily wide."
+    },
+    {
+      "id": 68,
+      "german": "Er hätte Arme und Hände gebraucht, um sich aufzurichten; statt dessen aber hatte er nur die vielen Beinchen, die ununterbrochen in der verschiedensten Bewegung waren und die er überdies nicht beherrschen konnte.",
+      "english": "He would have needed arms and hands to raise himself; but instead he had only the many little legs, which were constantly moving in all sorts of ways and which, moreover, he could not control."
+    },
+    {
+      "id": 69,
+      "german": "Wollte er eines einmal einknicken, so war es das erste, daß er sich streckte; und gelang es ihm endlich, mit diesem Bein das auszuführen, was er wollte, so arbeiteten inzwischen alle anderen, wie freigelassen, in höchster, schmerzlicher Aufregung.",
+      "english": "If he wanted to bend one of them, the first thing it did was stretch itself out; and if he finally succeeded in doing what he wanted with this leg, all the others meanwhile, as if set free, worked away in the most intense and painful excitement."
+    },
+    {
+      "id": 70,
+      "german": "»Nur sich nicht im Bett unnütz aufhalten,« sagte sich Gregor.",
+      "english": "\"Just don't stay in bed uselessly,\" Gregor said to himself."
+    },
+    {
+      "id": 71,
+      "german": "Zuerst wollte er mit dem unteren Teil seines Körpers aus dem Bett hinauskommen, aber dieser untere Teil, den er übrigens noch nicht gesehen hatte und von dem er sich auch keine rechte Vorstellung machen konnte, erwies sich als zu schwer beweglich; es ging so langsam; und als er schließlich, fast wild geworden, mit gesammelter Kraft, ohne Rücksicht sich vorwärtsstieß, hatte er die Richtung falsch gewählt, schlug an den unteren Bettpfosten heftig an, und der brennende Schmerz, den er empfand, belehrte ihn, daß gerade der untere Teil seines Körpers augenblicklich vielleicht der empfindlichste war.",
+      "english": "First he wanted to get out of bed with the lower part of his body, but this lower part, which incidentally he had not yet seen and of which he could not form any clear idea, proved too difficult to move; it went so slowly; and when finally, almost frantic, he pushed himself forward recklessly with all his strength, he had chosen the wrong direction and struck the lower bedpost violently, and the burning pain he felt taught him that precisely the lower part of his body was perhaps the most sensitive at the moment."
+    },
+    {
+      "id": 72,
+      "german": "Er versuchte es daher, zuerst den Oberkörper aus dem Bett zu bekommen, und drehte vorsichtig den Kopf dem Bettrand zu.",
+      "english": "He therefore tried to get his upper body out of bed first and carefully turned his head towards the edge of the bed."
+    },
+    {
+      "id": 73,
+      "german": "Dies gelang auch leicht, und trotz ihrer Breite und Schwere folgte schließlich die Körpermasse langsam der Wendung des Kopfes.",
+      "english": "This succeeded easily, and in spite of its width and weight the mass of his body finally slowly followed the turning of his head."
+    },
+    {
+      "id": 74,
+      "german": "Aber als er den Kopf endlich außerhalb des Bettes in der freien Luft hielt, bekam er Angst, weiter auf diese Weise vorzurücken, denn wenn er sich schließlich so fallen ließ, mußte geradezu ein Wunder geschehen wenn der Kopf nicht verletzt werden sollte.",
+      "english": "But when he at last held his head out of the bed in the open air, he became afraid to go on moving forward in this way, for if he finally let himself fall like this, it would take a real miracle for his head not to be injured."
+    },
+    {
+      "id": 75,
+      "german": "Und die Besinnung durfte er gerade jetzt um keinen Preis verlieren; lieber wollte er im Bett bleiben.",
+      "english": "And right now he must not lose consciousness at any price; he would rather stay in bed."
+    },
+    {
+      "id": 76,
+      "german": "Aber als er wieder nach gleicher Mühe aufseufzend so dalag wie früher, und wieder seine Beinchen womöglich noch ärger gegeneinander kämpfen sah und keine Möglichkeit fand, in diese Willkür Ruhe und Ordnung zu bringen, sagte er sich wieder, daß er unmöglich im Bett bleiben könne und daß es das Vernünftigste sei, alles zu opfern, wenn auch nur die kleinste Hoffnung bestünde, sich dadurch vom Bett zu befreien.",
+      "english": "But when, after the same effort, he lay there sighing just as before, and again saw his little legs fighting each other, if possible even worse than before, and found no way of bringing peace and order into this chaos, he told himself again that he could not possibly stay in bed and that the most sensible thing was to sacrifice everything if there was even the smallest hope of freeing himself from the bed by doing so."
+    },
+    {
+      "id": 77,
+      "german": "Gleichzeitig aber vergaß er nicht, sich zwischendurch daran zu erinnern, daß viel besser als verzweifelte Entschlüsse ruhige und ruhigste Überlegung sei.",
+      "english": "At the same time, however, he did not forget to remind himself now and then that calm, the very calmest reflection was much better than desperate decisions."
+    },
+    {
+      "id": 78,
+      "german": "In solchen Augenblicken richtete er die Augen möglichst scharf auf das Fenster, aber leider war aus dem Anblick des Morgennebels, der sogar die andere Seite der engen Straße verhüllte, wenig Zuversicht und Munterkeit zu holen.",
+      "english": "At such moments he fixed his eyes as sharply as possible on the window, but unfortunately there was little confidence or cheer to be drawn from the sight of the morning fog, which hid even the other side of the narrow street."
+    },
+    {
+      "id": 79,
+      "german": "»Schon sieben Uhr,« sagte er sich beim neuerlichen Schlagen des Weckers, »schon sieben Uhr und noch immer ein solcher Nebel.«",
+      "english": "\"Seven o'clock already,\" he said to himself as the alarm clock struck again, \"seven o'clock already and still such a fog.\""
+    },
+    {
+      "id": 80,
+      "german": "Und ein Weilchen lang lag er ruhig mit schwachem Atem, als erwarte er vielleicht von der völligen Stille die Wiederkehr der wirklichen und selbstverständlichen Verhältnisse.",
+      "english": "And for a little while he lay quietly, breathing faintly, as if he perhaps expected the complete silence to bring back the real and natural state of things."
+    },
+    {
+      "id": 81,
+      "german": "Dann aber sagte er sich: »Ehe es einviertel acht schlägt, muß ich unbedingt das Bett vollständig verlassen haben.",
+      "english": "But then he said to himself: \"Before it strikes a quarter past seven, I absolutely must have left the bed completely."
+    },
+    {
+      "id": 82,
+      "german": "Im übrigen wird auch bis dahin jemand aus dem Geschäft kommen, um nach mir zu fragen, denn das Geschäft wird vor sieben Uhr geöffnet.«",
+      "english": "Besides, by then someone from the firm will come to ask about me, for the firm opens before seven o'clock.\""
+    },
+    {
+      "id": 83,
+      "german": "Und er machte sich nun daran, den Körper in seiner ganzen Länge vollständig gleichmäßig aus dem Bett hinauszuschaukeln.",
+      "english": "And he now set about rocking his body out of bed, its whole length at once and completely evenly."
+    },
+    {
+      "id": 84,
+      "german": "Wenn er sich auf diese Weise aus dem Bett fallen ließ, blieb der Kopf, den er beim Fall scharf heben wollte, voraussichtlich unverletzt.",
+      "english": "If he let himself fall out of bed in this way, his head, which he intended to raise sharply during the fall, would presumably remain uninjured."
+    },
+    {
+      "id": 85,
+      "german": "Der Rücken schien hart zu sein; dem würde wohl bei dem Fall auf den Teppich nichts geschehen.",
+      "english": "His back seemed to be hard; probably nothing would happen to it when it fell on the carpet."
+    },
+    {
+      "id": 86,
+      "german": "Das größte Bedenken machte ihm die Rücksicht auf den lauten Krach, den es geben müßte und der wahrscheinlich hinter allen Türen wenn nicht Schrecken, so doch Besorgnisse erregen würde.",
+      "english": "His greatest worry was the loud crash that there was bound to be and that would probably cause, if not terror, then at least concern behind all the doors."
+    },
+    {
+      "id": 87,
+      "german": "Das mußte aber gewagt werden.",
+      "english": "But that had to be risked."
+    },
+    {
+      "id": 88,
+      "german": "Als Gregor schon zur Hälfte aus dem Bette ragte – die neue Methode war mehr ein Spiel als eine Anstrengung, er brauchte immer nur ruckweise zu schaukeln –, fiel ihm ein, wie einfach alles wäre, wenn man ihm zu Hilfe käme.",
+      "english": "When Gregor was already sticking halfway out of the bed – the new method was more a game than an effort, he only ever needed to rock in jerks – it occurred to him how simple everything would be if someone came to help him."
+    },
+    {
+      "id": 89,
+      "german": "Zwei starke Leute – er dachte an seinen Vater und das Dienstmädchen – hätten vollständig genügt; sie hätten ihre Arme nur unter seinen gewölbten Rücken schieben, ihn so aus dem Bett schälen, sich mit der Last niederbeugen und dann bloß vorsichtig dulden müssen, daß er den Überschwung auf dem Fußboden vollzog, wo dann die Beinchen hoffentlich einen Sinn bekommen würden.",
+      "english": "Two strong people – he thought of his father and the maid – would have been quite enough; they would only have had to push their arms under his domed back, peel him out of bed that way, bend down with their load and then just wait patiently and carefully while he completed the turn over onto the floor, where the little legs would then hopefully gain some purpose."
+    },
+    {
+      "id": 90,
+      "german": "Nun, ganz abgesehen davon, daß die Türen versperrt waren, hätte er wirklich um Hilfe rufen sollen?",
+      "english": "Well, quite apart from the fact that the doors were locked, should he really have called for help?"
+    },
+    {
+      "id": 91,
+      "german": "Trotz aller Not konnte er bei diesem Gedanken ein Lächeln nicht unterdrücken.",
+      "english": "In spite of all his distress, he could not suppress a smile at this thought."
+    },
+    {
+      "id": 92,
+      "german": "Schon war er so weit, daß er bei stärkerem Schaukeln kaum das Gleichgewicht noch erhielt, und sehr bald mußte er sich nun endgültig entscheiden, denn es war in fünf Minuten einviertel acht, – als es an der Wohnungstür läutete.",
+      "english": "He had already got so far that when he rocked harder he could hardly keep his balance, and very soon he would have to decide once and for all, for in five minutes it would be a quarter past seven – when the doorbell of the flat rang."
+    },
+    {
+      "id": 93,
+      "german": "»Das ist jemand aus dem Geschäft,« sagte er sich und erstarrte fast, während seine Beinchen nur desto eiliger tanzten.",
+      "english": "\"That is someone from the firm,\" he said to himself and almost froze, while his little legs only danced all the faster."
+    },
+    {
+      "id": 94,
+      "german": "Einen Augenblick blieb alles still.",
+      "english": "For a moment everything remained quiet."
+    },
+    {
+      "id": 95,
+      "german": "»Sie öffnen nicht,« sagte sich Gregor, befangen in irgendeiner unsinnigen Hoffnung.",
+      "english": "\"They are not opening,\" Gregor said to himself, caught up in some absurd hope."
+    },
+    {
+      "id": 96,
+      "german": "Aber dann ging natürlich wie immer das Dienstmädchen festen Schrittes zur Tür und öffnete.",
+      "english": "But then, of course, the maid went to the door with a firm step, as always, and opened it."
+    },
+    {
+      "id": 97,
+      "german": "Gregor brauchte nur das erste Grußwort des Besuchers zu hören und wußte schon, wer es war – der Prokurist selbst.",
+      "english": "Gregor only needed to hear the visitor's first word of greeting and already knew who it was – the chief clerk himself."
+    },
+    {
+      "id": 98,
+      "german": "Warum war nur Gregor dazu verurteilt, bei einer Firma zu dienen, wo man bei der kleinsten Versäumnis gleich den größten Verdacht faßte?",
+      "english": "Why was Gregor, of all people, condemned to work for a firm where the slightest lapse immediately aroused the greatest suspicion?"
+    },
+    {
+      "id": 99,
+      "german": "Waren denn alle Angestellten samt und sonders Lumpen, gab es denn unter ihnen keinen treuen ergebenen Menschen, den, wenn er auch nur ein paar Morgenstunden für das Geschäft nicht ausgenützt hatte, vor Gewissensbissen närrisch wurde und geradezu nicht imstande war, das Bett zu verlassen?",
+      "english": "Were all the employees, every last one of them, scoundrels? Was there not a single loyal, devoted person among them who, if he had failed to use even a few morning hours for the firm, was driven mad by pangs of conscience and was simply not capable of leaving his bed?"
+    },
+    {
+      "id": 100,
+      "german": "Genügte es wirklich nicht, einen Lehrjungen nachfragen zu lassen – wenn überhaupt diese Fragerei nötig war –, mußte da der Prokurist selbst kommen, und mußte dadurch der ganzen unschuldigen Familie gezeigt werden, daß die Untersuchung dieser verdächtigen Angelegenheit nur dem Verstand des Prokuristen anvertraut werden konnte?",
+      "english": "Was it really not enough to send an apprentice to enquire – if this questioning was necessary at all? Did the chief clerk himself have to come, and did the whole innocent family have to be shown in this way that the investigation of this suspicious matter could only be entrusted to the chief clerk's intelligence?"
+    },
+    {
+      "id": 101,
+      "german": "Und mehr infolge der Erregung, in welche Gregor durch diese Überlegungen versetzt wurde, als infolge eines richtigen Entschlusses, schwang er sich mit aller Macht aus dem Bett.",
+      "english": "And more because of the agitation into which these reflections had put him than because of any real decision, Gregor swung himself out of bed with all his might."
+    },
+    {
+      "id": 102,
+      "german": "Es gab einen lauten Schlag, aber ein eigentlicher Krach war es nicht.",
+      "english": "There was a loud thump, but it was not really a crash."
+    },
+    {
+      "id": 103,
+      "german": "Ein wenig wurde der Fall durch den Teppich abgeschwächt, auch war der Rücken elastischer, als Gregor gedacht hatte, daher kam der nicht gar so auffallende dumpfe Klang.",
+      "english": "The fall was softened a little by the carpet, and his back was also more elastic than Gregor had thought, which explained the dull, not so very noticeable sound."
+    },
+    {
+      "id": 104,
+      "german": "Nur den Kopf hatte er nicht vorsichtig genug gehalten und ihn angeschlagen; er drehte ihn und rieb ihn an dem Teppich vor Ärger und Schmerz.",
+      "english": "Only he had not held his head carefully enough and had hit it; he turned it and rubbed it on the carpet in annoyance and pain."
+    },
+    {
+      "id": 105,
+      "german": "»Da drin ist etwas gefallen,« sagte der Prokurist im Nebenzimmer links.",
+      "english": "\"Something has fallen in there,\" said the chief clerk in the next room on the left."
+    },
+    {
+      "id": 106,
+      "german": "Gregor suchte sich vorzustellen, ob nicht auch einmal dem Prokuristen etwas Ähnliches passieren könnte, wie heute ihm; die Möglichkeit dessen mußte man doch eigentlich zugeben.",
+      "english": "Gregor tried to imagine whether something similar to what had happened to him today might not also happen to the chief clerk one day; one really had to admit the possibility."
+    },
+    {
+      "id": 107,
+      "german": "Aber wie zur rohen Antwort auf diese Frage machte jetzt der Prokurist im Nebenzimmer ein paar bestimmte Schritte und ließ seine Lackstiefel knarren.",
+      "english": "But as if in blunt reply to this question, the chief clerk in the next room now took a few firm steps and made his patent leather boots creak."
+    },
+    {
+      "id": 108,
+      "german": "Aus dem Nebenzimmer rechts flüsterte die Schwester, um Gregor zu verständigen: »Gregor, der Prokurist ist da.«",
+      "english": "From the next room on the right his sister whispered to let Gregor know: \"Gregor, the chief clerk is here.\""
+    },
+    {
+      "id": 109,
+      "german": "»Ich weiß,« sagte Gregor vor sich hin; aber so laut, daß es die Schwester hätte hören können, wagte er die Stimme nicht zu erheben.",
+      "english": "\"I know,\" said Gregor to himself; but he did not dare to raise his voice loud enough for his sister to hear."
+    },
+    {
+      "id": 110,
+      "german": "»Gregor,« sagte nun der Vater aus dem Nebenzimmer links, »der Herr Prokurist ist gekommen und erkundigt sich, warum du nicht mit dem Frühzug weggefahren bist.",
+      "english": "\"Gregor,\" his father now said from the next room on the left, \"the chief clerk has come and is asking why you did not leave on the early train."
+    },
+    {
+      "id": 111,
+      "german": "Wir wissen nicht, was wir ihm sagen sollen.",
+      "english": "We do not know what we should tell him."
+    },
+    {
+      "id": 112,
+      "german": "Übrigens will er auch mit dir persönlich sprechen.",
+      "english": "Besides, he also wants to speak to you personally."
+    },
+    {
+      "id": 113,
+      "german": "Also bitte mach die Tür auf.",
+      "english": "So please open the door."
+    },
+    {
+      "id": 114,
+      "german": "Er wird die Unordnung im Zimmer zu entschuldigen schon die Güte haben.«",
+      "english": "He will surely be kind enough to excuse the untidiness in the room.\""
+    },
+    {
+      "id": 115,
+      "german": "»Guten Morgen, Herr Samsa,« rief der Prokurist freundlich dazwischen.",
+      "english": "\"Good morning, Mr Samsa,\" the chief clerk called out in a friendly way in the meantime."
+    },
+    {
+      "id": 116,
+      "german": "»Ihm ist nicht wohl,« sagte die Mutter zum Prokuristen, während der Vater noch an der Tür redete, »ihm ist nicht wohl, glauben Sie mir, Herr Prokurist.",
+      "english": "\"He is not well,\" his mother said to the chief clerk while his father was still talking at the door, \"he is not well, believe me, sir."
+    },
+    {
+      "id": 117,
+      "german": "Wie würde denn Gregor sonst einen Zug versäumen!",
+      "english": "Why else would Gregor miss a train!"
+    },
+    {
+      "id": 118,
+      "german": "Der Junge hat ja nichts im Kopf als das Geschäft.",
+      "english": "The boy has nothing in his head but the firm."
+    },
+    {
+      "id": 119,
+      "german": "Ich ärgere mich schon fast, daß er abends niemals ausgeht; jetzt war er doch acht Tage in der Stadt, aber jeden Abend war er zu Hause.",
+      "english": "I am almost annoyed that he never goes out in the evenings; he has just been in town for a week, but he was at home every evening."
+    },
+    {
+      "id": 120,
+      "german": "Da sitzt er bei uns am Tisch und liest still die Zeitung oder studiert Fahrpläne.",
+      "english": "He sits there at the table with us and quietly reads the newspaper or studies timetables."
+    },
+    {
+      "id": 121,
+      "german": "Es ist schon eine Zerstreuung für ihn, wenn er sich mit Laubsägearbeiten beschäftigt.",
+      "english": "It is already a diversion for him when he does fretwork."
+    },
+    {
+      "id": 122,
+      "german": "Da hat er zum Beispiel im Laufe von zwei, drei Abenden einen kleinen Rahmen geschnitzt; Sie werden staunen, wie hübsch er ist; er hängt drin im Zimmer; Sie werden ihn gleich sehen, wenn Gregor aufmacht.",
+      "english": "For instance, in the course of two or three evenings he carved a little frame; you will be amazed how pretty it is; it is hanging in his room; you will see it in a moment, when Gregor opens the door."
+    },
+    {
+      "id": 123,
+      "german": "Ich bin übrigens glücklich, daß Sie da sind, Herr Prokurist; wir allein hätten Gregor nicht dazu gebracht, die Tür zu öffnen; er ist so hartnäckig; und bestimmt ist ihm nicht wohl, trotzdem er es am Morgen geleugnet hat.«",
+      "english": "I am happy, by the way, that you are here, sir; on our own we would not have got Gregor to open the door; he is so stubborn; and he is certainly not well, although he denied it this morning.\""
+    },
+    {
+      "id": 124,
+      "german": "»Ich komme gleich,« sagte Gregor langsam und bedächtig und rührte sich nicht, um kein Wort der Gespräche zu verlieren.",
+      "english": "\"I am just coming,\" said Gregor slowly and deliberately, and did not move, so as not to miss a word of the conversation."
+    },
+    {
+      "id": 125,
+      "german": "»Anders, gnädige Frau, kann ich es mir auch nicht erklären,« sagte der Prokurist, »hoffentlich ist es nichts Ernstes.",
+      "english": "\"I cannot explain it any other way either, madam,\" said the chief clerk, \"I hope it is nothing serious."
+    },
+    {
+      "id": 126,
+      "german": "Wenn ich auch andererseits sagen muß, daß wir Geschäftsleute – wie man will, leider oder glücklicherweise – ein leichtes Unwohlsein sehr oft aus geschäftlichen Rücksichten einfach überwinden müssen.«",
+      "english": "Though on the other hand I must say that we business people – unfortunately or fortunately, as you like – very often simply have to overcome a slight indisposition for business reasons.\""
+    },
+    {
+      "id": 127,
+      "german": "»Also kann der Herr Prokurist schon zu dir hinein?« fragte der ungeduldige Vater und klopfte wiederum an die Tür.",
+      "english": "\"So can the chief clerk come in to you now?\" asked his impatient father and knocked on the door again."
+    },
+    {
+      "id": 128,
+      "german": "»Nein,« sagte Gregor.",
+      "english": "\"No,\" said Gregor."
+    },
+    {
+      "id": 129,
+      "german": "Im Nebenzimmer links trat eine peinliche Stille ein, im Nebenzimmer rechts begann die Schwester zu schluchzen.",
+      "english": "In the next room on the left an awkward silence fell; in the next room on the right his sister began to sob."
+    },
+    {
+      "id": 130,
+      "german": "Warum ging denn die Schwester nicht zu den anderen?",
+      "english": "Why did his sister not go and join the others?"
+    },
+    {
+      "id": 131,
+      "german": "Sie war wohl erst jetzt aus dem Bett aufgestanden und hatte noch gar nicht angefangen sich anzuziehen.",
+      "english": "She had probably only just got out of bed and had not even begun to get dressed."
+    },
+    {
+      "id": 132,
+      "german": "Und warum weinte sie denn?",
+      "english": "And why was she crying?"
+    },
+    {
+      "id": 133,
+      "german": "Weil er nicht aufstand und den Prokuristen nicht hereinließ, weil er in Gefahr war, den Posten zu verlieren und weil dann der Chef die Eltern mit den alten Forderungen wieder verfolgen würde?",
+      "english": "Because he was not getting up and not letting the chief clerk in, because he was in danger of losing his job, and because then the boss would pursue his parents again with the old demands?"
+    },
+    {
+      "id": 134,
+      "german": "Das waren doch vorläufig wohl unnötige Sorgen.",
+      "english": "Those were surely unnecessary worries for the time being."
+    },
+    {
+      "id": 135,
+      "german": "Noch war Gregor hier und dachte nicht im geringsten daran, seine Familie zu verlassen.",
+      "english": "Gregor was still here and was not thinking in the least of abandoning his family."
+    },
+    {
+      "id": 136,
+      "german": "Augenblicklich lag er wohl da auf dem Teppich, und niemand, der seinen Zustand gekannt hätte, hätte im Ernst von ihm verlangt, daß er den Prokuristen hereinlasse.",
+      "english": "At the moment, it was true, he was lying there on the carpet, and nobody who knew his condition would seriously have asked him to let the chief clerk in."
+    },
+    {
+      "id": 137,
+      "german": "Aber wegen dieser kleinen Unhöflichkeit, für die sich ja später leicht eine passende Ausrede finden würde, konnte Gregor doch nicht gut sofort weggeschickt werden.",
+      "english": "But Gregor could not very well be dismissed on the spot because of this small discourtesy, for which a suitable excuse would easily be found later."
+    },
+    {
+      "id": 138,
+      "german": "Und Gregor schien es, daß es viel vernünftiger wäre, ihn jetzt in Ruhe zu lassen, statt ihn mit Weinen und Zureden zu stören.",
+      "english": "And it seemed to Gregor that it would be much more sensible to leave him in peace now, instead of disturbing him with crying and pleading."
+    },
+    {
+      "id": 139,
+      "german": "Aber es war eben die Ungewißheit, welche die anderen bedrängte und ihr Benehmen entschuldigte.",
+      "english": "But it was precisely the uncertainty that distressed the others and excused their behaviour."
+    },
+    {
+      "id": 140,
+      "german": "»Herr Samsa,« rief nun der Prokurist mit erhobener Stimme, »was ist denn los?",
+      "english": "\"Mr Samsa,\" the chief clerk now called in a raised voice, \"what is the matter?"
+    },
+    {
+      "id": 141,
+      "german": "Sie verbarrikadieren sich da in Ihrem Zimmer, antworten bloß mit ja und nein, machen Ihren Eltern schwere, unnötige Sorgen und versäumen – dies nur nebenbei erwähnt – Ihre geschäftlichen Pflichten in einer eigentlich unerhörten Weise.",
+      "english": "You barricade yourself in your room, answer only with yes and no, cause your parents serious, unnecessary worry and neglect – I mention this only in passing – your business duties in a truly outrageous manner."
+    },
+    {
+      "id": 142,
+      "german": "Ich spreche hier im Namen Ihrer Eltern und Ihres Chefs und bitte Sie ganz ernsthaft um eine augenblickliche, deutliche Erklärung.",
+      "english": "I am speaking here in the name of your parents and your boss, and I ask you quite seriously for an immediate, clear explanation."
+    },
+    {
+      "id": 143,
+      "german": "Ich staune, ich staune.",
+      "english": "I am astonished, I am astonished."
+    },
+    {
+      "id": 144,
+      "german": "Ich glaubte Sie als einen ruhigen, vernünftigen Menschen zu kennen, und nun scheinen Sie plötzlich anfangen zu wollen, mit sonderbaren Launen zu paradieren.",
+      "english": "I thought I knew you as a calm, sensible person, and now you suddenly seem to want to start parading strange moods."
+    },
+    {
+      "id": 145,
+      "german": "Der Chef deutete mir zwar heute früh eine mögliche Erklärung für Ihre Versäumnis an – sie betraf das Ihnen seit kurzem anvertraute Inkasso –, aber ich legte wahrhaftig fast mein Ehrenwort dafür ein, daß diese Erklärung nicht zutreffen könne.",
+      "english": "The boss did hint to me early this morning at a possible explanation for your absence – it concerned the collection of payments recently entrusted to you – but I truly almost gave my word of honour that this explanation could not be right."
+    },
+    {
+      "id": 146,
+      "german": "Nun aber sehe ich hier Ihren unbegreiflichen Starrsinn und verliere ganz und gar jede Lust, mich auch nur im geringsten für Sie einzusetzen.",
+      "english": "But now I see your incomprehensible stubbornness here and am losing all desire to stand up for you even in the slightest."
+    },
+    {
+      "id": 147,
+      "german": "Und Ihre Stellung ist durchaus nicht die festeste.",
+      "english": "And your position is by no means the most secure."
+    },
+    {
+      "id": 148,
+      "german": "Ich hatte ursprünglich die Absicht, Ihnen das alles unter vier Augen zu sagen, aber da Sie mich hier nutzlos meine Zeit versäumen lassen, weiß ich nicht, warum es nicht auch Ihre Herren Eltern erfahren sollen.",
+      "english": "I originally intended to tell you all this in private, but since you are making me waste my time here for nothing, I do not know why your parents should not hear it as well."
+    },
+    {
+      "id": 149,
+      "german": "Ihre Leistungen in der letzten Zeit waren also sehr unbefriedigend; es ist zwar nicht die Jahreszeit, um besondere Geschäfte zu machen, das erkennen wir an; aber eine Jahreszeit, um keine Geschäfte zu machen, gibt es überhaupt nicht, Herr Samsa, darf es nicht geben.«",
+      "english": "Your performance recently has been very unsatisfactory; it is not the season for doing exceptional business, we acknowledge that; but a season for doing no business at all does not exist, Mr Samsa, must not exist.\""
+    },
+    {
+      "id": 150,
+      "german": "»Aber Herr Prokurist,« rief Gregor außer sich und vergaß in der Aufregung alles andere, »ich mache ja sofort, augenblicklich auf.",
+      "english": "\"But sir,\" Gregor called out, beside himself and forgetting everything else in his excitement, \"I will open the door at once, this very moment."
+    },
+    {
+      "id": 151,
+      "german": "Ein leichtes Unwohlsein, ein Schwindelanfall, haben mich verhindert aufzustehen.",
+      "english": "A slight indisposition, a dizzy spell, prevented me from getting up."
+    },
+    {
+      "id": 152,
+      "german": "Ich liege noch jetzt im Bett.",
+      "english": "I am still lying in bed."
+    },
+    {
+      "id": 153,
+      "german": "Jetzt bin ich aber schon wieder ganz frisch.",
+      "english": "But now I am quite fresh again."
+    },
+    {
+      "id": 154,
+      "german": "Eben steige ich aus dem Bett.",
+      "english": "I am just getting out of bed."
+    },
+    {
+      "id": 155,
+      "german": "Nur einen kleinen Augenblick Geduld!",
+      "english": "Just a moment's patience!"
+    },
+    {
+      "id": 156,
+      "german": "Es geht noch nicht so gut, wie ich dachte.",
+      "english": "It is not going as well yet as I thought."
+    },
+    {
+      "id": 157,
+      "german": "Es ist mir aber schon wohl.",
+      "english": "But I do feel all right."
+    },
+    {
+      "id": 158,
+      "german": "Wie das nur einen Menschen so überfallen kann!",
+      "english": "How a thing like that can come over a person!"
+    },
+    {
+      "id": 159,
+      "german": "Noch gestern abend war mir ganz gut, meine Eltern wissen es ja, oder besser, schon gestern abend hatte ich eine kleine Vorahnung.",
+      "english": "Only last night I was quite well, my parents know it, or rather, last night I already had a little premonition."
+    },
+    {
+      "id": 160,
+      "german": "Man hätte es mir ansehen müssen.",
+      "english": "People ought to have seen it in me."
+    },
+    {
+      "id": 161,
+      "german": "Warum habe ich es nur im Geschäfte nicht gemeldet!",
+      "english": "Why did I not report it at the firm!"
+    },
+    {
+      "id": 162,
+      "german": "Aber man denkt eben immer, daß man die Krankheit ohne Zuhausebleiben überstehen wird.",
+      "english": "But one always thinks one will get over the illness without staying at home."
+    },
+    {
+      "id": 163,
+      "german": "Herr Prokurist!",
+      "english": "Sir!"
+    },
+    {
+      "id": 164,
+      "german": "Schonen Sie meine Eltern!",
+      "english": "Spare my parents!"
+    },
+    {
+      "id": 165,
+      "german": "Für alle die Vorwürfe, die Sie mir jetzt machen, ist ja kein Grund; man hat mir ja davon auch kein Wort gesagt.",
+      "english": "There is no reason for all the reproaches you are making to me now; nobody has said a word to me about it, either."
+    },
+    {
+      "id": 166,
+      "german": "Sie haben vielleicht die letzten Aufträge, die ich geschickt habe, nicht gelesen.",
+      "english": "Perhaps you have not read the last orders I sent."
+    },
+    {
+      "id": 167,
+      "german": "Übrigens, noch mit dem Achtuhrzug fahre ich auf die Reise, die paar Stunden Ruhe haben mich gekräftigt.",
+      "english": "Besides, I will still set off on the eight o'clock train; the few hours of rest have strengthened me."
+    },
+    {
+      "id": 168,
+      "german": "Halten Sie sich nur nicht auf, Herr Prokurist; ich bin gleich selbst im Geschäft, und haben Sie die Güte, das zu sagen und mich dem Herrn Chef zu empfehlen!«",
+      "english": "Do not let me keep you, sir; I will be at the firm myself in a moment, and please be so kind as to say so and give my respects to the boss!\""
+    },
+    {
+      "id": 169,
+      "german": "Und während Gregor dies alles hastig ausstieß und kaum wußte, was er sprach, hatte er sich leicht, wohl infolge der im Bett bereits erlangten Übung, dem Kasten genähert und versuchte nun, an ihm sich aufzurichten.",
+      "english": "And while Gregor hastily blurted all this out and hardly knew what he was saying, he had easily approached the chest of drawers, probably thanks to the practice he had already gained in bed, and was now trying to raise himself up against it."
+    },
+    {
+      "id": 170,
+      "german": "Er wollte tatsächlich die Tür aufmachen, tatsächlich sich sehen lassen und mit dem Prokuristen sprechen; er war begierig zu erfahren, was die anderen, die jetzt so nach ihm verlangten, bei seinem Anblick sagen würden.",
+      "english": "He really did want to open the door, really did want to let himself be seen and speak to the chief clerk; he was eager to find out what the others, who were now asking for him so much, would say at the sight of him."
+    },
+    {
+      "id": 171,
+      "german": "Würden sie erschrecken, dann hatte Gregor keine Verantwortung mehr und konnte ruhig sein.",
+      "english": "If they were frightened, then Gregor had no more responsibility and could be calm."
+    },
+    {
+      "id": 172,
+      "german": "Würden sie aber alles ruhig hinnehmen, dann hatte auch er keinen Grund sich aufzuregen, und konnte, wenn er sich beeilte, um acht Uhr tatsächlich auf dem Bahnhof sein.",
+      "english": "But if they took it all calmly, then he had no reason to get upset either and could, if he hurried, really be at the station at eight o'clock."
+    },
+    {
+      "id": 173,
+      "german": "Zuerst glitt er nun einigemale von dem glatten Kasten ab, aber endlich gab er sich einen letzten Schwung und stand aufrecht da; auf die Schmerzen im Unterleib achtete er gar nicht mehr, so sehr sie auch brannten.",
+      "english": "At first he slid down the smooth chest of drawers several times, but finally he gave himself one last swing and stood there upright; he no longer paid any attention to the pains in his abdomen, however much they burned."
+    },
+    {
+      "id": 174,
+      "german": "Nun ließ er sich gegen die Rücklehne eines nahen Stuhles fallen, an deren Rändern er sich mit seinen Beinchen festhielt.",
+      "english": "Now he let himself fall against the back of a nearby chair and held on to its edges with his little legs."
+    },
+    {
+      "id": 175,
+      "german": "Damit hatte er aber auch die Herrschaft über sich erlangt und verstummte, denn nun konnte er den Prokuristen anhören.",
+      "english": "With that he had also gained control over himself and fell silent, for now he could listen to the chief clerk."
+    },
+    {
+      "id": 176,
+      "german": "»Haben Sie auch nur ein Wort verstanden?« fragte der Prokurist die Eltern, »er macht sich doch wohl nicht einen Narren aus uns?«",
+      "english": "\"Did you understand even a single word?\" the chief clerk asked his parents, \"surely he is not making fools of us?\""
+    },
+    {
+      "id": 177,
+      "german": "»Um Gottes willen,« rief die Mutter schon unter Weinen, »er ist vielleicht schwer krank, und wir quälen ihn.",
+      "english": "\"For God's sake,\" cried his mother, already in tears, \"perhaps he is seriously ill, and we are tormenting him."
+    },
+    {
+      "id": 178,
+      "german": "Grete!",
+      "english": "Grete!"
+    },
+    {
+      "id": 179,
+      "german": "Grete!« schrie sie dann.",
+      "english": "Grete!\" she then shouted."
+    },
+    {
+      "id": 180,
+      "german": "»Mutter?« rief die Schwester von der anderen Seite.",
+      "english": "\"Mother?\" called his sister from the other side."
+    },
+    {
+      "id": 181,
+      "german": "Sie verständigten sich durch Gregors Zimmer.",
+      "english": "They were communicating through Gregor's room."
+    },
+    {
+      "id": 182,
+      "german": "»Du mußt augenblicklich zum Arzt.",
+      "english": "\"You must go to the doctor at once."
+    },
+    {
+      "id": 183,
+      "german": "Gregor ist krank.",
+      "english": "Gregor is ill."
+    },
+    {
+      "id": 184,
+      "german": "Rasch um den Arzt.",
+      "english": "Quick, fetch the doctor."
+    },
+    {
+      "id": 185,
+      "german": "Hast du Gregor jetzt reden hören?«",
+      "english": "Did you hear Gregor speaking just now?\""
+    },
+    {
+      "id": 186,
+      "german": "»Das war eine Tierstimme,« sagte der Prokurist, auffallend leise gegenüber dem Schreien der Mutter.",
+      "english": "\"That was an animal's voice,\" said the chief clerk, strikingly quietly compared with the mother's shouting."
+    },
+    {
+      "id": 187,
+      "german": "»Anna!",
+      "english": "\"Anna!"
+    },
+    {
+      "id": 188,
+      "german": "Anna!« rief der Vater durch das Vorzimmer in die Küche und klatschte in die Hände, »sofort einen Schlosser holen!«",
+      "english": "Anna!\" his father called through the hall into the kitchen and clapped his hands, \"fetch a locksmith at once!\""
+    },
+    {
+      "id": 189,
+      "german": "Und schon liefen die zwei Mädchen mit rauschenden Röcken durch das Vorzimmer – wie hatte sich die Schwester denn so schnell angezogen? – und rissen die Wohnungstüre auf.",
+      "english": "And already the two girls were running through the hall with rustling skirts – how had his sister got dressed so quickly? – and tore open the door of the flat."
+    },
+    {
+      "id": 190,
+      "german": "Man hörte gar nicht die Türe zuschlagen; sie hatten sie wohl offen gelassen, wie es in Wohnungen zu sein pflegt, in denen ein großes Unglück geschehen ist.",
+      "english": "The door was not heard closing at all; they had probably left it open, as is usual in homes where a great misfortune has happened."
+    },
+    {
+      "id": 191,
+      "german": "Gregor war aber viel ruhiger geworden.",
+      "english": "But Gregor had become much calmer."
+    },
+    {
+      "id": 192,
+      "german": "Man verstand zwar also seine Worte nicht mehr, trotzdem sie ihm genug klar, klarer als früher, vorgekommen waren, vielleicht infolge der Gewöhnung des Ohres.",
+      "english": "So people no longer understood his words, although they had seemed clear enough to him, clearer than before, perhaps because his ear had got used to them."
+    },
+    {
+      "id": 193,
+      "german": "Aber immerhin glaubte man nun schon daran, daß es mit ihm nicht ganz in Ordnung war, und war bereit, ihm zu helfen.",
+      "english": "But at least they now believed that something was not quite right with him and were ready to help him."
+    },
+    {
+      "id": 194,
+      "german": "Die Zuversicht und Sicherheit, womit die ersten Anordnungen getroffen worden waren, taten ihm wohl.",
+      "english": "The confidence and certainty with which the first arrangements had been made did him good."
+    },
+    {
+      "id": 195,
+      "german": "Er fühlte sich wieder einbezogen in den menschlichen Kreis und erhoffte von beiden, vom Arzt und vom Schlosser, ohne sie eigentlich genau zu scheiden, großartige und überraschende Leistungen.",
+      "english": "He felt himself included in the human circle again and hoped for great and surprising achievements from both, the doctor and the locksmith, without really distinguishing exactly between them."
+    },
+    {
+      "id": 196,
+      "german": "Um für die sich nähernden entscheidenden Besprechungen eine möglichst klare Stimme zu bekommen, hustete er ein wenig ab, allerdings bemüht, dies ganz gedämpft zu tun, da möglicherweise auch schon dieses Geräusch anders als menschlicher Husten klang, was er selbst zu entscheiden sich nicht mehr getraute.",
+      "english": "In order to have as clear a voice as possible for the decisive discussions that were approaching, he coughed a little, though he took care to do it in a very muffled way, since possibly even this noise sounded different from human coughing, something he no longer trusted himself to judge."
+    },
+    {
+      "id": 197,
+      "german": "Im Nebenzimmer war es inzwischen ganz still geworden.",
+      "english": "Meanwhile it had become quite quiet in the next room."
+    },
+    {
+      "id": 198,
+      "german": "Vielleicht saßen die Eltern mit dem Prokuristen beim Tisch und tuschelten, vielleicht lehnten alle an der Türe und horchten.",
+      "english": "Perhaps his parents were sitting at the table with the chief clerk and whispering, perhaps they were all leaning against the door and listening."
+    },
+    {
+      "id": 199,
+      "german": "Gregor schob sich langsam mit dem Sessel zur Tür hin, ließ ihn dort los, warf sich gegen die Tür, hielt sich an ihr aufrecht – die Ballen seiner Beinchen hatten ein wenig Klebstoff – und ruhte sich dort einen Augenblick lang von der Anstrengung aus.",
+      "english": "Gregor slowly pushed himself to the door with the chair, let go of it there, threw himself against the door, held himself upright against it – the pads of his little legs had a little sticky substance on them – and rested there for a moment from the effort."
+    },
+    {
+      "id": 200,
+      "german": "Dann aber machte er sich daran, mit dem Mund den Schlüssel im Schloß umzudrehen.",
+      "english": "But then he set about turning the key in the lock with his mouth."
+    },
+    {
+      "id": 201,
+      "german": "Es schien leider, daß er keine eigentlichen Zähne hatte, – womit sollte er gleich den Schlüssel fassen? – aber dafür waren die Kiefer freilich sehr stark, mit ihrer Hilfe brachte er auch wirklich den Schlüssel in Bewegung und achtete nicht darauf, daß er sich zweifellos irgendeinen Schaden zufügte, denn eine braune Flüssigkeit kam ihm aus dem Mund, floß über den Schlüssel und tropfte auf den Boden.",
+      "english": "Unfortunately it seemed that he had no real teeth – what was he supposed to grip the key with? – but on the other hand his jaws were certainly very strong; with their help he really did get the key moving and paid no attention to the fact that he was undoubtedly doing himself some harm, for a brown liquid came out of his mouth, flowed over the key and dripped onto the floor."
+    },
+    {
+      "id": 202,
+      "german": "»Hören Sie nur,« sagte der Prokurist im Nebenzimmer, »er dreht den Schlüssel um.«",
+      "english": "\"Just listen,\" said the chief clerk in the next room, \"he is turning the key.\""
+    },
+    {
+      "id": 203,
+      "german": "Das war für Gregor eine große Aufmunterung; aber alle hätten ihm zurufen sollen, auch der Vater und die Mutter: »Frisch, Gregor,« hätten sie rufen sollen, »immer nur heran, fest an das Schloß heran!«",
+      "english": "That was a great encouragement to Gregor; but they should all have called out to him, his father and mother too: \"Go on, Gregor,\" they should have called, \"keep at it, hold on tight to that lock!\""
+    },
+    {
+      "id": 204,
+      "german": "Und in der Vorstellung, daß alle seine Bemühungen mit Spannung verfolgten, verbiß er sich mit allem, was er an Kraft aufbringen konnte, besinnungslos in den Schlüssel.",
+      "english": "And imagining that everyone was following his efforts with suspense, he bit senselessly into the key with all the strength he could muster."
+    },
+    {
+      "id": 205,
+      "german": "Je nach dem Fortschreiten der Drehung des Schlüssels umtanzte er das Schloß, hielt sich jetzt nur noch mit dem Munde aufrecht, und je nach Bedarf hing er sich an den Schlüssel oder drückte ihn dann wieder nieder mit der ganzen Last seines Körpers.",
+      "english": "As the key turned further, he danced around the lock; now he was holding himself upright only with his mouth, and as needed he hung from the key or pressed it down again with the whole weight of his body."
+    },
+    {
+      "id": 206,
+      "german": "Der hellere Klang des endlich zurückschnappenden Schlosses erweckte Gregor förmlich.",
+      "english": "The brighter sound of the lock finally snapping back positively woke Gregor up."
+    },
+    {
+      "id": 207,
+      "german": "Aufatmend sagte er sich: »Ich habe also den Schlosser nicht gebraucht,« und legte den Kopf auf die Klinke, um die Türe gänzlich zu öffnen.",
+      "english": "With a sigh of relief he said to himself: \"So I did not need the locksmith,\" and laid his head on the handle to open the door completely."
+    },
+    {
+      "id": 208,
+      "german": "Da er die Türe auf diese Weise öffnen mußte, war sie eigentlich schon recht weit geöffnet, und er selbst noch nicht zu sehen.",
+      "english": "Since he had to open the door in this way, it was actually already quite wide open while he himself could not yet be seen."
+    },
+    {
+      "id": 209,
+      "german": "Er mußte sich erst langsam um den einen Türflügel herumdrehen, und zwar sehr vorsichtig, wenn er nicht gerade vor dem Eintritt ins Zimmer plump auf den Rücken fallen wollte.",
+      "english": "He first had to turn himself slowly around the one wing of the double door, and very carefully too, if he did not want to fall clumsily on his back just before entering the room."
+    },
+    {
+      "id": 210,
+      "german": "Er war noch mit jener schwierigen Bewegung beschäftigt und hatte nicht Zeit, auf anderes zu achten, da hörte er schon den Prokuristen ein lautes »Oh!« ausstoßen – es klang, wie wenn der Wind saust – und nun sah er ihn auch, wie er, der der Nächste an der Türe war, die Hand gegen den offenen Mund drückte und langsam zurückwich, als vertreibe ihn eine unsichtbare, gleichmäßig fortwirkende Kraft.",
+      "english": "He was still busy with that difficult movement and had no time to pay attention to anything else when he heard the chief clerk utter a loud \"Oh!\" – it sounded like the wind howling – and now he saw him too, as he, being nearest to the door, pressed his hand to his open mouth and slowly backed away, as if an invisible, steadily acting force were driving him off."
+    },
+    {
+      "id": 211,
+      "german": "Die Mutter – sie stand hier trotz der Anwesenheit des Prokuristen mit von der Nacht her noch aufgelösten, hoch sich sträubenden Haaren – sah zuerst mit gefalteten Händen den Vater an, ging dann zwei Schritte zu Gregor hin und fiel inmitten ihrer rings um sie herum sich ausbreitenden Röcke nieder, das Gesicht ganz unauffindbar zu ihrer Brust gesenkt.",
+      "english": "His mother – in spite of the chief clerk's presence she stood there with her hair still undone from the night and standing on end – first looked at his father with folded hands, then took two steps towards Gregor and sank down in the middle of her skirts, which spread out all around her, her face lowered to her breast and quite hidden."
+    },
+    {
+      "id": 212,
+      "german": "Der Vater ballte mit feindseligem Ausdruck die Faust, als wolle er Gregor in sein Zimmer zurückstoßen, sah sich dann unsicher im Wohnzimmer um, beschattete dann mit den Händen die Augen und weinte, daß sich seine mächtige Brust schüttelte.",
+      "english": "His father clenched his fist with a hostile expression, as if he wanted to push Gregor back into his room, then looked uncertainly around the living room, then covered his eyes with his hands and wept so that his mighty chest shook."
+    },
+    {
+      "id": 213,
+      "german": "Gregor trat nun gar nicht in das Zimmer, sondern lehnte sich von innen an den festgeriegelten Türflügel, so daß sein Leib nur zur Hälfte und darüber der seitlich geneigte Kopf zu sehen war, mit dem er zu den anderen hinüberlugte.",
+      "english": "Gregor did not enter the room at all now, but leaned from the inside against the wing of the door that was bolted shut, so that only half of his body could be seen and, above it, his head tilted to one side, with which he peered across at the others."
+    },
+    {
+      "id": 214,
+      "german": "Es war inzwischen viel heller geworden; klar stand auf der anderen Straßenseite ein Ausschnitt des gegenüberliegenden, endlosen, grauschwarzen Hauses – es war ein Krankenhaus – mit seinen hart die Front durchbrechenden regelmäßigen Fenstern; der Regen fiel noch nieder, aber nur mit großen, einzeln sichtbaren und förmlich auch einzelnweise auf die Erde hinuntergeworfenen Tropfen.",
+      "english": "Meanwhile it had become much lighter; on the other side of the street a section of the endless, grey-black building opposite stood out clearly – it was a hospital – with its regular windows breaking harshly through the front; the rain was still falling, but only in large drops that could be seen one by one and were literally thrown down to the earth one by one."
+    },
+    {
+      "id": 215,
+      "german": "Das Frühstücksgeschirr stand in überreicher Zahl auf dem Tisch, denn für den Vater war das Frühstück die wichtigste Mahlzeit des Tages, die er bei der Lektüre verschiedener Zeitungen stundenlang hinzog.",
+      "english": "The breakfast dishes stood on the table in great abundance, for to his father breakfast was the most important meal of the day, which he drew out for hours reading various newspapers."
+    },
+    {
+      "id": 216,
+      "german": "Gerade an der gegenüberliegenden Wand hing eine Photographie Gregors aus seiner Militärzeit, die ihn als Leutnant darstellte, wie er, die Hand am Degen, sorglos lächelnd, Respekt für seine Haltung und Uniform verlangte.",
+      "english": "On the wall directly opposite hung a photograph of Gregor from his time in the army, showing him as a lieutenant who, hand on his sword and smiling without a care, demanded respect for his bearing and his uniform."
+    },
+    {
+      "id": 217,
+      "german": "Die Tür zum Vorzimmer war geöffnet, und man sah, da auch die Wohnungstür offen war, auf den Vorplatz der Wohnung hinaus und auf den Beginn der abwärts führenden Treppe.",
+      "english": "The door to the hall was open, and since the door of the flat was open too, one could see out onto the landing and the top of the stairs leading down."
+    },
+    {
+      "id": 218,
+      "german": "»Nun,« sagte Gregor und war sich dessen wohl bewußt, daß er der einzige war, der die Ruhe bewahrt hatte, »ich werde mich gleich anziehen, die Kollektion zusammenpacken und wegfahren.",
+      "english": "\"Well,\" said Gregor, and he was well aware that he was the only one who had kept calm, \"I will get dressed at once, pack up the samples and set off."
+    },
+    {
+      "id": 219,
+      "german": "Wollt ihr, wollt ihr mich wegfahren lassen?",
+      "english": "Will you, will you let me set off?"
+    },
+    {
+      "id": 220,
+      "german": "Nun, Herr Prokurist, Sie sehen, ich bin nicht starrköpfig und ich arbeite gern; das Reisen ist beschwerlich, aber ich könnte ohne das Reisen nicht leben.",
+      "english": "Well, sir, you see, I am not stubborn and I like to work; travelling is tiring, but I could not live without travelling."
+    },
+    {
+      "id": 221,
+      "german": "Wohin gehen Sie denn, Herr Prokurist?",
+      "english": "Where are you going, sir?"
+    },
+    {
+      "id": 222,
+      "german": "Ins Geschäft?",
+      "english": "To the firm?"
+    },
+    {
+      "id": 223,
+      "german": "Ja?",
+      "english": "Yes?"
+    },
+    {
+      "id": 224,
+      "german": "Werden Sie alles wahrheitsgetreu berichten?",
+      "english": "Will you report everything truthfully?"
+    },
+    {
+      "id": 225,
+      "german": "Man kann im Augenblick unfähig sein zu arbeiten, aber dann ist gerade der richtige Zeitpunkt, sich an die früheren Leistungen zu erinnern und zu bedenken, daß man später, nach Beseitigung des Hindernisses, gewiß desto fleißiger und gesammelter arbeiten wird.",
+      "english": "A person may be unable to work at the moment, but then that is precisely the right time to remember his earlier achievements and to consider that later, once the obstacle has been removed, he will surely work all the harder and with more concentration."
+    },
+    {
+      "id": 226,
+      "german": "Ich bin ja dem Herrn Chef so sehr verpflichtet, das wissen Sie doch recht gut.",
+      "english": "I am so deeply obliged to the boss, you know that very well."
+    },
+    {
+      "id": 227,
+      "german": "Andererseits habe ich die Sorge um meine Eltern und die Schwester.",
+      "english": "On the other hand, I have my parents and my sister to worry about."
+    },
+    {
+      "id": 228,
+      "german": "Ich bin in der Klemme, ich werde mich aber auch wieder herausarbeiten.",
+      "english": "I am in a tight spot, but I will work my way out of it again."
+    },
+    {
+      "id": 229,
+      "german": "Machen Sie es mir aber nicht schwieriger, als es schon ist.",
+      "english": "But do not make it more difficult for me than it already is."
+    },
+    {
+      "id": 230,
+      "german": "Halten Sie im Geschäft meine Partei!",
+      "english": "Take my side at the firm!"
+    },
+    {
+      "id": 231,
+      "german": "Man liebt den Reisenden nicht, ich weiß.",
+      "english": "People do not like the travelling salesman, I know."
+    },
+    {
+      "id": 232,
+      "german": "Man denkt, er verdient ein Heidengeld und führt dabei ein schönes Leben.",
+      "english": "They think he earns a fortune and leads a fine life while doing it."
+    },
+    {
+      "id": 233,
+      "german": "Man hat eben keine besondere Veranlassung, dieses Vorurteil besser zu durchdenken.",
+      "english": "They just have no particular reason to think this prejudice through more carefully."
+    },
+    {
+      "id": 234,
+      "german": "Sie aber, Herr Prokurist, Sie haben einen besseren Überblick über die Verhältnisse, als das sonstige Personal, ja sogar, ganz im Vertrauen gesagt, einen besseren Überblick, als der Herr Chef selbst, der in seiner Eigenschaft als Unternehmer sich in seinem Urteil leicht zuungunsten eines Angestellten beirren läßt.",
+      "english": "But you, sir, you have a better overview of the situation than the rest of the staff, indeed, speaking in complete confidence, a better overview than the boss himself, who in his role as employer easily lets his judgement be swayed against an employee."
+    },
+    {
+      "id": 235,
+      "german": "Sie wissen auch sehr wohl, daß der Reisende, der fast das ganze Jahr außerhalb des Geschäftes ist, so leicht ein Opfer von Klatschereien, Zufälligkeiten und grundlosen Beschwerden werden kann, gegen die sich zu wehren ihm ganz unmöglich ist, da er von ihnen meistens gar nichts erfährt und nur dann, wenn er erschöpft eine Reise beendet hat, zu Hause die schlimmen, auf ihre Ursachen hin nicht mehr zu durchschauenden Folgen am eigenen Leibe zu spüren bekommt.",
+      "english": "You also know very well that the travelling salesman, who is away from the firm almost the whole year, can so easily become the victim of gossip, chance events and groundless complaints, against which it is quite impossible for him to defend himself, since he usually hears nothing about them at all, and only when he has finished a trip, exhausted, does he get to feel at home, in his own body, the terrible consequences, whose causes can no longer be made out."
+    },
+    {
+      "id": 236,
+      "german": "Herr Prokurist, gehen Sie nicht weg, ohne mir ein Wort gesagt zu haben, das mir zeigt, daß Sie mir wenigstens zu einem kleinen Teil recht geben!«",
+      "english": "Sir, do not go away without having said a word to me that shows me that you agree with me at least to a small extent!\""
+    },
+    {
+      "id": 237,
+      "german": "Aber der Prokurist hatte sich schon bei den ersten Worten Gregors abgewendet, und nur über die zuckende Schulter hinweg sah er mit aufgeworfenen Lippen nach Gregor zurück.",
+      "english": "But the chief clerk had already turned away at Gregor's first words and only looked back at Gregor over his twitching shoulder, with curled lips."
+    },
+    {
+      "id": 238,
+      "german": "Und während Gregors Rede stand er keinen Augenblick still, sondern verzog sich, ohne Gregor aus den Augen zu lassen, gegen die Tür, aber ganz allmählich, als bestehe ein geheimes Verbot, das Zimmer zu verlassen.",
+      "english": "And during Gregor's speech he did not stand still for a moment but, without taking his eyes off Gregor, withdrew towards the door, though only very gradually, as if there were a secret ban on leaving the room."
+    },
+    {
+      "id": 239,
+      "german": "Schon war er im Vorzimmer, und nach der plötzlichen Bewegung, mit der er zum letztenmal den Fuß aus dem Wohnzimmer zog, hätte man glauben können, er habe sich soeben die Sohle verbrannt.",
+      "english": "He was already in the hall, and from the sudden movement with which he pulled his foot out of the living room for the last time, one might have thought he had just burned the sole of his foot."
+    },
+    {
+      "id": 240,
+      "german": "Im Vorzimmer aber streckte er die rechte Hand weit von sich zur Treppe hin, als warte dort auf ihn eine geradezu überirdische Erlösung.",
+      "english": "In the hall, however, he stretched his right hand far out towards the stairs, as if a positively supernatural salvation were waiting for him there."
+    },
+    {
+      "id": 241,
+      "german": "Gregor sah ein, daß er den Prokuristen in dieser Stimmung auf keinen Fall weggehen lassen dürfe, wenn dadurch seine Stellung im Geschäft nicht aufs äußerste gefährdet werden sollte.",
+      "english": "Gregor realised that he must on no account let the chief clerk go away in this mood if his position at the firm was not to be put in extreme danger."
+    },
+    {
+      "id": 242,
+      "german": "Die Eltern verstanden das alles nicht so gut; sie hatten sich in den langen Jahren die Überzeugung gebildet, daß Gregor in diesem Geschäft für sein Leben versorgt war, und hatten außerdem jetzt mit den augenblicklichen Sorgen so viel zu tun, daß ihnen jede Voraussicht abhanden gekommen war.",
+      "english": "His parents did not understand all this so well; over the long years they had formed the conviction that Gregor was provided for in this firm for life, and besides, they now had so much to do with their immediate worries that they had lost all foresight."
+    },
+    {
+      "id": 243,
+      "german": "Aber Gregor hatte diese Voraussicht.",
+      "english": "But Gregor had this foresight."
+    },
+    {
+      "id": 244,
+      "german": "Der Prokurist mußte gehalten, beruhigt, überzeugt und schließlich gewonnen werden; die Zukunft Gregors und seiner Familie hing doch davon ab!",
+      "english": "The chief clerk had to be held back, calmed, convinced and finally won over; the future of Gregor and his family depended on it, after all!"
+    },
+    {
+      "id": 245,
+      "german": "Wäre doch die Schwester hier gewesen!",
+      "english": "If only his sister had been here!"
+    },
+    {
+      "id": 246,
+      "german": "Sie war klug; sie hatte schon geweint, als Gregor noch ruhig auf dem Rücken lag.",
+      "english": "She was clever; she had already cried when Gregor was still lying quietly on his back."
+    },
+    {
+      "id": 247,
+      "german": "Und gewiß hätte der Prokurist, dieser Damenfreund, sich von ihr lenken lassen; sie hätte die Wohnungstür zugemacht und ihm im Vorzimmer den Schrecken ausgeredet.",
+      "english": "And surely the chief clerk, this ladies' man, would have let himself be guided by her; she would have closed the door of the flat and talked him out of his fright in the hall."
+    },
+    {
+      "id": 248,
+      "german": "Aber die Schwester war eben nicht da, Gregor selbst mußte handeln.",
+      "english": "But his sister was not there, and Gregor himself had to act."
+    },
+    {
+      "id": 249,
+      "german": "Und ohne daran zu denken, daß er seine gegenwärtigen Fähigkeiten, sich zu bewegen, noch gar nicht kannte, ohne auch daran zu denken, daß seine Rede möglicher- ja wahrscheinlicherweise wieder nicht verstanden worden war, verließ er den Türflügel; schob sich durch die Öffnung; wollte zum Prokuristen hingehen, der sich schon am Geländer des Vorplatzes lächerlicherweise mit beiden Händen festhielt; fiel aber sofort, nach einem Halt suchend, mit einem kleinen Schrei auf seine vielen Beinchen nieder.",
+      "english": "And without thinking that he did not yet know at all his present abilities to move, without thinking either that his speech had possibly, indeed probably, not been understood again, he let go of the wing of the door; pushed himself through the opening; wanted to go to the chief clerk, who was already ridiculously clinging with both hands to the banister on the landing; but immediately, groping for support, fell down with a little cry onto his many little legs."
+    },
+    {
+      "id": 250,
+      "german": "Kaum war das geschehen, fühlte er zum erstenmal an diesem Morgen ein körperliches Wohlbehagen; die Beinchen hatten festen Boden unter sich; sie gehorchten vollkommen, wie er zu seiner Freude merkte; strebten sogar darnach, ihn fortzutragen, wohin er wollte; und schon glaubte er, die endgültige Besserung alles Leidens stehe unmittelbar bevor.",
+      "english": "Hardly had this happened when he felt, for the first time that morning, a sense of physical well-being; the little legs had firm ground under them; they obeyed perfectly, as he noticed to his joy; they even strove to carry him wherever he wanted; and he already believed that the final cure for all his suffering was at hand."
+    },
+    {
+      "id": 251,
+      "german": "Aber im gleichen Augenblick, als er da schaukelnd vor verhaltener Bewegung, gar nicht weit von seiner Mutter entfernt, ihr gerade gegenüber auf dem Boden lag, sprang diese, die doch so ganz in sich versunken schien, mit einemmale in die Höhe, die Arme weit ausgestreckt, die Finger gespreizt, rief: »Hilfe, um Gottes willen Hilfe!«, hielt den Kopf geneigt, als wolle sie Gregor besser sehen, lief aber, im Widerspruch dazu, sinnlos zurück; hatte vergessen, daß hinter ihr der gedeckte Tisch stand; setzte sich, als sie bei ihm angekommen war, wie in Zerstreutheit, eilig auf ihn, und schien gar nicht zu merken, daß neben ihr aus der umgeworfenen großen Kanne der Kaffee in vollem Strome auf den Teppich sich ergoß.",
+      "english": "But at the same moment, as he lay there on the floor, rocking with restrained movement, not far from his mother and directly opposite her, she, who had seemed so completely lost in herself, suddenly leapt up, her arms stretched wide, her fingers spread, and cried: \"Help, for God's sake, help!\", held her head bent as if she wanted to see Gregor better, but, in contradiction to this, ran senselessly backwards; had forgotten that the laid table stood behind her; sat down on it hastily, as if absent-mindedly, when she reached it, and did not seem to notice at all that beside her the coffee was pouring in a full stream onto the carpet from the big overturned pot."
+    },
+    {
+      "id": 252,
+      "german": "»Mutter, Mutter,« sagte Gregor leise und sah zu ihr hinauf.",
+      "english": "\"Mother, Mother,\" said Gregor softly and looked up at her."
+    },
+    {
+      "id": 253,
+      "german": "Der Prokurist war ihm für einen Augenblick ganz aus dem Sinn gekommen; dagegen konnte er sich nicht versagen, im Anblick des fließenden Kaffees mehrmals mit den Kiefern ins Leere zu schnappen.",
+      "english": "For a moment the chief clerk had gone completely out of his mind; on the other hand, at the sight of the flowing coffee he could not stop himself from snapping at the air several times with his jaws."
+    },
+    {
+      "id": 254,
+      "german": "Darüber schrie die Mutter neuerdings auf, flüchtete vom Tisch und fiel dem ihr entgegeneilenden Vater in die Arme.",
+      "english": "At this his mother screamed again, fled from the table and fell into the arms of his father, who was hurrying towards her."
+    },
+    {
+      "id": 255,
+      "german": "Aber Gregor hatte jetzt keine Zeit für seine Eltern; der Prokurist war schon auf der Treppe; das Kinn auf dem Geländer, sah er noch zum letzten Male zurück.",
+      "english": "But Gregor had no time for his parents now; the chief clerk was already on the stairs; with his chin on the banister, he looked back for the last time."
+    },
+    {
+      "id": 256,
+      "german": "Gregor nahm einen Anlauf, um ihn möglichst sicher einzuholen; der Prokurist mußte etwas ahnen, denn er machte einen Sprung über mehrere Stufen und verschwand; »Huh!« aber schrie er noch, es klang durchs ganze Treppenhaus.",
+      "english": "Gregor took a run-up so as to be as sure as possible of catching him; the chief clerk must have sensed something, for he leapt down several steps and disappeared; but he still shouted \"Huh!\", and it rang through the whole stairwell."
+    },
+    {
+      "id": 257,
+      "german": "Leider schien nun auch diese Flucht des Prokuristen den Vater, der bisher verhältnismäßig gefaßt gewesen war, völlig zu verwirren, denn statt selbst dem Prokuristen nachzulaufen oder wenigstens Gregor in der Verfolgung nicht zu hindern, packte er mit der Rechten den Stock des Prokuristen, den dieser mit Hut und Überzieher auf einem Sessel zurückgelassen hatte, holte mit der Linken eine große Zeitung vom Tisch und machte sich unter Füßestampfen daran, Gregor durch Schwenken des Stockes und der Zeitung in sein Zimmer zurückzutreiben.",
+      "english": "Unfortunately this flight of the chief clerk now seemed to confuse his father completely too, who until then had been relatively composed, for instead of running after the chief clerk himself, or at least not hindering Gregor in his pursuit, he seized with his right hand the chief clerk's stick, which the latter had left behind on a chair with his hat and overcoat, picked up a large newspaper from the table with his left and, stamping his feet, set about driving Gregor back into his room by waving the stick and the newspaper."
+    },
+    {
+      "id": 258,
+      "german": "Kein Bitten Gregors half, kein Bitten wurde auch verstanden, er mochte den Kopf noch so demütig drehen, der Vater stampfte nur stärker mit den Füßen.",
+      "english": "No pleading of Gregor's helped, nor was any pleading understood; however humbly he might turn his head, his father only stamped his feet harder."
+    },
+    {
+      "id": 259,
+      "german": "Drüben hatte die Mutter trotz des kühlen Wetters ein Fenster aufgerissen, und hinausgelehnt drückte sie ihr Gesicht weit außerhalb des Fensters in ihre Hände.",
+      "english": "Over there, in spite of the cool weather, his mother had flung open a window and, leaning out, she pressed her face into her hands far outside the window."
+    },
+    {
+      "id": 260,
+      "german": "Zwischen Gasse und Treppenhaus entstand eine starke Zugluft, die Fenstervorhänge flogen auf, die Zeitungen auf dem Tische rauschten, einzelne Blätter wehten über den Boden hin.",
+      "english": "A strong draught arose between the street and the stairwell, the window curtains flew up, the newspapers on the table rustled, and single sheets blew across the floor."
+    },
+    {
+      "id": 261,
+      "german": "Unerbittlich drängte der Vater und stieß Zischlaute aus, wie ein Wilder.",
+      "english": "Relentlessly his father pressed forward, making hissing sounds like a savage."
+    },
+    {
+      "id": 262,
+      "german": "Nun hatte aber Gregor noch gar keine Übung im Rückwärtsgehen, es ging wirklich sehr langsam.",
+      "english": "But Gregor had no practice at all yet in walking backwards; it really went very slowly."
+    },
+    {
+      "id": 263,
+      "german": "Wenn sich Gregor nur hätte umdrehen dürfen, er wäre gleich in seinem Zimmer gewesen, aber er fürchtete sich, den Vater durch die zeitraubende Umdrehung ungeduldig zu machen, und jeden Augenblick drohte ihm doch von dem Stock in des Vaters Hand der tödliche Schlag auf den Rücken oder auf den Kopf.",
+      "english": "If only Gregor had been allowed to turn around, he would have been in his room at once, but he was afraid of making his father impatient with the time-consuming turn, and at every moment the stick in his father's hand threatened him with a deadly blow on the back or on the head."
+    },
+    {
+      "id": 264,
+      "german": "Endlich aber blieb Gregor doch nichts anderes übrig, denn er merkte mit Entsetzen, daß er im Rückwärtsgehen nicht einmal die Richtung einzuhalten verstand; und so begann er, unter unaufhörlichen ängstlichen Seitenblicken nach dem Vater, sich nach Möglichkeit rasch, in Wirklichkeit aber doch nur sehr langsam umzudrehen.",
+      "english": "But in the end Gregor had no other choice, for he noticed with horror that when walking backwards he could not even keep to his direction; and so, with constant anxious sideways glances at his father, he began to turn around as quickly as possible, but in reality only very slowly."
+    },
+    {
+      "id": 265,
+      "german": "Vielleicht merkte der Vater seinen guten Willen, denn er störte ihn hierbei nicht, sondern dirigierte sogar hie und da die Drehbewegung von der Ferne mit der Spitze seines Stockes.",
+      "english": "Perhaps his father noticed his good will, for he did not disturb him in this, but even directed the turning movement now and then from a distance with the tip of his stick."
+    },
+    {
+      "id": 266,
+      "german": "Wenn nur nicht dieses unerträgliche Zischen des Vaters gewesen wäre!",
+      "english": "If only it had not been for his father's unbearable hissing!"
+    },
+    {
+      "id": 267,
+      "german": "Gregor verlor darüber ganz den Kopf.",
+      "english": "It made Gregor lose his head completely."
+    },
+    {
+      "id": 268,
+      "german": "Er war schon fast ganz umgedreht, als er sich, immer auf dieses Zischen horchend, sogar irrte und sich wieder ein Stück zurückdrehte.",
+      "english": "He had already turned almost all the way round when, always listening to this hissing, he even made a mistake and turned back a little."
+    },
+    {
+      "id": 269,
+      "german": "Als er aber endlich glücklich mit dem Kopf vor der Türöffnung war, zeigte es sich, daß sein Körper zu breit war, um ohne weiteres durchzukommen.",
+      "english": "But when he had finally succeeded in getting his head in front of the doorway, it turned out that his body was too wide to get through easily."
+    },
+    {
+      "id": 270,
+      "german": "Dem Vater fiel es natürlich in seiner gegenwärtigen Verfassung auch nicht entfernt ein, etwa den anderen Türflügel zu öffnen, um für Gregor einen genügenden Durchgang zu schaffen.",
+      "english": "Of course, in his present state of mind it did not even remotely occur to his father to open the other wing of the door, for instance, to make a wide enough passage for Gregor."
+    },
+    {
+      "id": 271,
+      "german": "Seine fixe Idee war bloß, daß Gregor so rasch als möglich in sein Zimmer müsse.",
+      "english": "His fixed idea was simply that Gregor must get into his room as quickly as possible."
+    },
+    {
+      "id": 272,
+      "german": "Niemals hätte er auch die umständlichen Vorbereitungen gestattet, die Gregor brauchte, um sich aufzurichten und vielleicht auf diese Weise durch die Tür zu kommen.",
+      "english": "He would never have allowed the elaborate preparations that Gregor needed in order to raise himself up and perhaps get through the door that way."
+    },
+    {
+      "id": 273,
+      "german": "Vielleicht trieb er, als gäbe es kein Hindernis, Gregor jetzt unter besonderem Lärm vorwärts; es klang schon hinter Gregor gar nicht mehr wie die Stimme bloß eines einzigen Vaters; nun gab es wirklich keinen Spaß mehr, und Gregor drängte sich – geschehe was wolle – in die Tür.",
+      "english": "Perhaps, as if there were no obstacle, he was now driving Gregor forward with particular noise; behind Gregor it no longer sounded at all like the voice of just one single father; now it was really no longer a joke, and Gregor forced himself – come what may – into the door."
+    },
+    {
+      "id": 274,
+      "german": "Die eine Seite seines Körpers hob sich, er lag schief in der Türöffnung, seine eine Flanke war ganz wundgerieben, an der weißen Tür blieben häßliche Flecke, bald steckte er fest und hätte sich allein nicht mehr rühren können, die Beinchen auf der einen Seite hingen zitternd oben in der Luft, die auf der anderen waren schmerzhaft zu Boden gedrückt – da gab ihm der Vater von hinten einen jetzt wahrhaftig erlösenden starken Stoß, und er flog, heftig blutend, weit in sein Zimmer hinein.",
+      "english": "One side of his body rose up, he lay at an angle in the doorway, one of his flanks was rubbed quite raw, ugly stains remained on the white door, soon he was stuck fast and could no longer have moved on his own, the little legs on one side hung trembling up in the air, those on the other were pressed painfully to the floor – then from behind his father gave him a hard push that was now truly a release, and he flew, bleeding heavily, far into his room."
+    },
+    {
+      "id": 275,
+      "german": "Die Tür wurde noch mit dem Stock zugeschlagen, dann war es endlich still.",
+      "english": "The door was slammed shut with the stick, and then at last it was quiet."
+    }
+  ],
+  "bookId": "die-verwandlung",
+  "chapterNumber": 1
+}

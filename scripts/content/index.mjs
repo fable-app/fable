@@ -51,6 +51,9 @@ async function fetchBooks(only) {
   }
 }
 
+/** Plain text files write dashes as `--`. */
+const dashes = (s) => s.replace(/--/g, '–');
+
 /** Load and check one book. Line 0 of each file is the chapter title. */
 function loadBook(book) {
   const dir = path.join(contentDir, book.id);
@@ -65,7 +68,7 @@ function loadBook(book) {
     translated++;
     const result = pair(german, fs.readFileSync(enFile, 'utf8'));
     errors.push(...result.errors.map((e) => `${path.basename(enFile)}: ${e}`));
-    return result.pairs;
+    return result.pairs.map((p) => ({ german: dashes(p.german), english: dashes(p.english) }));
   });
   if (!errors.length && translated < files.length) {
     return { errors: [`${translated} of ${files.length} chapters translated`], pending: true };

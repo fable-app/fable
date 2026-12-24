@@ -16,16 +16,20 @@ import s12 from './stories/alice-im-wunderland-ch9.json';
 import s13 from './stories/book-kleine-geschichten.json';
 import s14 from './stories/book-kleine-geschichten-ch1.json';
 import s15 from './stories/book-kleine-geschichten-ch2.json';
-import s16 from './stories/story-01.json';
-import s17 from './stories/story-02.json';
-import s18 from './stories/story-03.json';
-import s19 from './stories/story-04.json';
-import s20 from './stories/story-05.json';
-import s21 from './stories/story-06.json';
-import s22 from './stories/story-07.json';
-import s23 from './stories/story-08.json';
-import s24 from './stories/story-09.json';
-import s25 from './stories/story-10.json';
+import s16 from './stories/die-verwandlung.json';
+import s17 from './stories/die-verwandlung-ch1.json';
+import s18 from './stories/die-verwandlung-ch2.json';
+import s19 from './stories/die-verwandlung-ch3.json';
+import s20 from './stories/story-01.json';
+import s21 from './stories/story-02.json';
+import s22 from './stories/story-03.json';
+import s23 from './stories/story-04.json';
+import s24 from './stories/story-05.json';
+import s25 from './stories/story-06.json';
+import s26 from './stories/story-07.json';
+import s27 from './stories/story-08.json';
+import s28 from './stories/story-09.json';
+import s29 from './stories/story-10.json';
 
 export const storyFiles = {
   'alice-im-wunderland': s0,
@@ -44,14 +48,18 @@ export const storyFiles = {
   'book-kleine-geschichten': s13,
   'book-kleine-geschichten-ch1': s14,
   'book-kleine-geschichten-ch2': s15,
-  'story-01': s16,
-  'story-02': s17,
-  'story-03': s18,
-  'story-04': s19,
-  'story-05': s20,
-  'story-06': s21,
-  'story-07': s22,
-  'story-08': s23,
-  'story-09': s24,
-  'story-10': s25,
+  'die-verwandlung': s16,
+  'die-verwandlung-ch1': s17,
+  'die-verwandlung-ch2': s18,
+  'die-verwandlung-ch3': s19,
+  'story-01': s20,
+  'story-02': s21,
+  'story-03': s22,
+  'story-04': s23,
+  'story-05': s24,
+  'story-06': s25,
+  'story-07': s26,
+  'story-08': s27,
+  'story-09': s28,
+  'story-10': s29,
 } as unknown as Record<string, Story>;
