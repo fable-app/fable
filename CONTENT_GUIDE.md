@@ -1,471 +1,86 @@
-# PDF Content Processing Guide
+# Content guide
 
-## Complete Workflow: From PDF to Fable App
-
-This guide explains the complete pipeline for adding German content from PDF sources to your Fable app.
-
----
-
-## Overview
-
-The content pipeline has 3 steps:
+Stories come from Project Gutenberg as plain text. A script splits each book into
+sentences, a translator (Claude, in a coding session) writes one English line per
+sentence, and a build step checks the pairs and writes the JSON the app ships.
+There is no translation API and no API key.
 
 ```
-PDF File → [extract-pdf] → Raw JSON → [process-story] → Story JSON → App
+content/books.json → npm run content fetch → content/<id>/NN.de.txt
+                     translate             → content/<id>/NN.en.txt
+                     npm run content build → packages/core/src/data/stories/*.json
 ```
 
-1. **PDF Extraction** (`extract-pdf`): Extract German text from PDF, optionally translate with DeepL
-2. **Story Processing** (`process-story`): Segment into sentences, pair with translations, create final format
-3. **App Integration**: Import into app and rebuild
+## 1. Choose a book
 
----
+Project Gutenberg publishes its
+[most downloaded German books](https://www.gutenberg.org/browse/scores/top-de.php).
 
-## Step 1: Download German PDF
+Check copyright before adding one. Project Gutenberg only clears books for the
+United States, and the app is distributed worldwide. In the EU a text is protected
+until the end of the 70th year after the author's death, and a translation has its
+own term, counted from the translator's death. Both must have expired. For example,
+Hermann Hesse died in 1962, so his books are on the list but can't be used until 2033.
 
-### Free Sources
+The script removes the Project Gutenberg header and licence. Their
+[licence](https://www.gutenberg.org/policy/license.html) requires this if the text is
+changed or the name is not used under their trademark terms.
 
-**Beginner/Intermediate (A1-B1):**
-- [Deutsche Welle - Langsam gesprochene Nachrichten](https://www.dw.com/de/deutsch-lernen/nachrichten/s-8030)
-- [nachrichtenleicht.de](https://www.nachrichtenleicht.de/) - Simple German news
-- Children's books from [Project Gutenberg](https://www.gutenberg.org/browse/languages/de)
-
-**Advanced (B2-C2):**
-- [Project Gutenberg - German Literature](https://www.gutenberg.org/browse/languages/de)
-  - Franz Kafka, Hermann Hesse, Thomas Mann, etc.
-- [Deutsches Textarchiv](http://www.deutschestextarchiv.de/) - Historical German texts
-- [Märchenatlas](https://maerchenatlas.de/) - German fairy tales
-
-### Download Process
-
-1. Find a German story/book in PDF format
-2. Save to `downloads/` directory
-3. Note the author, title, and estimated difficulty level
-
----
-
-## Step 2: Create Configuration File
-
-Create a JSON config file in `configs/` directory:
-
-### Single Story Config
-
-For short stories (< 2,000 words):
+## 2. Add it to `content/books.json`
 
 ```json
 {
-  "id": "story-rotkappchen",
-  "titleGerman": "Rotkäppchen",
-  "titleEnglish": "Little Red Riding Hood",
-  "author": "Brothers Grimm",
-  "difficulty": "A2",
-  "isMultiChapter": false,
-  "translate": true,
-  "deeplApiKey": "your-api-key-here"
-}
-```
-
-### Multi-Chapter Book Config (by Page Range)
-
-For longer books split by page numbers:
-
-```json
-{
-  "id": "book-kafka-verwandlung",
+  "id": "die-verwandlung",
+  "gutenberg": 22367,
   "titleGerman": "Die Verwandlung",
   "titleEnglish": "The Metamorphosis",
   "author": "Franz Kafka",
   "difficulty": "C1",
-  "isMultiChapter": true,
-  "translate": true,
-  "deeplApiKey": "your-api-key-here",
-  "chapters": [
-    {
-      "titleGerman": "Teil I",
-      "titleEnglish": "Part I",
-      "startPage": 1,
-      "endPage": 15
-    },
-    {
-      "titleGerman": "Teil II",
-      "titleEnglish": "Part II",
-      "startPage": 16,
-      "endPage": 30
-    },
-    {
-      "titleGerman": "Teil III",
-      "titleEnglish": "Part III",
-      "startPage": 31,
-      "endPage": 45
-    }
-  ]
+  "chapterPattern": "^I{1,3}\\.$",
+  "start": "I.",
+  "end": "first words of the last paragraph to keep"
 }
 ```
 
-### Multi-Chapter Book Config (by Pattern Matching)
+| Field | Meaning |
+| --- | --- |
+| `gutenberg` | The ebook number in the book's Project Gutenberg URL |
+| `chapterPattern` | Regular expression matching chapter headings. Leave out for a single story |
+| `start`, `end` | First words of the first and last paragraphs to keep, to cut title pages and notes. Optional |
 
-If PDF doesn't have clear page breaks, use text patterns:
-
-```json
-{
-  "id": "book-german-tales",
-  "titleGerman": "Deutsche Märchen",
-  "titleEnglish": "German Fairy Tales",
-  "author": "Various",
-  "difficulty": "B1",
-  "isMultiChapter": true,
-  "translate": true,
-  "deeplApiKey": "your-api-key-here",
-  "chapters": [
-    {
-      "titleGerman": "Der Froschkönig",
-      "titleEnglish": "The Frog Prince",
-      "startPattern": "Der Froschkönig",
-      "endPattern": "Rapunzel"
-    },
-    {
-      "titleGerman": "Rapunzel",
-      "titleEnglish": "Rapunzel",
-      "startPattern": "Rapunzel",
-      "endPattern": "Hänsel und Gretel"
-    },
-    {
-      "titleGerman": "Hänsel und Gretel",
-      "titleEnglish": "Hansel and Gretel",
-      "startPattern": "Hänsel und Gretel"
-    }
-  ]
-}
-```
-
-### DeepL API Key (Optional)
-
-To enable automatic translation:
-1. Sign up at [https://www.deepl.com/pro-api](https://www.deepl.com/pro-api)
-2. Get your API key (500,000 characters/month free)
-3. Add to config: `"deeplApiKey": "your-key-here"`
-
-If you skip this, you'll need to add translations manually.
-
----
-
-## Step 3: Extract PDF
-
-Run the extraction script:
+## 3. Fetch
 
 ```bash
-npm run extract-pdf downloads/your-book.pdf configs/your-config.json data/raw/your-book.json
+npm run content fetch die-verwandlung
 ```
 
-### What This Does:
+This downloads the book from `gutenberg.pglaf.org`, a mirror run by Project Gutenberg.
+The main site [blocks scripts](https://www.gutenberg.org/policy/robot_access.html).
+Each chapter becomes a file with the title on line 0 and one sentence on each line
+after it. Read the result before translating: a wrong `chapterPattern`, `start` or
+`end` shows up here. A book that already has translations is not fetched again.
 
-1. **Extracts text** from PDF
-2. **Cleans text** (removes page numbers, headers, excessive whitespace)
-3. **Splits chapters** (if multi-chapter)
-4. **Translates** (if DeepL API key provided)
-5. **Outputs** raw JSON file in `data/raw/`
+## 4. Translate
 
-### Example Output (Single Story):
+For `01.de.txt`, write `01.en.txt`. Each line holds the German line number (starting
+at 0), the first two German words, and the English:
 
-```json
-{
-  "id": "story-rotkappchen",
-  "titleGerman": "Rotkäppchen",
-  "titleEnglish": "Little Red Riding Hood",
-  "author": "Brothers Grimm",
-  "difficulty": "A2",
-  "germanText": "Es war einmal ein kleines süßes Mädchen...",
-  "translations": [
-    "Once upon a time there was a sweet little girl...",
-    "..."
-  ]
-}
+```
+0|I.|I.
+1|Als Gregor|When Gregor Samsa woke one morning from uneasy dreams, he found himself …
 ```
 
-### Example Output (Multi-Chapter):
+Translate each sentence so that a learner can match it to the German. Do not merge,
+split or skip sentences.
 
-```json
-{
-  "id": "book-kafka-verwandlung",
-  "titleGerman": "Die Verwandlung",
-  "titleEnglish": "The Metamorphosis",
-  "author": "Franz Kafka",
-  "difficulty": "C1",
-  "chapters": [
-    {
-      "titleGerman": "Teil I",
-      "titleEnglish": "Part I",
-      "germanText": "Als Gregor Samsa eines Morgens...",
-      "translations": ["When Gregor Samsa woke up one morning...", "..."]
-    },
-    {
-      "titleGerman": "Teil II",
-      "titleEnglish": "Part II",
-      "germanText": "...",
-      "translations": ["...", "..."]
-    }
-  ]
-}
-```
-
----
-
-## Step 4: Review and Edit Translations (Optional)
-
-If you didn't use DeepL or want to improve translations:
-
-1. Open `data/raw/your-book.json`
-2. Review the `translations` array
-3. Edit any translations for better learning quality
-4. Ensure translation count matches German sentence count
-
----
-
-## Step 5: Process Story
-
-Convert raw JSON to final story format:
+## 5. Build
 
 ```bash
-npm run process-story data/raw/your-book.json data/stories/
+npm run content build
 ```
 
-### What This Does:
+The build fails if a line is missing, repeated or paired with the wrong sentence, and
+leaves that book's app files unchanged. It checks pairing, not translation quality.
+Books that are only partly translated are reported and left out of the app.
 
-1. **Segments** German text into individual sentences
-2. **Pairs** each German sentence with English translation
-3. **Calculates** word count, sentence count, difficulty
-4. **Generates** final story JSON files
-5. **Updates** `data/manifest.json` automatically
-
-### Output Files:
-
-**Single Story:**
-```
-data/stories/story-rotkappchen.json
-```
-
-**Multi-Chapter Book:**
-```
-data/stories/book-kafka-verwandlung.json       # Book metadata
-data/stories/book-kafka-verwandlung-ch1.json   # Chapter 1 content
-data/stories/book-kafka-verwandlung-ch2.json   # Chapter 2 content
-data/stories/book-kafka-verwandlung-ch3.json   # Chapter 3 content
-```
-
----
-
-## Step 6: Integrate Into App
-
-### 6.1 Add Static Imports
-
-Edit `services/story.service.ts`:
-
-```typescript
-// Add imports at top
-import storyRotkappchen from '@/data/stories/story-rotkappchen.json';
-
-// Or for multi-chapter:
-import bookKafka from '@/data/stories/book-kafka-verwandlung.json';
-import bookKafkaCh1 from '@/data/stories/book-kafka-verwandlung-ch1.json';
-import bookKafkaCh2 from '@/data/stories/book-kafka-verwandlung-ch2.json';
-import bookKafkaCh3 from '@/data/stories/book-kafka-verwandlung-ch3.json';
-
-// Add to storyMap
-const storyMap: Record<string, Story> = {
-  // ... existing stories
-  'story-rotkappchen': storyRotkappchen as Story,
-
-  // Or for multi-chapter:
-  'book-kafka-verwandlung': bookKafka as any,
-  'book-kafka-verwandlung-ch1': bookKafkaCh1 as Story,
-  'book-kafka-verwandlung-ch2': bookKafkaCh2 as Story,
-  'book-kafka-verwandlung-ch3': bookKafkaCh3 as Story,
-};
-```
-
-### 6.2 Rebuild and Test
-
-```bash
-npm start
-```
-
-Your new content will appear in the story list!
-
----
-
-## Complete Example: Adding Kafka's "Die Verwandlung"
-
-### 1. Download PDF
-```bash
-# Download from Project Gutenberg
-curl -o downloads/kafka-verwandlung.pdf \
-  "https://www.gutenberg.org/files/5200/5200-pdf.pdf"
-```
-
-### 2. Create Config
-```bash
-cat > configs/kafka-config.json << 'EOF'
-{
-  "id": "book-kafka-verwandlung",
-  "titleGerman": "Die Verwandlung",
-  "titleEnglish": "The Metamorphosis",
-  "author": "Franz Kafka",
-  "difficulty": "C1",
-  "isMultiChapter": true,
-  "translate": true,
-  "deeplApiKey": "YOUR_API_KEY",
-  "chapters": [
-    {
-      "titleGerman": "Teil I",
-      "titleEnglish": "Part I",
-      "startPage": 3,
-      "endPage": 20
-    },
-    {
-      "titleGerman": "Teil II",
-      "titleEnglish": "Part II",
-      "startPage": 21,
-      "endPage": 35
-    },
-    {
-      "titleGerman": "Teil III",
-      "titleEnglish": "Part III",
-      "startPage": 36,
-      "endPage": 50
-    }
-  ]
-}
-EOF
-```
-
-### 3. Extract PDF
-```bash
-npm run extract-pdf \
-  downloads/kafka-verwandlung.pdf \
-  configs/kafka-config.json \
-  data/raw/book-kafka-verwandlung.json
-```
-
-### 4. Process Story
-```bash
-npm run process-story \
-  data/raw/book-kafka-verwandlung.json \
-  data/stories/
-```
-
-### 5. Add Imports
-
-Edit `services/story.service.ts` and add the imports as shown in Step 6.1
-
-### 6. Done!
-
-Start the app and find "Die Verwandlung" in your library.
-
----
-
-## Troubleshooting
-
-### PDF Extraction Issues
-
-**Problem**: Text extraction is garbled or incorrect
-
-**Solutions**:
-- PDF might be image-based (scanned). Use OCR tools first
-- Try different PDF version from another source
-- Manually copy text if short enough
-
-**Problem**: Chapter split not working
-
-**Solutions**:
-- Check page numbers in actual PDF (may differ from printed page numbers)
-- Use pattern matching instead of page ranges
-- Use broader patterns (e.g., "Teil" instead of "Teil I")
-
-### Translation Issues
-
-**Problem**: DeepL API quota exceeded
-
-**Solutions**:
-- Process chapters one at a time
-- Use free tier's 500k character limit wisely
-- Add translations manually if needed
-
-**Problem**: Translations are poor quality
-
-**Solutions**:
-- Review and edit `data/raw/*.json` before processing
-- Consider manual translation for important content
-- Use DeepL as starting point, refine manually
-
-### Story Processing Issues
-
-**Problem**: Sentence segmentation is wrong
-
-**Solutions**:
-- Check for German abbreviations not in `abbreviations` array
-- Edit `scripts/process-story.ts` to add more abbreviations
-- Manually adjust sentence boundaries in raw JSON
-
-**Problem**: Translation count mismatch
-
-**Solutions**:
-- Ensure translations array matches German sentence count
-- Check for missing or extra translations
-- Adjust in raw JSON before processing
-
----
-
-## Best Practices
-
-### Content Selection
-
-1. **Start small**: Begin with 1-2 chapter books (500-1500 words each)
-2. **Test extraction**: Try a small PDF first to verify the pipeline works
-3. **Check quality**: Review extracted text before translating
-4. **Progressive difficulty**: Add content across all CEFR levels
-
-### Translation Quality
-
-1. **Review DeepL output**: AI isn't perfect, especially for literature
-2. **Literary vs. literal**: Choose translation style for learners
-3. **Consistency**: Keep character names, terms consistent across chapters
-4. **Context**: Ensure translations preserve learning context
-
-### Performance
-
-1. **Chapter length**: Keep chapters under 2,000 words for mobile
-2. **Total content**: Aim for 20-30 stories/books maximum
-3. **Bundle size**: Each story adds to app bundle
-4. **User experience**: Shorter chapters = better mobile experience
-
----
-
-## Next Steps
-
-- Add 5-10 stories from Project Gutenberg
-- Create themed collections (Grimm tales, Kafka stories, etc.)
-- Consider adding vocabulary notes for difficult words
-- Implement audio narration for longer texts
-
----
-
-## Reference
-
-### Useful Resources
-
-- [Project Gutenberg German](https://www.gutenberg.org/browse/languages/de)
-- [DeepL API Documentation](https://www.deepl.com/docs-api)
-- [German CEFR Levels](https://www.goethe.de/en/spr/kup/prf.html)
-
-### File Locations
-
-```
-fable/
-├── configs/              # PDF extraction configs
-├── downloads/            # Downloaded PDFs
-├── data/
-│   ├── raw/             # Extracted raw JSON (with translations)
-│   └── stories/         # Final story JSON files
-└── scripts/
-    ├── extract-pdf.ts   # PDF → Raw JSON
-    └── process-story.ts # Raw JSON → Story JSON
-```
+Tests for the scripts: `npm run content:test`.
