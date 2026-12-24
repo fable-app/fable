@@ -8,21 +8,23 @@
 
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
-import { colors, typography, spacing } from '@fable/design-system';
+import { typography } from '@fable/design-system';
+import { createThemedStyles, useTokens } from '../config/styles';
 
 interface ProgressBarProps {
   progress: number; // 0-100
-  animated?: boolean;
 }
 
-export function ProgressBar({ progress, animated = true }: ProgressBarProps) {
+export function ProgressBar({ progress }: ProgressBarProps) {
+  const styles = useStyles();
+  const { colors } = useTokens();
+
   // Clamp progress between 0 and 100
   const clampedProgress = Math.max(0, Math.min(100, progress));
 
   // Determine state
   const isNotStarted = clampedProgress === 0;
   const isCompleted = clampedProgress === 100;
-  const isInProgress = !isNotStarted && !isCompleted;
 
   // Determine colors based on state
   const fillColor = isCompleted
@@ -64,12 +66,12 @@ export function ProgressBar({ progress, animated = true }: ProgressBarProps) {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(({ colors, spacing, fonts }) => StyleSheet.create({
   container: {
     width: '100%',
   },
   progressText: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: typography.sizes.label,
     lineHeight: typography.sizes.label * typography.lineHeights.normal,
     letterSpacing: typography.letterSpacing.wider,
@@ -86,4 +88,4 @@ const styles = StyleSheet.create({
     height: '100%',
     borderRadius: 3,
   },
-});
+}));

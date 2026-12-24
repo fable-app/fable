@@ -34,6 +34,8 @@ import { FableSDK } from '@fable/sdk';
 | `useDefaultStories` | `boolean` | `true` | Include default stories |
 | `navigationContainerRef` | `any` | `undefined` | Navigation container ref |
 
+The host app must load any fonts the theme names. Until it does, the system font is used.
+
 ## Types
 
 ### FableTheme
@@ -83,10 +85,10 @@ interface Story {
   id: string;
   titleGerman: string;
   titleEnglish: string;
-  author?: string;
-  difficulty?: 'beginner' | 'intermediate' | 'advanced';
+  author: string;
+  wordCount: number;               // 0 to have it counted
+  difficulty: 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
   sentences: Sentence[];
-  bookId?: string;
 }
 ```
 
@@ -94,7 +96,7 @@ interface Story {
 
 ```typescript
 interface Sentence {
-  id: string;
+  id: number;
   german: string;
   english: string;
 }
@@ -105,10 +107,10 @@ interface Sentence {
 ```typescript
 interface Progress {
   storyId: string;
-  percentage: number;              // 0-100
-  lastSentenceIndex: number;
-  totalSentences: number;
-  lastAccessedAt: string;          // ISO date string
+  percentage: number;              // 0-100, the furthest point reached
+  lastSentenceIndex: number;       // zero-based
+  lastReadAt: string;              // ISO date string
+  completedAt?: string;            // ISO date string, set when first finished
 }
 ```
 
@@ -172,7 +174,7 @@ Load a story by ID.
 ```tsx
 import { loadStory } from '@fable/sdk';
 
-const story = await loadStory('story-01');
+const story = await loadStory('alice-im-wunderland-ch1');
 ```
 
 ### getAllStoryMetadata
@@ -192,7 +194,7 @@ Get reading progress for a story.
 ```tsx
 import { getProgress } from '@fable/sdk';
 
-const progress = await getProgress('story-01');
+const progress = await getProgress('alice-im-wunderland-ch1');
 ```
 
 ### saveProgress
@@ -203,7 +205,7 @@ Save reading progress.
 import { saveProgress } from '@fable/sdk';
 
 await saveProgress({
-  storyId: 'story-01',
+  storyId: 'alice-im-wunderland-ch1',
   sentenceIndex: 10,
   totalSentences: 50,
 });
@@ -217,7 +219,7 @@ Get all progress data.
 import { getAllProgress } from '@fable/sdk';
 
 const allProgress = await getAllProgress();
-// { 'story-01': { percentage: 20, ... }, ... }
+// { 'alice-im-wunderland-ch1': { percentage: 20, ... }, ... }
 ```
 
 ## Events

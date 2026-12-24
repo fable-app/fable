@@ -3,7 +3,7 @@
  * Provides theme, analytics, and configuration to all SDK components
  */
 
-import React, { createContext, useContext, ReactNode } from 'react';
+import React, { createContext, useContext, useMemo, ReactNode } from 'react';
 import type { FableTheme, AnalyticsProvider } from '../types';
 import { createTheme } from '../config/theme';
 
@@ -31,7 +31,7 @@ export function SDKProvider({
   onStoryComplete,
   children,
 }: SDKProviderProps) {
-  const theme = createTheme(customTheme);
+  const theme = useMemo(() => createTheme(customTheme), [customTheme]);
 
   const value: SDKContextValue = {
     theme,

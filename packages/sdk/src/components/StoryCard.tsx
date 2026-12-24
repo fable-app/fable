@@ -5,7 +5,8 @@
 
 import React from 'react';
 import { View, Text, StyleSheet, Pressable } from 'react-native';
-import { colors, typography, spacing } from '@fable/design-system';
+import { typography } from '@fable/design-system';
+import { createThemedStyles } from '../config/styles';
 import { ProgressBar } from './ProgressBar';
 import type { StoryMetadata } from '@fable/core';
 
@@ -16,6 +17,7 @@ interface StoryCardProps {
 }
 
 export function StoryCard({ story, progress, onPress }: StoryCardProps) {
+  const styles = useStyles();
   return (
     <Pressable
       style={({ pressed }) => [
@@ -54,7 +56,7 @@ export function StoryCard({ story, progress, onPress }: StoryCardProps) {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(({ colors, spacing, fonts }) => StyleSheet.create({
   card: {
     height: 120,
     backgroundColor: colors.background.elevated,
@@ -80,7 +82,7 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
   },
   titleGerman: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: typography.sizes.heading,
     lineHeight: typography.sizes.heading * typography.lineHeights.normal,
     color: colors.text.primary,
@@ -94,22 +96,22 @@ const styles = StyleSheet.create({
     borderRadius: 10,
   },
   chapterBadgeText: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: 10,
     color: colors.background.primary,
     textTransform: 'uppercase',
     letterSpacing: 0.5,
   },
   titleEnglish: {
-    fontFamily: 'Inter_400Regular',
+    fontFamily: fonts.regular,
     fontSize: typography.sizes.body,
     lineHeight: 21,
     color: colors.text.secondary,
   },
   metadata: {
-    fontFamily: 'Inter_400Regular',
+    fontFamily: fonts.regular,
     fontSize: typography.sizes.bodySmall,
     lineHeight: 18,
     color: colors.text.tertiary,
   },
-});
+}));

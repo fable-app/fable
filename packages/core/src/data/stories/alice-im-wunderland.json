@@ -20,88 +20,88 @@
     {
       "id": "alice-im-wunderland-ch2",
       "chapterNumber": 2,
-      "titleGerman": "Zweites Kapitel.",
-      "titleEnglish": "Chapter Two.",
+      "titleGerman": "Zweites Kapitel",
+      "titleEnglish": "Chapter Two",
       "wordCount": 1969,
       "sentenceCount": 99
     },
     {
       "id": "alice-im-wunderland-ch3",
       "chapterNumber": 3,
-      "titleGerman": "Drittes Kapitel.",
-      "titleEnglish": "Chapter Three.",
+      "titleGerman": "Drittes Kapitel",
+      "titleEnglish": "Chapter Three",
       "wordCount": 1655,
       "sentenceCount": 86
     },
     {
       "id": "alice-im-wunderland-ch4",
       "chapterNumber": 4,
-      "titleGerman": "Viertes Kapitel.",
-      "titleEnglish": "Chapter Four.",
+      "titleGerman": "Viertes Kapitel",
+      "titleEnglish": "Chapter Four",
       "wordCount": 2525,
       "sentenceCount": 111
     },
     {
       "id": "alice-im-wunderland-ch5",
       "chapterNumber": 5,
-      "titleGerman": "Fünftes Kapitel.",
-      "titleEnglish": "Chapter Five.",
+      "titleGerman": "Fünftes Kapitel",
+      "titleEnglish": "Chapter Five",
       "wordCount": 2070,
       "sentenceCount": 112
     },
     {
       "id": "alice-im-wunderland-ch6",
       "chapterNumber": 6,
-      "titleGerman": "Sechstes Kapitel.",
-      "titleEnglish": "Chapter Six.",
+      "titleGerman": "Sechstes Kapitel",
+      "titleEnglish": "Chapter Six",
       "wordCount": 2459,
       "sentenceCount": 138
     },
     {
       "id": "alice-im-wunderland-ch7",
       "chapterNumber": 7,
-      "titleGerman": "Siebentes Kapitel.",
-      "titleEnglish": "Chapter Seven.",
+      "titleGerman": "Siebentes Kapitel",
+      "titleEnglish": "Chapter Seven",
       "wordCount": 2143,
       "sentenceCount": 141
     },
     {
       "id": "alice-im-wunderland-ch8",
       "chapterNumber": 8,
-      "titleGerman": "Achtes Kapitel.",
-      "titleEnglish": "Chapter Eight.",
+      "titleGerman": "Achtes Kapitel",
+      "titleEnglish": "Chapter Eight",
       "wordCount": 2421,
       "sentenceCount": 112
     },
     {
       "id": "alice-im-wunderland-ch9",
       "chapterNumber": 9,
-      "titleGerman": "Neuntes Kapitel.",
-      "titleEnglish": "Chapter Nine.",
+      "titleGerman": "Neuntes Kapitel",
+      "titleEnglish": "Chapter Nine",
       "wordCount": 2245,
       "sentenceCount": 136
     },
     {
       "id": "alice-im-wunderland-ch10",
       "chapterNumber": 10,
-      "titleGerman": "Zehntes Kapitel.",
-      "titleEnglish": "Chapter Ten.",
+      "titleGerman": "Zehntes Kapitel",
+      "titleEnglish": "Chapter Ten",
       "wordCount": 1708,
       "sentenceCount": 120
     },
     {
       "id": "alice-im-wunderland-ch11",
       "chapterNumber": 11,
-      "titleGerman": "Elftes Kapitel.",
-      "titleEnglish": "Chapter Eleven.",
+      "titleGerman": "Elftes Kapitel",
+      "titleEnglish": "Chapter Eleven",
       "wordCount": 1799,
       "sentenceCount": 109
     },
     {
       "id": "alice-im-wunderland-ch12",
       "chapterNumber": 12,
-      "titleGerman": "Zwölftes Kapitel.",
-      "titleEnglish": "Chapter Twelve.",
+      "titleGerman": "Zwölftes Kapitel",
+      "titleEnglish": "Chapter Twelve",
       "wordCount": 2084,
       "sentenceCount": 98
     }

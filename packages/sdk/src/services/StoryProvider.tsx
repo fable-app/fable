@@ -1,16 +1,16 @@
 /**
  * Story Provider
- * Manages custom and default stories for the SDK
+ * Combines the host app's stories with the default ones
  */
 
-import React, { createContext, useContext, ReactNode } from 'react';
-import { getAllStoryMetadata } from '@fable/core';
+import React, { createContext, useContext, useMemo, ReactNode } from 'react';
+import { getAllStoryMetadata, loadStory as loadDefaultStory } from '@fable/core';
 import type { Story, StoryMetadata } from '@fable/core';
 
 interface StoryProviderValue {
-  customStories?: Story[];
-  useDefaultStories: boolean;
-  getAllStories: () => StoryMetadata[];
+  /** Custom stories first, then the default ones */
+  stories: StoryMetadata[];
+  loadStory: (storyId: string) => Promise<Story | null>;
 }
 
 const StoryContext = createContext<StoryProviderValue | null>(null);
@@ -21,50 +21,49 @@ interface StoryProviderProps {
   children: ReactNode;
 }
 
+function toMetadata({ sentences, ...story }: Story): StoryMetadata {
+  return {
+    ...story,
+    author: story.author || 'Unknown',
+    wordCount:
+      story.wordCount ||
+      sentences.reduce((n, s) => n + s.german.split(/\s+/).filter(Boolean).length, 0),
+    sentenceCount: sentences.length,
+    isMultiChapter: false,
+  };
+}
+
 export function StoryProvider({
   customStories,
   useDefaultStories = true,
   children,
 }: StoryProviderProps) {
-  const getAllStories = (): StoryMetadata[] => {
-    const defaultStories = useDefaultStories ? getAllStoryMetadata() : [];
+  const value = useMemo<StoryProviderValue>(() => {
+    const custom = customStories ?? [];
+    const customIds = new Set(custom.map((story) => story.id));
+    const defaults = useDefaultStories ? getAllStoryMetadata() : [];
 
-    if (!customStories || customStories.length === 0) {
-      return defaultStories;
-    }
-
-    // Convert custom stories to metadata format
-    const customMetadata: StoryMetadata[] = customStories.map((story) => ({
-      id: story.id,
-      titleGerman: story.titleGerman,
-      titleEnglish: story.titleEnglish,
-      author: story.author || 'Unknown',
-      wordCount: story.wordCount || 0,
-      difficulty: story.difficulty || 'beginner',
-      sentenceCount: story.sentences?.length || 0,
-      isMultiChapter: false,
-    }));
-
-    // Combine custom and default stories
-    return [...customMetadata, ...defaultStories];
-  };
-
-  const value: StoryProviderValue = {
-    customStories,
-    useDefaultStories,
-    getAllStories,
-  };
+    return {
+      // A custom story replaces a default one that has the same ID
+      stories: [...custom.map(toMetadata), ...defaults.filter((s) => !customIds.has(s.id))],
+      loadStory: async (storyId) => {
+        const story = custom.find((s) => s.id === storyId);
+        if (story) return story;
+        return useDefaultStories ? loadDefaultStory(storyId) : null;
+      },
+    };
+  }, [customStories, useDefaultStories]);
 
   return <StoryContext.Provider value={value}>{children}</StoryContext.Provider>;
 }
 
 /**
- * Hook to access story provider
+ * Hook to access the stories
  */
-export function useStoryProvider() {
+export function useStories() {
   const context = useContext(StoryContext);
   if (!context) {
-    throw new Error('useStoryProvider must be used within StoryProvider');
+    throw new Error('useStories must be used within StoryProvider');
   }
   return context;
 }

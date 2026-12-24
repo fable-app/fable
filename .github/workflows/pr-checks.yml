@@ -32,7 +32,7 @@ jobs:
       - name: Lint SDK package
         if: matrix.package == 'sdk'
         working-directory: packages/sdk
-        run: npm run typecheck || echo "No lint script for SDK"
+        run: npm run typecheck
 
       - name: Lint core package
         if: matrix.package == 'core'
@@ -137,22 +137,17 @@ jobs:
       - name: Install workspace dependencies
         run: npm install --legacy-peer-deps
 
-      - name: Run mobile app tests
-        run: npm run mobile:test || echo "No tests configured for mobile app"
+      - name: Run app, core and SDK tests
+        run: npm run mobile:test
 
-      - name: Run core package tests
-        working-directory: packages/core
-        run: npm test || echo "No tests configured for core package"
-
-      - name: Run SDK tests
-        working-directory: packages/sdk
-        run: npm test || echo "No tests configured for SDK"
+      - name: Run content tests
+        run: npm run content:test
 
   # Final job: All checks passed
   all-checks-passed:
     name: All Checks Passed
     runs-on: ubuntu-latest
-    needs: [lint, typecheck, build-sdk, test, validate-config, workspace-check, security-audit]
+    needs: [lint, typecheck, build-sdk, test]
     steps:
       - name: All checks passed
         run: echo "✅ All PR checks passed successfully!"

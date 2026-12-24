@@ -80,8 +80,8 @@ function writeBook(book, chapters) {
   const { titleGerman, titleEnglish, author, difficulty } = book;
   const story = (id, [title, ...body], extra) => ({
     id,
-    titleGerman: title.german,
-    titleEnglish: title.english,
+    titleGerman: title.german.replace(/\.$/, ''),
+    titleEnglish: title.english.replace(/\.$/, ''),
     author,
     wordCount: countWords(body.map((s) => s.german)),
     difficulty,

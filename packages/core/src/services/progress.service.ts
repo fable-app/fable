@@ -1,30 +1,18 @@
 /**
- * Progress Service
- * Handles reading progress tracking
- * Uses SQLite on native, AsyncStorage on web
+ * Progress Service (iOS and Android)
+ * Stores reading progress in SQLite. The web version is progress.service.web.ts.
  */
 
-import { Platform } from 'react-native';
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { Progress, ProgressUpdate } from '../types';
+import { nextProgress, notifyProgressChanged } from './progress.logic';
 
-const PROGRESS_KEY = '@fable:progress';
-const isWeb = Platform.OS === 'web';
-
-// SQLite instance (only on native)
 let db: any = null;
 
 /**
  * Initialize database and create progress table
  */
 export function initializeDatabase(): void {
-  if (isWeb) {
-    console.log('[Progress Service] Using AsyncStorage for web');
-    return;
-  }
-
   try {
-    // Dynamic import of SQLite only on native
     const SQLite = require('expo-sqlite');
     db = SQLite.openDatabaseSync('fable.db');
 
@@ -37,10 +25,14 @@ export function initializeDatabase(): void {
         completedAt TEXT
       );
     `);
-    console.log('[Progress Service] SQLite database initialized');
   } catch (error) {
     console.error('[Progress Service] Failed to initialize database', error);
   }
+}
+
+function readProgress(storyId: string): Progress | null {
+  const row = db.getFirstSync('SELECT * FROM progress WHERE storyId = ?', [storyId]);
+  return (row as Progress | null) ?? null;
 }
 
 /**
@@ -48,66 +40,37 @@ export function initializeDatabase(): void {
  */
 export async function saveProgress(update: ProgressUpdate): Promise<boolean> {
   try {
-    const { storyId, sentenceIndex, totalSentences } = update;
-
-    // Calculate percentage
-    const percentage = Math.round((sentenceIndex / totalSentences) * 100);
-    const now = new Date().toISOString();
-    const completedAt = percentage === 100 ? now : null;
-
-    const progress: Progress = {
-      storyId,
-      lastSentenceIndex: sentenceIndex,
-      percentage,
-      lastReadAt: now,
-      completedAt: completedAt || undefined,
-    };
-
-
-    if (isWeb) {
-      // Web: Use AsyncStorage
-      const allProgress = await getAllProgress();
-      allProgress[storyId] = progress;
-      await AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(allProgress));
-    } else {
-      // Native: Use SQLite
-      db.runSync(
-        `INSERT INTO progress (storyId, lastSentenceIndex, percentage, lastReadAt, completedAt)
-         VALUES (?, ?, ?, ?, ?)
-         ON CONFLICT(storyId) DO UPDATE SET
-           lastSentenceIndex = excluded.lastSentenceIndex,
-           percentage = excluded.percentage,
-           lastReadAt = excluded.lastReadAt,
-           completedAt = excluded.completedAt;`,
-        [storyId, sentenceIndex, percentage, now, completedAt]
-      );
-    }
-
-    console.log('[Progress Service] Progress saved successfully');
-    return true;
+    const progress = nextProgress(readProgress(update.storyId), update);
+    db.runSync(
+      `INSERT INTO progress (storyId, lastSentenceIndex, percentage, lastReadAt, completedAt)
+       VALUES (?, ?, ?, ?, ?)
+       ON CONFLICT(storyId) DO UPDATE SET
+         lastSentenceIndex = excluded.lastSentenceIndex,
+         percentage = excluded.percentage,
+         lastReadAt = excluded.lastReadAt,
+         completedAt = excluded.completedAt;`,
+      [
+        progress.storyId,
+        progress.lastSentenceIndex,
+        progress.percentage,
+        progress.lastReadAt,
+        progress.completedAt ?? null,
+      ]
+    );
   } catch (error) {
     console.error('[Progress Service] Failed to save progress', error);
     return false;
   }
+  notifyProgressChanged();
+  return true;
 }
 
 /**
  * Get progress for a specific story
  */
-export function getProgress(storyId: string): Progress | null {
+export async function getProgress(storyId: string): Promise<Progress | null> {
   try {
-    if (isWeb) {
-      // Web: Synchronous read not possible, return null
-      // Use getAllProgress in hooks instead
-      return null;
-    }
-
-    const result = db.getFirstSync(
-      'SELECT * FROM progress WHERE storyId = ?',
-      [storyId]
-    ) as Progress | null;
-
-    return result || null;
+    return readProgress(storyId);
   } catch (error) {
     console.error('[Progress Service] Failed to get progress', error);
     return null;
@@ -115,27 +78,12 @@ export function getProgress(storyId: string): Progress | null {
 }
 
 /**
- * Get all progress records
+ * Get all progress records, keyed by story ID
  */
 export async function getAllProgress(): Promise<Record<string, Progress>> {
   try {
-    if (isWeb) {
-      // Web: Use AsyncStorage
-      const data = await AsyncStorage.getItem(PROGRESS_KEY);
-      const result = data ? JSON.parse(data) : {};
-      return result;
-    }
-
-    // Native: Use SQLite
-    const results = db.getAllSync('SELECT * FROM progress') as Progress[];
-
-    // Convert array to record keyed by storyId
-    const progressMap: Record<string, Progress> = {};
-    results.forEach((progress: Progress) => {
-      progressMap[progress.storyId] = progress;
-    });
-
-    return progressMap;
+    const rows = db.getAllSync('SELECT * FROM progress') as Progress[];
+    return Object.fromEntries(rows.map((row) => [row.storyId, row]));
   } catch (error) {
     console.error('[Progress Service] Failed to get all progress', error);
     return {};
@@ -147,18 +95,13 @@ export async function getAllProgress(): Promise<Record<string, Progress>> {
  */
 export async function deleteProgress(storyId: string): Promise<boolean> {
   try {
-    if (isWeb) {
-      const allProgress = await getAllProgress();
-      delete allProgress[storyId];
-      await AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(allProgress));
-    } else {
-      db.runSync('DELETE FROM progress WHERE storyId = ?', [storyId]);
-    }
-    return true;
+    db.runSync('DELETE FROM progress WHERE storyId = ?', [storyId]);
   } catch (error) {
     console.error('[Progress Service] Failed to delete progress', error);
     return false;
   }
+  notifyProgressChanged();
+  return true;
 }
 
 /**
@@ -166,16 +109,13 @@ export async function deleteProgress(storyId: string): Promise<boolean> {
  */
 export async function clearAllProgress(): Promise<boolean> {
   try {
-    if (isWeb) {
-      await AsyncStorage.removeItem(PROGRESS_KEY);
-    } else {
-      db.runSync('DELETE FROM progress');
-    }
-    return true;
+    db.runSync('DELETE FROM progress');
   } catch (error) {
     console.error('[Progress Service] Failed to clear all progress', error);
     return false;
   }
+  notifyProgressChanged();
+  return true;
 }
 
 // Initialize database on module load
