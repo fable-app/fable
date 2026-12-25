@@ -1,4 +1,4 @@
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useState } from "react";
 
 import {
   View,
@@ -10,27 +10,19 @@ import {
   StatusBar as RNStatusBar,
 } from "react-native";
 
-import { useRouter, useLocalSearchParams, useFocusEffect } from "expo-router";
+import { useRouter, useLocalSearchParams } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 
-import { loadStory } from "@fable/core";
+import { loadStory, useAllProgress } from "@fable/core";
 import type { StoryMetadata, ChapterMetadata } from "@fable/core";
-import {
-  colors,
-  semanticColors,
-  typography,
-  spacing,
-  layout,
-} from "@fable/design-system";
+import { colors, typography, spacing, layout } from "@fable/design-system";
 import { SafeAreaView } from "react-native-safe-area-context";
-
-import { useAllProgress } from "@/hooks";
 
 export default function ChapterListScreen() {
   const router = useRouter();
   const { bookId } = useLocalSearchParams<{ bookId: string }>();
   const [bookMetadata, setBookMetadata] = useState<StoryMetadata | null>(null);
-  const { progressMap, refreshProgress } = useAllProgress();
+  const { progressMap } = useAllProgress();
 
   // Configure StatusBar for Android
   useEffect(() => {
@@ -40,30 +32,16 @@ export default function ChapterListScreen() {
     }
   }, []);
 
-  // Refresh progress when screen comes into focus (e.g., when returning from reader)
-  useFocusEffect(
-    useCallback(() => {
-      const doRefresh = async () => {
-        // Wait for debounced saves to complete (500ms debounce + 200ms buffer)
-        await new Promise((resolve) => setTimeout(resolve, 700));
-        await refreshProgress();
-      };
-      doRefresh();
-    }, [refreshProgress]),
-  );
-
   useEffect(() => {
     async function loadBookData() {
       if (!bookId) return;
       const data = await loadStory(bookId);
       if (data) {
         setBookMetadata(data as any);
-        // Refresh progress when book loads
-        await refreshProgress();
       }
     }
     loadBookData();
-  }, [bookId, refreshProgress]);
+  }, [bookId]);
 
   const handleChapterPress = (chapterId: string) => {
     router.push(`/reader/${chapterId}`);
@@ -109,69 +87,69 @@ export default function ChapterListScreen() {
         contentContainerStyle={styles.contentContainer}
         showsVerticalScrollIndicator
       >
-        {bookMetadata.chapters?.map(
-          (chapter: ChapterMetadata, index: number) => {
-            const chapterProgress = progressMap[chapter.id]?.percentage || 0;
-            const isCompleted = chapterProgress === 100;
-            const isStarted = chapterProgress > 0 && chapterProgress < 100;
+        {bookMetadata.chapters?.map((chapter: ChapterMetadata) => {
+          const chapterProgress = progressMap[chapter.id]?.percentage || 0;
+          const isCompleted = chapterProgress === 100;
+          const isStarted = chapterProgress > 0 && chapterProgress < 100;
 
-            return (
-              <TouchableOpacity
-                key={chapter.id}
-                style={styles.chapterCard}
-                onPress={() => handleChapterPress(chapter.id)}
-                activeOpacity={0.7}
-              >
-                <View style={styles.chapterHeader}>
-                  <View style={styles.chapterInfo}>
-                    <Text style={styles.chapterNumber}>
-                      Kapitel {chapter.chapterNumber}
-                    </Text>
-                    <Text style={styles.chapterTitle} numberOfLines={2}>
-                      {chapter.titleGerman}
-                    </Text>
+          return (
+            <TouchableOpacity
+              key={chapter.id}
+              style={styles.chapterCard}
+              onPress={() => handleChapterPress(chapter.id)}
+              activeOpacity={0.7}
+            >
+              <View style={styles.chapterHeader}>
+                <View style={styles.chapterInfo}>
+                  <Text style={styles.chapterNumber}>
+                    Kapitel {chapter.chapterNumber}
+                  </Text>
+                  <Text style={styles.chapterTitle} numberOfLines={2}>
+                    {chapter.titleGerman}
+                  </Text>
+                  {chapter.titleEnglish !== chapter.titleGerman && (
                     <Text style={styles.chapterSubtitle} numberOfLines={1}>
                       {chapter.titleEnglish}
                     </Text>
-                  </View>
-
-                  <View style={styles.chapterMeta}>
-                    <Text style={styles.wordCount}>
-                      {chapter.wordCount} words
-                    </Text>
-                    {isCompleted && (
-                      <View style={styles.completedBadge}>
-                        <Text style={styles.completedText}>✓</Text>
-                      </View>
-                    )}
-                    {isStarted && !isCompleted && (
-                      <View style={styles.inProgressBadge}>
-                        <Text style={styles.inProgressText}>
-                          {Math.round(chapterProgress)}%
-                        </Text>
-                      </View>
-                    )}
-                  </View>
+                  )}
                 </View>
 
-                {/* Progress bar - always visible */}
-                <View style={styles.progressBarContainer}>
-                  <View
-                    style={[
-                      styles.progressBarFill,
-                      {
-                        width: `${chapterProgress}%`,
-                        backgroundColor: isCompleted
-                          ? colors.progress.complete
-                          : colors.progress.fill,
-                      },
-                    ]}
-                  />
+                <View style={styles.chapterMeta}>
+                  <Text style={styles.wordCount}>
+                    {chapter.wordCount} words
+                  </Text>
+                  {isCompleted && (
+                    <View style={styles.completedBadge}>
+                      <Text style={styles.completedText}>✓</Text>
+                    </View>
+                  )}
+                  {isStarted && !isCompleted && (
+                    <View style={styles.inProgressBadge}>
+                      <Text style={styles.inProgressText}>
+                        {Math.round(chapterProgress)}%
+                      </Text>
+                    </View>
+                  )}
                 </View>
-              </TouchableOpacity>
-            );
-          },
-        )}
+              </View>
+
+              {/* Progress bar - always visible */}
+              <View style={styles.progressBarContainer}>
+                <View
+                  style={[
+                    styles.progressBarFill,
+                    {
+                      width: `${chapterProgress}%`,
+                      backgroundColor: isCompleted
+                        ? colors.progress.complete
+                        : colors.progress.fill,
+                    },
+                  ]}
+                />
+              </View>
+            </TouchableOpacity>
+          );
+        })}
       </ScrollView>
     </SafeAreaView>
   );

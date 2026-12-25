@@ -5,27 +5,39 @@
  */
 
 import React from 'react';
-import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Animated } from 'react-native';
+import { View, Text, StyleSheet, ScrollView, Animated } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import type { StackNavigationProp } from '@react-navigation/stack';
-import { getAllStoryMetadata } from '@fable/core';
+import { calculateBookProgress, useAllProgress } from '@fable/core';
 import type { StoryMetadata } from '@fable/core';
-import { colors, typography, spacing, animations, animationConfigs } from '@fable/design-system';
+import { typography, animationConfigs } from '@fable/design-system';
 import { StoryCard } from '../components/StoryCard';
-import { useAllProgress, calculateBookProgress } from '../hooks/useProgress';
+import { createThemedStyles } from '../config/styles';
+import { useAnalytics, useTheme } from '../context/SDKContext';
+import { useStories } from '../services/StoryProvider';
+import { trackScreenView } from '../utils/analytics';
 import type { RootStackParamList } from '../navigation/types';
 
 type NavigationProp = StackNavigationProp<RootStackParamList, 'StoryList'>;
 
 export function StoryListScreen() {
   const navigation = useNavigation<NavigationProp>();
-  const storyMetadata = getAllStoryMetadata();
+  const styles = useStyles();
+  const analytics = useAnalytics();
+  const { appName, hideDefaultBranding } = useTheme().branding ?? {};
+  const title = hideDefaultBranding && appName === 'Fable' ? '' : appName;
+  const { stories: storyMetadata } = useStories();
   const { progressMap } = useAllProgress();
 
+  React.useEffect(() => {
+    trackScreenView(analytics, 'StoryList');
+  }, []);
+
   // Animation refs for staggered entrance
-  const animatedValues = React.useRef(
-    storyMetadata.map(() => new Animated.Value(0))
-  ).current;
+  const animatedValues = React.useMemo(
+    () => storyMetadata.map(() => new Animated.Value(0)),
+    [storyMetadata.length]
+  );
 
   React.useEffect(() => {
     // Only animate first 6 cards
@@ -56,7 +68,7 @@ export function StoryListScreen() {
 
     if (story.isMultiChapter && story.chapters) {
       const chapterIds = story.chapters.map(ch => ch.id);
-      progress = calculateBookProgress(story.id, chapterIds, progressMap);
+      progress = calculateBookProgress(chapterIds, progressMap);
     } else {
       progress = progressMap[story.id]?.percentage || 0;
     }
@@ -83,7 +95,7 @@ export function StoryListScreen() {
     <View style={styles.container}>
       {/* Header */}
       <View style={styles.header}>
-        <Text style={styles.headerTitle}>Fable</Text>
+        <Text style={styles.headerTitle}>{title}</Text>
       </View>
 
       {/* Story List */}
@@ -124,7 +136,7 @@ export function StoryListScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(({ colors, spacing, fonts }) => StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: colors.background.secondary,
@@ -138,7 +150,7 @@ const styles = StyleSheet.create({
     borderBottomColor: colors.divider,
   },
   headerTitle: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: typography.sizes.headingLarge,
     color: colors.text.primary,
     letterSpacing: typography.letterSpacing.tight,
@@ -154,4 +166,4 @@ const styles = StyleSheet.create({
   cardWrapper: {
     marginBottom: spacing.md,
   },
-});
+}));

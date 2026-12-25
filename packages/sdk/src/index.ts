@@ -6,6 +6,9 @@
 // Main component
 export { FableSDK } from './FableSDK';
 
+// Hooks
+export { useSDKContext, useAnalytics, useTheme } from './context/SDKContext';
+
 // Types
 export type {
   FableSDKProps,

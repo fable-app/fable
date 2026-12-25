@@ -1,505 +1,715 @@
 {
   "id": "alice-im-wunderland-ch7",
-  "titleGerman": "Eine verrückte Teegesellschaft",
-  "titleEnglish": "A Mad Tea-Party",
+  "titleGerman": "Siebentes Kapitel",
+  "titleEnglish": "Chapter Seven",
   "author": "Lewis Carroll",
-  "wordCount": 2219,
+  "wordCount": 2143,
   "difficulty": "B2",
   "sentences": [
     {
       "id": 1,
-      "german": "Vor dem Haus war unter einem Baum ein Tisch gedeckt, und der Märzhase und der Hutmacher tranken dort Tee; zwischen ihnen saß fest schlafend eine Haselmaus und die beiden anderen benutzten sie als Polster, in - dem sie ihre Ellbogen auf sie stützten und sich über ihren Kopf hinweg unterhielten.",
-      "english": "A table was set under a tree in front of the house, and the March Hare and the Hatter were drinking tea there; between them sat a dormouse fast asleep, and the two others used it as a cushion, resting their elbows on it and talking over its head."
+      "german": "Die tolle Theegesellschaft.",
+      "english": "The Mad Tea Party."
     },
     {
       "id": 2,
-      "german": "„Sehr unbequem für die Haselmaus,“ dachte Alice.",
-      "english": "\"Very uncomfortable for the dormouse,\" thought Alice."
+      "german": "Vor dem Hause stand ein gedeckter Theetisch, an welchem der Faselhase und der Hutmacher saßen; ein Murmelthier saß zwischen ihnen, fest eingeschlafen, und die beiden Andern benutzten es als Kissen, um ihre Ellbogen darauf zu stützen, und redeten über seinem Kopfe mit einander.",
+      "english": "In front of the house stood a table laid for tea, at which the March Hare and the Hatter were sitting; a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion to rest their elbows on, and talking to each other over its head."
     },
     {
       "id": 3,
-      "german": "„Da sie jedoch schläft, nehme ich an, daß es ihr nichts ausmacht.“ Der Tisch war groß, aber alle drei drängten sich an einer Ecke zusammen.",
-      "english": "\"But since it is sleeping, I suppose it doesn't mind.\" The table was large, but all three were crowded together at one corner."
+      "german": "»Sehr unbequem für das Murmelthier,« dachte Alice; »nun, da es schläft, wird es sich wohl nichts daraus machen.«",
+      "english": "\"Very uncomfortable for the Dormouse,\" thought Alice; \"but as it is asleep, I suppose it does not mind.\""
     },
     {
       "id": 4,
-      "german": "„Kein Platz!",
-      "english": "\"No room!"
+      "german": "Der Tisch war groß, aber die Drei saßen dicht zusammengedrängt an einer Ecke: »Kein Platz!",
+      "english": "The table was large, but the three were sitting crowded together at one corner: \"No room!"
     },
     {
       "id": 5,
-      "german": "Kein Platz!“ riefen sie, als sie Alice kommen sahen.",
-      "english": "No room!\" they shouted when they saw Alice coming."
+      "german": "Kein Platz!« riefen sie aus, sobald sie Alice kommen sahen.",
+      "english": "No room!\" they cried as soon as they saw Alice coming."
     },
     {
       "id": 6,
-      "german": "„Hier ist genug Platz!“ sagte Alice ungehalten und setzte sich in einen gro- ßen Lehnstuhl an einem Ende des Tisches.",
-      "english": "\"There's plenty of room!\" said Alice crossly, and sat down in a large armchair at one end of the table."
+      "german": "»Ueber und über genug Platz!« sagte Alice unwillig und setzte sich in einen großen Armstuhl am Ende des Tisches.",
+      "english": "\"There is more than enough room!\" said Alice indignantly and sat down in a large armchair at the end of the table."
     },
     {
       "id": 7,
-      "german": "„Nimm dir etwas Wein,“ sagte der Märzhase in ermunterndem Ton.",
-      "english": "\"Take some wine,\" said the March Hare in an encouraging tone."
+      "german": "»Ist dir etwas Wein gefällig?« nöthigte sie der Faselhase.",
+      "english": "\"Would you like some wine?\" the March Hare urged her."
     },
     {
       "id": 8,
-      "german": "Alice blickte über den ganzen Tisch, aber es stand nichts als Tee darauf.",
-      "english": "Alice looked all over the table, but there was nothing but tea on it."
+      "german": "Alice sah sich auf dem ganzen Tische um, aber es war nichts als Thee darauf.",
+      "english": "Alice looked all round the table, but there was nothing on it but tea."
     },
     {
       "id": 9,
-      "german": "„Ich sehe keinen Wein,“ bemerkte sie.",
-      "english": "\"I don't see any wine,\" she remarked."
+      "german": "»Ich sehe keinen Wein,« bemerkte sie.",
+      "english": "\"I do not see any wine,\" she remarked."
     },
     {
       "id": 10,
-      "german": "„Es gibt keinen,“ sagte der Märzhase.",
-      "english": "\"There isn't any,\" said the March Hare."
+      "german": "»Es ist keiner hier,« sagte der Faselhase.",
+      "english": "\"There is none here,\" said the March Hare."
     },
     {
       "id": 11,
-      "german": "„Dann war es nicht sehr höflich von Ihnen, welchen anzubieten,“ erwiderte Alice verärgert.",
-      "english": "\"Then it wasn't very polite of you to offer it,\" Alice replied angrily."
+      "german": "»Dann war es gar nicht höflich von dir, mir welchen anzubieten,« sagte Alice ärgerlich.",
+      "english": "\"Then it was not at all polite of you to offer me some,\" said Alice angrily."
     },
     {
       "id": 12,
-      "german": "„Es war nicht sehr höflich von dir, dich hinzusetzen, ohne eingeladen zu sein,“ sagte der Märzhase.",
-      "english": "\"It wasn't very polite of you to sit down without being invited,\" said the March Hare."
+      "german": "»Es war gar nicht höflich von dir, dich ungebeten herzusetzen,« sagte der Faselhase.",
+      "english": "\"It was not at all polite of you to sit down here uninvited,\" said the March Hare."
     },
     {
       "id": 13,
-      "german": "„Ich wußte nicht, daß es Ihr Tisch ist,“ versetzte Alice, „er ist für viel mehr als drei gedeckt.“ „Deine Haare müssen geschnitten werden,“ sagte der Hutmacher.",
-      "english": "\"I didn't know it was your table,\" said Alice, \"it’s set for much more than three.\""
+      "german": "»Ich wußte nicht, das es dein Tisch ist; er ist für viel mehr als drei gedeckt.«",
+      "english": "\"I did not know that it was your table; it is laid for many more than three.\""
     },
     {
       "id": 14,
-      "german": "Er hatte Alice mit großer Neugier betrach- tet, und dies waren seine ersten Worte.",
+      "german": "»Dein Haar muß verschnitten werden,« sagte der Hutmacher.",
       "english": "\"Your hair needs cutting,\" said the Hatter."
     },
     {
       "id": 15,
-      "german": "„Sie sollten lernen, keine persönlichen Bemerkungen zu machen,“ sagte Alice mit einiger Strenge.",
-      "english": "He had been looking at Alice with great curiosity, and these were his first words."
+      "german": "Er hatte Alice eine Zeit lang mit großer Neugierde angesehen, und dies waren seine ersten Worte.",
+      "english": "He had been looking at Alice for some time with great curiosity, and these were his first words."
     },
     {
       "id": 16,
-      "german": "„Das ist sehr unhöflich.“ Der Hutmacher riß seine Augen sehr weit auf, als er dies hörte, aber alles was er sagte war: „Warum gleicht ein Rabe einem Schreibtisch?“ „So, jetzt werden wir ein bißchen Spaß haben!“ dachte Alice.",
-      "english": "\"That is very rude.\" The Hatter's eyes widened very much when he heard this, but all he said was, \"Why is a raven like a writing desk?\" \"Now we will have a little fun!\" thought Alice."
+      "german": "»Du solltest keine persönlichen Bemerkungen machen,« sagte Alice mit einer gewissen Strenge, »es ist sehr grob.«",
+      "english": "\"You should not make personal remarks,\" said Alice with a certain severity, \"it is very rude.\""
     },
     {
       "id": 17,
-      "german": "„Ich bin froh, daß sie mit Rätselraten angefan- gen haben – ich glaube, das kann ich erraten,“ fügte sie laut hinzu.",
-      "english": "\"I'm glad they started with riddles - I think I can guess that,\" she added aloud."
+      "german": "Der Hutmacher riß die Augen weit auf, als er dies hörte; aber er sagte weiter nichts als: »Warum ist ein Rabe wie ein Reitersmann?«",
+      "english": "The Hatter opened his eyes wide when he heard this; but all he said was: \"Why is a raven like a horseman?\""
     },
     {
       "id": 18,
-      "german": "„Meinst du, daß du denkst, du könntest die Antwort herausfinden?“ fragte der Märzhase.",
-      "english": "\"Do you think you think you could figure out the answer?\" asked the March Hare."
+      "german": "»Ei, jetzt wird es Spaß geben,« dachte Alice.",
+      "english": "\"Oh, now we shall have some fun,\" thought Alice."
     },
     {
       "id": 19,
-      "german": "„Genau das,“ sagte Alice.",
-      "english": "\"Exactly that,\" said Alice."
+      "german": "»Ich bin so froh, daß sie anfangen Räthsel aufzugeben – Ich glaube, das kann ich rathen,« fuhr sie laut fort.",
+      "english": "\"I am so glad they are starting to ask riddles – I think I can guess that,\" she went on aloud."
     },
     {
       "id": 20,
-      "german": "„Dann solltest du sagen, was du meinst,“ fuhr der Märzhase fort.",
-      "english": "\"Then you should say what you mean,\" the March Hare continued."
+      "german": "»Meinst du, daß du die Antwort dazu finden kannst?« fragte der Faselhase.",
+      "english": "\"Do you mean that you can find the answer to it?\" asked the March Hare."
     },
     {
       "id": 21,
-      "german": "„Das tu ich ja,“ erwiderte Alice hastig, „wenigstens – wenigstens meine ich, was ich sage – das ist schließlich dasselbe.“ „Kein bißchen dasselbe!“ sagte der Hutmacher.",
-      "english": "\"I am,\" Alice replied hastily, \"at least - at least I mean what I say - that's the same after all.\" \"Not a bit the same!\" said the Hatter."
+      "german": "»Ja, natürlich,« sagte Alice.",
+      "english": "\"Yes, of course,\" said Alice."
     },
     {
       "id": 22,
-      "german": "„Dann könntest du ja ebensogut sagen: ,Ich sehe, was ich esse' sei dasselbe wie ,ich esse, was ich sehe´!“ „Du könntest ebensogut sagen,“ fügte der Märzhase hinzu, „daß ,ich mag, was ich bekomme´ dasselbe sei wie ,ich bekomme, was ich mag´!“ „Du könntest ebensogut sagen,“ ergänzte die Haselmaus, die im Schlaf zu sprechen schien, „daß ,ich lebe, wenn ich schlafe´ dasselbe sei wie ,ich schlafe, wenn ich lebe´!“ „Bei dir ist es dasselbe!“ sagte der Hutmacher; hier brach das Gespräch ab und die Gesellschaft saß eine Minute schweigend da, während Alice sich alles durch den Kopf gehen ließ, was sie über Raben und Schreib-tische wußte, und das war nicht viel.",
-      "english": "\"Then you might as well say: 'I see what I eat' is the same as 'I eat what I see'!\" \"You might as well say,\" the March Hare added, \"that 'I like what I get' is the same as 'I get what I like'!\" \"You might as well say,\" added the Dormouse, who seemed to be speaking in his sleep, \"that 'I live when I sleep' is the same as 'I sleep when I live'!\" \"With you, it's the same!\" said the Hatter; here the conversation broke off and the company sat in silence for a minute, while Alice let everything she knew about ravens and writing desks go through her mind, and that wasn't much."
+      "german": "»Dann solltest du sagen, was du meinst,« sprach der Hase weiter.",
+      "english": "\"Then you should say what you mean,\" the Hare went on."
     },
     {
       "id": 23,
-      "german": "Der Hutmacher unterbrach als erster die Stille.",
-      "english": "The Hatter was the first to break the silence."
+      "german": "»Das thue ich ja,« warf Alice schnell ein, »wenigstens – wenigstens meine ich, was ich sage – und das ist dasselbe.«",
+      "english": "\"But I do,\" Alice put in quickly, \"at least – at least I mean what I say – and that is the same thing.\""
     },
     {
       "id": 24,
-      "german": "„Den wievielten haben wir heute?“ fragte er an Alice ge - wandt; er hatte seine Uhr aus der Tasche gezogen und schaute unruhig auf sie, wobei er sie ab und zu schüt - telte und an sein Ohr hielt.",
-      "english": "\"What day of the month is it today?\" he asked, turning to Alice; he had pulled his watch out of his pocket and was looking at it restlessly, shaking it from time to time and holding it to his ear."
+      "german": "»Nicht im Geringsten dasselbe!« sagte der Hutmacher.",
+      "english": "\"Not the same thing at all!\" said the Hatter."
     },
     {
       "id": 25,
-      "german": "Alice dachte ein wenig nach und sagte dann: „Den vierten.“ „Zwei Tage geht sie falsch!“ seufzte der Hutmacher.",
-      "english": "Alice thought for a moment and then said, \"The fourth.\" \"It’s been wrong for two days!\" sighed the Hatter."
+      "german": "»Wie, du könntest eben so gut behaupten, daß »ich sehe, was ich esse« dasselbe ist wie »ich esse, was ich sehe.«",
+      "english": "\"Why, you might just as well say that 'I see what I eat' is the same as 'I eat what I see.'"
     },
     {
       "id": 26,
-      "german": "„Ich habe dir gleich gesagt, daß Butter dem Uhrwerk schadet!“ fügte er hinzu und sah den Märzhasen wütend an.",
-      "english": "\"I told you right away that butter damages the mechanism!\" he added, glaring at the March Hare."
+      "german": "»Du könntest auch behaupten,« fügte der Faselhase hinzu, »ich mag, was ich kriege« sei dasselbe wie »ich kriege, was ich mag!«",
+      "english": "\"You might also say,\" added the March Hare, \"that 'I like what I get' is the same as 'I get what I like!'"
     },
     {
       "id": 27,
-      "german": "„Es war die beste Butter,“ erwiderte der Märzhase kleinlaut.",
-      "english": "\"It was the best butter,\" the March Hare replied meekly."
+      "german": "»Du könntest eben so gut behaupten,« fiel das Murmelthier ein, das im Schlafe zu sprechen schien, »ich athme, wenn ich schlafe« sei dasselbe wie »ich schlafe, wenn ich athme!«",
+      "english": "\"You might just as well say,\" put in the Dormouse, which seemed to be talking in its sleep, \"that 'I breathe when I sleep' is the same as 'I sleep when I breathe!'\""
     },
     {
       "id": 28,
-      "german": "„Ja, aber es müssen auch einige Krümel hineingeraten sein,“ knurrte der Hutmacher, „du hättest nicht das Brotmesser dazu nehmen sollen.“ Der Märzhase nahm die Uhr und sah sie düster an; dann tauchte er sie in seine Teetasse und betrachtete sie wieder, aber ihm fiel nichts Besseres ein, als seine letzte Bemerkung zu wiederholen: „Es war doch die beste Butter.“ Alice hatte voller Neugier über seine Schulter geblickt.",
-      "english": "\"Yes, but some crumbs must have gotten in,\" grumbled the Hatter, \"you shouldn't have used the bread knife.\" The March Hare took the watch and looked at it gloomily; then he dipped it into his teacup and looked at it again, but he couldn't think of anything better than to repeat his last remark: \"It was the best butter.\" Alice had looked over his shoulder with great curiosity."
+      "german": "»Es ist dasselbe bei dir,« sagte der Hutmacher, und damit endigte die Unterhaltung, und die Gesellschaft saß einige Minuten schweigend, während Alice Alles durchdachte, was sie je von Raben und Reitersmännern gehört hatte, und das war nicht viel.",
+      "english": "\"It is the same with you,\" said the Hatter, and with that the conversation ended, and the company sat in silence for some minutes, while Alice thought over everything she had ever heard about ravens and horsemen, and that was not much."
     },
     {
       "id": 29,
-      "german": "„Was für eine komische Uhr!“ bemerkte sie.",
-      "english": "\"What a funny watch!\" she remarked."
+      "german": "Der Hutmacher brach das Schweigen zuerst.",
+      "english": "The Hatter was the first to break the silence."
     },
     {
       "id": 30,
-      "german": "„Sie zeigt die Tage des Monats an und nicht, wie spät es ist!“ „Warum sollte sie?“ murrte der Hutmacher.",
-      "english": "\"It tells the days of the month and not what time it is!\" \"Why should it?\" grumbled the Hatter."
+      "german": "»Den wievielsten haben wir heute?« sagte er, sich an Alice wendend; er hatte seine Uhr aus der Tasche genommen, sah sie unruhig an, schüttelte sie hin und her und hielt sie an's Ohr.",
+      "english": "\"What day of the month is it today?\" he said, turning to Alice; he had taken his watch out of his pocket, looked at it uneasily, shook it to and fro and held it to his ear."
     },
     {
       "id": 31,
-      "german": "„Zeigt deine vielleicht das Jahr an?“ „Natürlich nicht,“ versetzte Alice schlagfertig, „weil es nämlich eine so lange Zeit dasselbe Jahr bleibt.“ „Was genau der Fall bei meiner ist,“ sagte der Hutmacher.",
-      "english": "\"Does yours perhaps indicate the year?\" \"Of course not,\" Alice replied wittily, \"because it stays the same year for such a long time.\" \"Which is exactly the case with mine,\" said the Hatter."
+      "german": "Alice besann sich ein wenig und sagte: »Den vierten.«",
+      "english": "Alice thought for a little and said: \"The fourth.\""
     },
     {
       "id": 32,
-      "german": "Alice war schrecklich verwirrt.",
-      "english": "Alice was terribly confused."
+      "german": "»Zwei Tage falsch!« seufzte der Hutmacher.",
+      "english": "\"Two days wrong!\" sighed the Hatter."
     },
     {
       "id": 33,
-      "german": "Die Bemerkung des Hutmachers schien ihr keinerlei Sinn zu enthalten, und doch war sie zweifellos sprachlich korrekt.",
-      "english": "The Hatter's remark seemed to contain no sense at all, and yet it was undoubtedly linguistically correct."
+      "german": "»Ich sagte dir ja, daß Butter das Werk verderben würde,« setzte er hinzu, indem er den Hasen ärgerlich ansah.",
+      "english": "\"I told you that butter would ruin the works,\" he added, looking angrily at the Hare."
     },
     {
       "id": 34,
-      "german": "„Ich verstehe Sie nicht ganz,“ sagte sie so höflich, wie sie konnte.",
-      "english": "\"I don't quite understand you,\" she said as politely as she could."
+      "german": "»Es war die beste Butter,« sagte der Faselhase demüthig.",
+      "english": "\"It was the best butter,\" said the March Hare humbly."
     },
     {
       "id": 35,
-      "german": "„Die Haselmaus ist wieder eingeschlafen,“ sagte der Hutmacher und goß ihr ein wenig heißen Tee auf die Nase.",
-      "english": "\"The dormouse has fallen asleep again,\" said the Hatter, pouring a little hot tea on its nose."
+      "german": "»Ja, aber es muß etwas Krume mit hinein gerathen sein,« brummte der Hutmacher; »du hättest sie nicht mit dem Brodmesser hinein thun sollen.«",
+      "english": "\"Yes, but some crumbs must have got in with it,\" grumbled the Hatter; \"you should not have put it in with the bread knife.\""
     },
     {
       "id": 36,
-      "german": "Die Haselmaus schüttelte unwillig den Kopf und sagte, ohne die Augen zu öffnen: „Natürlich, natürlich: ge - nau das, was ich gerade eben selber sagen wollte.“ „Hast du schon das Rätsel gelöst?“ fragte der Hutmacher und wandte sich wieder Alice zu.",
-      "english": "The dormouse shook its head unwillingly and said, without opening its eyes: \"Of course, of course: exactly what I was just about to say.\" \"Have you solved the riddle yet?\" asked the Hatter, turning back to Alice."
+      "german": "Der Faselhase nahm die Uhr und betrachtete sie trübselig; dann tunkte er sie in seine Tasse Thee und betrachtete sie wieder, aber es fiel ihm nichts Besseres ein, als seine erste Bemerkung: »Es war wirklich die beste Butter.«",
+      "english": "The March Hare took the watch and looked at it gloomily; then he dipped it into his cup of tea and looked at it again, but he could think of nothing better than his first remark: \"It really was the best butter.\""
     },
     {
       "id": 37,
-      "german": "„Nein, ich gebe es auf,“ antwortete Alice.",
-      "english": "\"No, I give up,\" replied Alice."
+      "german": "Alice hatte ihm neugierig über die Schulter gesehen.",
+      "english": "Alice had been looking over his shoulder with curiosity."
     },
     {
       "id": 38,
-      "german": "„Wie heißt die Lösung?“ „Ich habe nicht die geringste Idee,“ sagte der Hutmacher.",
-      "english": "\"What is the solution?\" \"I haven't the slightest idea,\" said the Hatter."
+      "german": "»Was für eine komische Uhr!« sagte sie.",
+      "english": "\"What a funny watch!\" she said."
     },
     {
       "id": 39,
-      "german": "„Ich auch nicht,“ sagte der Märzhase.",
-      "english": "\"Neither have I,\" said the March Hare."
+      "german": "»Sie zeigt das Datum, und nicht wie viel Uhr es ist!«",
+      "english": "\"It shows the date and not what time it is!\""
     },
     {
       "id": 40,
-      "german": "Alice seufzte müde.",
-      "english": "Alice sighed wearily."
+      "german": "»Warum sollte sie?« brummte der Hase; »zeigt deine Uhr, welches Jahr es ist?«",
+      "english": "\"Why should it?\" grumbled the Hare; \"does your watch show what year it is?\""
     },
     {
       "id": 41,
-      "german": "„Ich glaube, Sie könnten etwas Besseres mit der Zeit anfangen,“ sagte sie, „als sie mit Rätseln zu verschwenden, die keine Lösung haben.“ „Wenn du die Zeit so gut kenntest wie ich,“ sagte der Hutmacher, „würdest du nicht so von ihr sprechen.“ „Ich weiß nicht, was Sie meinen,“ sagte Alice.",
-      "english": "\"I think you could do something better with your time,\" she said, \"than waste it on riddles that have no solution.\" \"If you knew time as well as I do,\" said the Hatter, \"you wouldn't speak of it that way.\" \"I don't know what you mean,\" said Alice."
+      "german": "»Natürlich nicht,« antwortete Alice schnell, »weil es so lange hintereinander dasselbe Jahr bleibt.«",
+      "english": "\"Of course not,\" answered Alice quickly, \"because it stays the same year for such a long time together.\""
     },
     {
       "id": 42,
-      "german": "„Natürlich weißt du's nicht!“ sagte der Hutmacher und warf geringschätzig den Kopf zurück.",
-      "english": "\"Of course you don't!\" said the Hatter, tossing his head back contemptuously."
+      "german": "»Und so ist es gerade mit meiner,« sagte der Hutmacher.",
+      "english": "\"And that is just how it is with mine,\" said the Hatter."
     },
     {
       "id": 43,
-      "german": "„Ich darf wohl annehmen, daß du sogar noch nie mit der Zeit gesprochen hast.“ „Vielleicht nicht,“ erwiderte Alice vorsichtig, „aber wenn unsere Uhr die Stunden schlägt –“ „Ah!",
-      "english": "\"I may assume that you've never even spoken to Time.\" \"Maybe not,\" Alice replied cautiously, \"but when our clock strikes the hours—\" \"Ah!"
+      "german": "Alice war ganz verwirrt.",
+      "english": "Alice was quite confused."
     },
     {
       "id": 44,
-      "german": "Das erklärt alles,“ unterbrach sie der Hutmacher.",
-      "english": "That explains everything,\" interrupted the Hatter."
+      "german": "Die Erklärung des Hutmachers schien ihr gar keinen Sinn zu haben, und doch waren es deutlich gesprochne Worte.",
+      "english": "The Hatter's explanation seemed to her to have no sense at all, and yet the words were clearly spoken."
     },
     {
       "id": 45,
-      "german": "„Schläge läßt sich die Zeit nicht gefallen.",
-      "english": "\"Time won't stand for strikes."
+      "german": "»Ich verstehe dich nicht ganz,« sagte sie, so höflich sie konnte.",
+      "english": "\"I do not quite understand you,\" she said, as politely as she could."
     },
     {
       "id": 46,
-      "german": "Wenn du je- doch mit ihr auf gutem Fuß stehst, macht sie fast alles was du willst mit der Uhr.",
-      "english": "If you ever get on good terms with her, she will do almost anything you want with the clock."
+      "german": "»Das Murmelthier schläft schon wieder,« sagte der Hutmacher, und goß ihm etwas heißen Thee auf die Nase.",
+      "english": "\"The Dormouse is asleep again,\" said the Hatter, and poured a little hot tea on its nose."
     },
     {
       "id": 47,
-      "german": "Nimm zum Beispiel an, es ist neun Uhr morgens – Zeit, zur Schule zu gehen: du brauchst der Zeit bloß ein Wörtchen zuzuflüstern, und schon rennen die Zeiger herum wie im Fluge!",
-      "english": "Just suppose it’s nine o’clock in the morning – time to go to school: you only need to whisper a word to the time, and the hands will start running around like in flight!"
+      "german": "Das Murmelthier schüttelte ungeduldig den Kopf und sagte, ohne die Augen aufzuthun: »Freilich, freilich, das wollte ich eben auch bemerken.«",
+      "english": "The Dormouse shook its head impatiently and said, without opening its eyes: \"Of course, of course, that is just what I was going to remark myself.\""
     },
     {
       "id": 48,
-      "german": "Halb zwei – Zeit zum Mittagessen!“ („Ich wünschte nur, es wäre soweit,“ flüsterte der Märzhase vor sich hin.) „Das wäre freilich großartig,“ sagte Alice nachdenklich, „aber, wissen Sie – ich wäre noch nicht hungrig.“ „Vielleicht nicht sofort,“ sagte der Hutmacher, „aber du könntest es so lange halb zwei sein lassen, wie du willst.“ „Machen Sie das hier so?“ fragte Alice.",
-      "english": "Half-past one – time for lunch!” (“I only wish it were so,” whispered the March Hare to himself.) “That would indeed be great,” said Alice thoughtfully, “but, you know – I’m not hungry yet.” “Maybe not right away,” said the Mad Hatter, “but you could let it be half-past one for as long as you want.” “Is that how it is done here?” asked Alice."
+      "german": "»Hast du das Räthsel schon gerathen?« wandte sich der Hutmacher an Alice.",
+      "english": "\"Have you guessed the riddle yet?\" the Hatter asked, turning to Alice."
     },
     {
       "id": 49,
-      "german": "Der Hutmacher schüttelte betrübt den Kopf.",
-      "english": "The Mad Hatter shook his head sadly."
+      "german": "»Nein, ich gebe es auf,« antwortete Alice; »was ist die Antwort?«",
+      "english": "\"No, I give up,\" answered Alice; \"what is the answer?\""
     },
     {
       "id": 50,
-      "german": "„Nicht ich!“ antwortete er.",
-      "english": "“Not me!” he replied."
+      "german": "»Davon habe ich nicht die leiseste Ahnung,« sagte der Hutmacher.",
+      "english": "\"I have not the faintest idea,\" said the Hatter."
     },
     {
       "id": 51,
-      "german": "„Wir hatten im März Streit – gerade bevor er verrückt wurde –“ (er deutete mit dem Teelöffel auf den Märzhasen) „– es war beim großen Kon- zert, das die Herzkönigin veranstaltete, und ich mußte singen.",
-      "english": "“We had a quarrel in March – just before he went mad –” (he pointed with the teaspoon at the March Hare) “– it was at the big concert that the Queen of Hearts held, and I had to sing."
+      "german": "»Ich auch nicht,« sagte der Faselhase.",
+      "english": "\"Nor I,\" said the March Hare."
     },
     {
       "id": 52,
-      "german": ",Flimmre, flimmre, Fledermaus, Worauf willst du denn hinaus?´ Vielleicht kennst du das Lied?“ „Etwas ähnliches habe ich schon mal gehört,“ sagte Alice.",
-      "english": "‘Twinkle, twinkle, bat, what are you getting at?’ Maybe you know the song?” “I’ve heard something similar before,” said Alice."
+      "german": "Alice seufzte verstimmt.",
+      "english": "Alice sighed in annoyance."
     },
     {
       "id": 53,
-      "german": "„Es geht nämlich so weiter,“ fuhr der Hutmacher fort: „Schwebst mit hochgemutem Sinn Wie ein Teetablett dahin.",
-      "english": "“It goes on like this,” continued the Mad Hatter: “Float along with a high-spirited mind like a tea tray."
+      "german": "»Ich dächte, ihr könntet die Zeit besser anwenden,« sagte sie, »als mit Räthseln, die keine Auflösung haben.«",
+      "english": "\"I should think you could use the time better,\" she said, \"than with riddles that have no answer.\""
     },
     {
       "id": 54,
-      "german": "Flimmre, flimmre –“ Hier schüttelte sich die Haselmaus und fing an, im Schlaf zu singen: „Flimmre, flimmre, flimmre, flimmre –“ und hörte nicht wieder auf, so daß man sie zwicken mußte, um sie zum Schweigen zu bringen.",
-      "english": "Twinkle, twinkle –” Here the Dormouse shook himself and began to sing in his sleep: “Twinkle, twinkle, twinkle, twinkle –” and wouldn’t stop, so that they had to pinch him to make him quiet."
+      "german": "»Wenn du die Zeit so gut kenntest wie ich,« sagte der Hutmacher, »würdest du nicht davon reden, wie wir sie anwenden, sondern wie sie uns anwendet.«",
+      "english": "\"If you knew Time as well as I do,\" said the Hatter, \"you would not talk of how we use her, but of how she uses us.\""
     },
     {
       "id": 55,
-      "german": "„Also, ich hatte kaum die erste Strophe beendet,“ sagte der Hutma- cher, „als die Königin losbrüllte: ,Er will nur die Zeit totschlagen!",
-      "english": "“Well, I had hardly finished the first verse,” said the Mad Hatter, “when the Queen roared: ‘He just wants to kill time!"
+      "german": "»Ich weiß nicht, was du meinst,« sagte Alice.",
+      "english": "\"I do not know what you mean,\" said Alice."
     },
     {
       "id": 56,
-      "german": "Herunter mit seinem Kopf!´“ „Wie schrecklich barbarisch!“ rief Alice.",
-      "english": "Off with his head!’” “How terribly barbaric!” cried Alice."
+      "german": "»Natürlich kannst du das nicht wissen!« sagte der Hutmacher, indem er den Kopf verächtlich in die Höhe warf.",
+      "english": "\"Of course you cannot know that!\" said the Hatter, tossing his head contemptuously."
     },
     {
       "id": 57,
-      "german": "„Und seitdem,“ fuhr der Hutmacher traurig fort, „erfüllt die Zeit mir keine Bitte mehr.",
-      "english": "“And since then,” the Mad Hatter continued sadly, “time has not granted me any requests."
+      "german": "»Du hast wahrscheinlich nie mit der Zeit gesprochen.«",
+      "english": "\"You have probably never spoken to Time.\""
     },
     {
       "id": 58,
-      "german": "Jetzt ist es immer sechs Uhr.“ Alice ging ein Licht auf.",
-      "english": "Now it’s always six o’clock.” A light went on for Alice."
+      "german": "»Ich glaube kaum,« erwiederte Alice vorsichtig; »aber Mama sagte gestern, ich sollte zu meiner kleinen Schwester gehen und ihr die Zeit vertreiben.«",
+      "english": "\"I hardly think so,\" Alice replied cautiously; \"but Mama said yesterday that I should go to my little sister and drive the time away for her.\""
     },
     {
       "id": 59,
-      "german": "„Ist das der Grund, weshalb hier soviel Teegeschirr hingestellt ist?“ fragte sie.",
-      "english": "“Is that the reason why so much tea set is laid out here?” she asked."
+      "german": "»So? das wird sie dir schön übel genommen haben; sie läßt sich nicht gern vertreiben.",
+      "english": "\"Did she? Time will have taken that very badly; she does not like to be driven away."
     },
     {
       "id": 60,
-      "german": "„Ja, das ist er,“ sagte der Hutmacher seufzend, „es ist immer Teezeit, und wir kommen nicht dazu, zwischen- durch das Geschirr abzuwaschen.“ „Dann rücken Sie um den Tisch herum, nehme ich an?“ sagte Alice.",
-      "english": "“Yes, that is it,” sighed the Mad Hatter, “it’s always tea time, and we don’t get a chance to wash the dishes in between.” “Then I suppose you move around the table?” said Alice."
+      "german": "Aber wenn man gut mit ihr steht, so thut sie Einem beinah Alles zu Gefallen mit der Uhr.",
+      "english": "But if you are on good terms with her, she will do almost anything you like with the clock."
     },
     {
       "id": 61,
-      "german": "„Richtig,“ sagte der Hutmacher, „immer nachdem ein Gedeck benutzt ist.“ „Aber was geschieht, wenn Sie wieder beim Anfang ankommen?“ wagte Alice zu fragen.",
-      "english": "\"Right,\" said the Hatter, \"always after a place setting has been used.\" \"But what happens when you come back to the beginning?\" Alice dared to ask."
+      "german": "Zum Beispiel, nimm den Fall, es wäre 9 Uhr Morgens, gerade Zeit, deine Stunden anzufangen, du brauchtest der Zeit nur den kleinsten Wink zu geben, schnurr! geht die Uhr herum, ehe du dich's versiehst! halb Zwei, Essenszeit!«",
+      "english": "For example, suppose it were 9 o'clock in the morning, just time to begin your lessons, you would only have to give Time the smallest hint, and whirr! round goes the clock before you know it! half past one, time for dinner!\""
     },
     {
       "id": 62,
-      "german": "„Ich schlage vor, wir reden von etwas anderem,“ unterbrach der Märzhase gähnend.",
-      "english": "\"I suggest we talk about something else,\" interrupted the March Hare, yawning."
+      "german": "(»Ich wünschte, das wäre es!« sagte der Faselhase leise für sich.)",
+      "english": "(\"I wish it were!\" said the March Hare quietly to himself.)"
     },
     {
       "id": 63,
-      "german": "„Ich werde davon ganz müde.",
-      "english": "\"I'm getting quite tired of it.\""
+      "german": "»Das wäre wirklich famos,« sagte Alice gedankenvoll, »aber dann würde ich nicht hungrig genug sein, nicht wahr?«",
+      "english": "\"That would be really splendid,\" said Alice thoughtfully, \"but then I would not be hungry enough, would I?\""
     },
     {
       "id": 64,
-      "german": "Ich bin dafür, daß uns die junge Dame eine Geschichte erzählt.“ „Ich fürchte, ich weiß keine,“ sagte Alice, von diesem Vorschlag ziemlich beunruhigt.",
-      "english": "\"I propose that the young lady tells us a story.\" \"I'm afraid I don't know any,\" said Alice, quite disturbed by this suggestion."
+      "german": "»Zuerst vielleicht nicht,« antwortete der Hutmacher, »aber es würde so lange halb Zwei bleiben, wie du wolltest.«",
+      "english": "\"Not at first, perhaps,\" answered the Hatter, \"but it would stay half past one for as long as you liked.\""
     },
     {
       "id": 65,
-      "german": "„Dann soll die Haselmaus!“ riefen beide.",
-      "english": "\"Then let the Dormouse!\" both shouted."
+      "german": "»So macht ihr es wohl hier?« fragte Alice.",
+      "english": "\"Is that how you do it here?\" asked Alice."
     },
     {
       "id": 66,
-      "german": "„Wach auf, Haselmaus!“ Und sie zwickten sie gleichzeitig von bei- den Seiten.",
-      "english": "\"Wake up, Dormouse!\" And they pinched her simultaneously from both sides."
+      "german": "Der Hutmacher schüttelte traurig den Kopf.",
+      "english": "The Hatter shook his head sadly."
     },
     {
       "id": 67,
-      "german": "Die Haselmaus öffnete langsam die Augen.",
-      "english": "The Dormouse slowly opened her eyes."
+      "german": "»Ich nicht!« sprach er.",
+      "english": "\"Not I!\" he said."
     },
     {
       "id": 68,
-      "german": "„Ich habe nicht geschlafen,“ sagte sie mit schwacher, heiserer Stimme.",
-      "english": "\"I haven't been sleeping,\" she said in a weak, hoarse voice."
+      "german": "»Wir haben uns vorige Ostern entzweit – kurz ehe er toll wurde, du weißt doch (mit seinem Theelöffel auf den Faselhasen zeigend) – es war in dem großen Concert, das die Coeur-Königin gab; ich mußte singen:",
+      "english": "\"We quarrelled last Easter – just before he went mad, you know (pointing at the March Hare with his teaspoon) – it was at the great concert given by the Queen of Hearts; I had to sing:"
     },
     {
       "id": 69,
-      "german": "„Ich habe jedes Wort gehört, das ihr Burschen gesprochen habt.“ „Erzähl' uns eine Geschichte!“ sagte der Märzhase.",
-      "english": "\"I heard every word you fellows spoke.\" \"Tell us a story!\" said the March Hare."
+      "german": "»O Papagei, o Papagei!",
+      "english": "\"O parrot, O parrot!"
     },
     {
       "id": 70,
-      "german": "„Ja, bitte,“ sagte Alice.",
-      "english": "\"Yes, please,\" said Alice."
+      "german": "Wie grün sind deine Federn!«",
+      "english": "How green are your feathers!\""
     },
     {
       "id": 71,
-      "german": "„Und mach schnell damit,“ setzte der Hutmacher hinzu, „sonst schläfst du wieder ein, bevor sie fertig ist.“ „Es waren einmal drei kleine Schwestern,“ begann die Haselmaus in großer Eile, „und sie hießen Elsie, La- cie und Tillie, und sie wohnten auf dem Grund eines Brunnens –“ „Wovon lebten sie?“ fragte Alice, die an allem, was Essen und Trinken betraf, sehr interessiert war.",
-      "english": "\"And be quick about it,\" added the Hatter, \"or you'll fall asleep again before it's finished.\" \"Once upon a time there were three little sisters,\" the Dormouse began in great haste, \"and their names were Elsie, Lacie, and Tillie, and they lived at the bottom of a well—\" \"What did they live on?\" asked Alice, who was very interested in everything that had to do with food and drink."
+      "german": "Vielleicht kennst du das Lied?«",
+      "english": "Perhaps you know the song?\""
     },
     {
       "id": 72,
-      "german": "„Sie lebten von Sirup,“ sagte die Haselmaus, nachdem sie eine Weile nachgedacht hatte.",
-      "english": "\"They lived on syrup,\" said the Dormouse, after thinking for a while."
+      "german": "»Ich habe etwas dergleichen gehört,« sage Alice.",
+      "english": "\"I have heard something like it,\" said Alice."
     },
     {
       "id": 73,
-      "german": "„Das konnten sie wohl nicht gut,“ bemerkte Alice sanft, „sie wären ja krank geworden.“ „Das waren sie auch,“ sagte die Haselmaus, „sehr krank.“ Alice versuchte, sich ein wenig solche außergewöhnliche Lebensweise vorzustellen, aber das verwirrte sie zu sehr; deshalb fuhr sie fort: „Aber warum wohnten sie auf dem Grund eines Brunnens?“ „Nimm dir noch mehr Tee,“ sagte der Märzhase mit sehr ernster Miene zu Alice.",
-      "english": "\"They probably couldn't do that well,\" Alice gently remarked, \"they would have gotten sick.\" \"They were,\" said the Dormouse, \"very sick.\" Alice tried to imagine such an extraordinary way of life, but it confused her too much; so she continued, \"But why did they live at the bottom of a well?\" \"Take some more tea,\" said the March Hare very seriously to Alice."
+      "german": "»Es geht weiter,« fuhr der Hutmacher fort:",
+      "english": "\"It goes on,\" the Hatter continued:"
     },
     {
       "id": 74,
-      "german": "„Ich hatte bisher keinen,“ erwiderte Alice verärgert, „da kann ich nicht mehr nehmen.“ „Du meinst, du kannst nicht weniger nehmen,“ sagte der Hutmacher, „es ist sehr leicht, mehr als nichts zu nehmen.“ „Niemand hat Sie nach Ihrer Meinung gefragt,“ sagte Alice.",
-      "english": "\"I haven't had any so far,\" Alice replied angrily, \"so I can't take any more.\" \"You mean you can't take less,\" said the Hatter, \"it's very easy to take more than nothing.\" \"No one asked you for your opinion,\" said Alice."
+      "german": "»Du grünst nicht nur zur Friedenszeit, Auch wenn es Teller und Töpfe schneit.",
+      "english": "\"You are green not only in time of peace, but also when it snows plates and pots."
     },
     {
       "id": 75,
-      "german": "„Wer macht jetzt persönliche Bemerkungen?“ fragte der Hutmacher triumphierend.",
-      "english": "\"Who is making personal remarks now?\" asked the Hatter triumphantly."
+      "german": "O Papagei, o Papagei –«",
+      "english": "O parrot, O parrot –\""
     },
     {
       "id": 76,
-      "german": "Alice wußte nicht recht, was sie darauf sagen sollte; deshalb nahm sie etwas Tee und Butterbrot und wandte sich an die Haselmaus, indem sie ihre Frage wiederholte: „Warum lebten sie auf dem Grund eines Brun - nens?“ Die Haselmaus dachte wieder eine Weile nach und sagte dann: „Es war ein Sirupbrunnen.“ „So etwas gibt's nicht!“ fing Alice sehr verärgert an, aber der Hutmacher und der Märzhase machten „Sch!",
-      "english": "Alice didn't quite know what to say to that; so she took some tea and a buttered bread and turned to the dormouse, repeating her question: \"Why did they live at the bottom of a well?\" The dormouse thought for a while and then said: \"It was a syrup well.\" \"Such a thing doesn't exist!\" Alice began very angrily, but the Mad Hatter and the March Hare went \"Shh! Shh!\" and the dormouse remarked grumpily: \"If you can't behave, you'd better finish the story yourself.\" \"No, please go on,\" said Alice very meekly."
+      "german": "Hier schüttelte sich das Murmelthier und fing an im Schlaf zu singen: »O Papagei, o Mamagei, o Papagei, o Mamagei –« in einem fort, so daß sie es zuletzt kneifen mußten, damit es nur aufhöre.",
+      "english": "Here the Dormouse shook itself and began to sing in its sleep: \"O parrot, O marrot, O parrot, O marrot –\" on and on, so that in the end they had to pinch it to make it stop."
     },
     {
       "id": 77,
-      "german": "Sch!“ und die Haselmaus bemerkte verdrossen: „Wenn du nicht artig sein kannst, erzählst du die Geschichte besser selbst zu Ende.“ „Nein, bitte fahr' fort,“ sagte Alice sehr kleinlaut.",
-      "english": "\"I won't interrupt you again.\""
+      "german": "»Denke dir, ich hatte kaum den ersten Vers fertig,« sagte der Hutmacher, »als die Königin ausrief: Abscheulich! der Mensch schlägt geradezu die Zeit todt mit seinem Geplärre.",
+      "english": "\"Just imagine, I had hardly finished the first verse,\" said the Hatter, \"when the Queen cried out: Disgusting! the man is simply killing time with his bawling."
     },
     {
       "id": 78,
-      "german": "„Ich werde dich nicht wieder unterbrechen.",
-      "english": "\"I do believe there may be one.\" \"One, don't make me laugh!\" said the dormouse irritably."
+      "german": "Aufgehängt soll er werden!«",
+      "english": "He shall be hanged!\""
     },
     {
       "id": 79,
-      "german": "Ich glaube ja, daß es einen geben mag.“ „Einen, daß ich nicht lache!“ sagte die Haselmaus ungehalten.",
-      "english": "However, she allowed herself to continue: \"So these three little sisters - they learned to pump - \" \"What did they pump?\" asked Alice, forgetting her promise."
+      "german": "»Wie furchtbar grausam!« rief Alice.",
+      "english": "\"How dreadfully cruel!\" cried Alice."
     },
     {
       "id": 80,
-      "german": "Sie ließ sich jedoch herbei fortzufahren: „Also diese drei kleinen Schwestern – sie lernten nämlich pumpen –“ „Was pumpten sie denn?“ fragte Alice, ihr Versprechen vergessend.",
-      "english": "\"Syrup,\" said the dormouse, this time without thinking."
+      "german": "»Und seitdem,« sprach der Hutmacher traurig weiter, »hat sie mir nie etwas zu Gefallen thun wollen, die Zeit!",
+      "english": "\"And since then,\" the Hatter went on sadly, \"she has never been willing to do anything for me, Time!"
     },
     {
       "id": 81,
-      "german": "„Sirup,“ sagte die Haselmaus, diesmal ohne nachzudenken.",
-      "english": "\"I would like a clean cup,\" interrupted the Mad Hatter, \"let's all move one place down.\" He was already doing so while he spoke, and the dormouse followed him; the March Hare sat down in her chair, and Alice reluctantly moved to the March Hare's place."
+      "german": "Es ist nun immer sechs Uhr!«",
+      "english": "It is always six o'clock now!\""
     },
     {
       "id": 82,
-      "german": "„Ich möchte eine saubere Tasse,“ unterbrach der Hutmacher, „wir wollen alle einen Platz weiterrücken.“ Das tat er schon, während er sprach, und die Haselmaus folgte ihm; der Märzhase setzte sich auf ihren Stuhl, und Alice rückte ziemlich unwillig auf den Platz des Märzhasen.",
-      "english": "The Mad Hatter was the only one who benefited from the change, and Alice was a good deal worse off than before, for the March Hare had just spilled the milk jug over his plate."
+      "german": "Dies brachte Alice auf einen klugen Gedanken.",
+      "english": "This gave Alice a clever idea."
     },
     {
       "id": 83,
-      "german": "Der Hutmacher war der einzige, der von dem Wechsel einen Vorteil hatte, und Alice war ein gut Teil schlechter daran als vorher, denn der Märzhase hatte gerade das Milchkännchen über seinem Teller ausgegossen.",
-      "english": "Alice didn't want to offend the dormouse again, so she began very cautiously: \"But I don't understand."
+      "german": "»Darum sind wohl so viele Tassen hier herumgestellt?« fragte sie.",
+      "english": "\"Is that why so many cups have been put out here?\" she asked."
     },
     {
       "id": 84,
-      "german": "Alice wollte die Haselmaus nicht abermals kränken, deshalb begann sie sehr vorsichtig: „Aber ich verstehe nicht.",
-      "english": "Who did they pump the syrup from?\" \"You can pump water from a water well,\" said the Mad Hatter, \"so you can surely pump syrup from a syrup well - can't you, dear?\" \"But they lived at the bottom of it,\" said Alice to the dormouse, deliberately ignoring the last remark."
+      "german": "»Ja, darum,« sagte der Hutmacher mit einem Seufzer, »es ist immer Theestunde, und wir haben keine Zeit, die Tassen dazwischen aufzuwaschen.«",
+      "english": "\"Yes, that is why,\" said the Hatter with a sigh, \"it is always tea time, and we have no time to wash the cups in between.\""
     },
     {
       "id": 85,
-      "german": "Von wem pumpten sie sich denn den Sirup?“ „Man kann Wasser aus einem Wasserbrunnen pumpen,'“ sagte der Hutmacher, „also kann man doch wohl Sirup aus einem Sirupbrunnen pumpen – nicht, Dummchen?“ „Aber sie wohnten auf dessen Grund,“ sagte Alice zu der Haselmaus und überhörte geflissentlich die letzte Bemerkung.",
-      "english": "\"Of course,\" said the dormouse, \"they lived there at the bottom.\" This answer confused poor Alice so much that she let the dormouse tell for a while without interrupting her."
+      "german": "»Dann rückt ihr wohl herum?« sagte Alice.",
+      "english": "\"Then you keep moving round, I suppose?\" said Alice."
     },
     {
       "id": 86,
-      "german": "„Natürlich,“ sagte die Haselmaus, „auf Grund dessen wohnten sie da.“ Diese Antwort verwirrte die arme Alice so sehr, daß sie die Haselmaus eine Weile erzählen ließ, ohne sie zu unterbrechen.",
-      "english": "\"They learned to pump,\" continued the dormouse, yawning and rubbing her eyes, for she was getting very sleepy, \"and they pumped all sorts of things - everything that starts with an A - \" \"Why with an A?\" asked Alice."
+      "german": "»So ist es,« sagte der Hutmacher, »wenn die Tassen genug gebraucht sind.«",
+      "english": "\"That is right,\" said the Hatter, \"when the cups have been used enough.\""
     },
     {
       "id": 87,
-      "german": "„Sie lernten pumpen,“ fuhr die Haselmaus fort, indem sie gähnte und sich die Augen rieb, denn sie wurde sehr schläfrig, „und sie pumpten sich alle möglichen Dinge – alles was mit einem A anfängt –“ „Warum mit einem A?“ fragte Alice.",
-      "english": "\"Why not?\" asked the March Hare."
+      "german": "»Aber wenn ihr wieder an den Anfang kommt?« unterstand sich Alice zu fragen.",
+      "english": "\"But when you come to the beginning again?\" Alice dared to ask."
     },
     {
       "id": 88,
-      "german": "„Warum nicht?“ fragte der Märzhase.",
-      "english": "Alice was silent."
+      "german": "»Wir wollen jetzt von etwas Anderem reden,« unterbrach sie der Faselhase gähnend, »dieser Gegenstand ist mir nachgerade langweilig.",
+      "english": "\"Let us talk about something else now,\" the March Hare interrupted her, yawning, \"I am getting tired of this subject."
     },
     {
       "id": 89,
+      "german": "Ich schlage vor, die junge Dame erzählt eine Geschichte.«",
+      "english": "I suggest that the young lady tells us a story.\""
+    },
+    {
+      "id": 90,
+      "german": "»O, ich weiß leider keine,« rief Alice, ganz bestürzt über diese Zumuthung.",
+      "english": "\"Oh, I am afraid I do not know one,\" cried Alice, quite dismayed at this demand."
+    },
+    {
+      "id": 91,
+      "german": "»Dann soll das Murmelthier erzählen!« riefen beide; »wache auf, Murmelthier!« dabei kniffen sie es von beiden Seiten zugleich.",
+      "english": "\"Then the Dormouse shall tell one!\" they both cried; \"wake up, Dormouse!\" and they pinched it on both sides at once."
+    },
+    {
+      "id": 92,
+      "german": "Das Murmelthier machte langsam die Augen auf.",
+      "english": "The Dormouse slowly opened its eyes."
+    },
+    {
+      "id": 93,
+      "german": "»Ich habe nicht geschlafen,« sagte es mit heiserer, schwacher Stimme, »ich habe jedes Wort gehört, das ihr Jungen gesagt habt.«",
+      "english": "\"I was not asleep,\" it said in a hoarse, weak voice, \"I heard every word you fellows said.\""
+    },
+    {
+      "id": 94,
+      "german": "»Erzähle uns eine Geschichte!« sagte der Faselhase.",
+      "english": "\"Tell us a story!\" said the March Hare."
+    },
+    {
+      "id": 95,
+      "german": "»Ach ja, sei so gut!« bat Alice.",
+      "english": "\"Oh yes, please do!\" begged Alice."
+    },
+    {
+      "id": 96,
+      "german": "»Und mach schnell,« fügte der Hutmacher hinzu, »sonst schläfst du ein, ehe sie zu Ende ist.«",
+      "english": "\"And be quick,\" added the Hatter, \"or you will fall asleep before it is finished.\""
+    },
+    {
+      "id": 97,
+      "german": "»Es waren einmal drei kleine Schwestern,« fing das Murmelthier eilig an, »die hießen Else, Lacie und Tillie, und sie lebten tief unten in einem Brunnen –«",
+      "english": "\"Once upon a time there were three little sisters,\" the Dormouse began hurriedly, \"they were called Else, Lacie and Tillie, and they lived deep down in a well –\""
+    },
+    {
+      "id": 98,
+      "german": "»Wovon lebten sie?« fragte Alice, die sich immer für Essen und Trinken sehr interessirte.",
+      "english": "\"What did they live on?\" asked Alice, who was always very interested in eating and drinking."
+    },
+    {
+      "id": 99,
+      "german": "»Sie lebten von Syrup,« versetzte das Murmelthier, nachdem es sich eine Minute besonnen hatte.",
+      "english": "\"They lived on syrup,\" replied the Dormouse, after it had thought for a minute."
+    },
+    {
+      "id": 100,
+      "german": "»Das konnten sie ja aber nicht,« bemerkte Alice schüchtern, »da wären sie ja krank geworden.«",
+      "english": "\"But they could not have done that,\" remarked Alice timidly, \"they would have been ill.\""
+    },
+    {
+      "id": 101,
+      "german": "»Das wurden sie auch,« sagte das Murmelthier, »sehr krank.«",
+      "english": "\"So they were,\" said the Dormouse, \"very ill.\""
+    },
+    {
+      "id": 102,
+      "german": "Alice versuchte es sich vorzustellen, wie eine so außergewöhnliche Art zu leben wohl sein möchte; aber es kam ihr zu kurios vor, sie mußte wieder fragen: »Aber warum lebten sie unten in dem Brunnen?«",
+      "english": "Alice tried to imagine what such an unusual way of living might be like; but it seemed too odd to her, and she had to ask again: \"But why did they live down in the well?\""
+    },
+    {
+      "id": 103,
+      "german": "»Willst du nicht ein wenig mehr Thee?« sagte der Faselhase sehr ernsthaft zu Alice.",
+      "english": "\"Won't you have a little more tea?\" said the March Hare to Alice very earnestly."
+    },
+    {
+      "id": 104,
+      "german": "»Ein wenig mehr? ich habe noch keinen gehabt,« antwortete Alice etwas empfindlich, »also kann ich nicht noch mehr trinken.«",
+      "english": "\"A little more? I have not had any yet,\" answered Alice, a little offended, \"so I cannot drink any more.\""
+    },
+    {
+      "id": 105,
+      "german": "»Du meinst, du kannst nicht weniger trinken,« sagte der Hutmacher: »es ist sehr leicht, mehr als keinen zu trinken.«",
+      "english": "\"You mean you cannot drink any less,\" said the Hatter: \"it is very easy to drink more than none.\""
+    },
+    {
+      "id": 106,
+      "german": "»Niemand hat dich um deine Meinung gefragt,« sagte Alice.",
+      "english": "\"Nobody asked for your opinion,\" said Alice."
+    },
+    {
+      "id": 107,
+      "german": "»Wer macht denn nun persönliche Bemerkungen?« rief der Hutmacher triumphirend.",
+      "english": "\"Who is making personal remarks now?\" cried the Hatter triumphantly."
+    },
+    {
+      "id": 108,
+      "german": "Alice wußte nicht recht, was sie darauf antworten sollte; sie nahm sich daher etwas Thee und Butterbrot, und dann wandte sie sich an das Murmelthier und wiederholte ihre Frage: »Warum lebten sie in einem Brunnen?«",
+      "english": "Alice did not quite know what to say to this; so she helped herself to some tea and bread and butter, and then turned to the Dormouse and repeated her question: \"Why did they live in a well?\""
+    },
+    {
+      "id": 109,
+      "german": "Das Murmelthier besann sich einen Augenblick und sagte dann: »Es war ein Syrup-Brunnen.«",
+      "english": "The Dormouse thought for a moment and then said: \"It was a syrup well.\""
+    },
+    {
+      "id": 110,
+      "german": "»Den giebt es nicht!« fing Alice sehr ärgerlich an; aber der Hutmacher und Faselhase machten beide: »Sch, sch!« und das Murmelthier bemerkte brummend: »Wenn du nicht höflich sein kannst, kannst du die Geschichte selber auserzählen.«",
+      "english": "\"There is no such thing!\" Alice began very angrily; but the Hatter and the March Hare both went: \"Sh, sh!\" and the Dormouse remarked grumpily: \"If you cannot be polite, you can finish telling the story yourself.\""
+    },
+    {
+      "id": 111,
+      "german": "»Nein, bitte, erzähle weiter!« sagte Alice ganz bescheiden; »ich will dich nicht wieder unterbrechen.",
+      "english": "\"No, please go on!\" said Alice quite humbly; \"I will not interrupt you again."
+    },
+    {
+      "id": 112,
+      "german": "Es wird wohl einen geben.«",
+      "english": "I dare say there is one.\""
+    },
+    {
+      "id": 113,
+      "german": "»Einen, wirklich!« sagte das Murmelthier entrüstet.",
+      "english": "\"One, indeed!\" said the Dormouse indignantly."
+    },
+    {
+      "id": 114,
+      "german": "Doch ließ es sich zum Weitererzählen bewegen.",
+      "english": "However, it let itself be persuaded to go on with the story."
+    },
+    {
+      "id": 115,
+      "german": "»Also die drei kleinen Schwestern – sie lernten zeichnen, müßt ihr wissen –«",
+      "english": "\"So these three little sisters – they were learning to draw, you must know –\""
+    },
+    {
+      "id": 116,
+      "german": "»Was zeichneten sie?« sagte Alice, ihr Versprechen ganz vergessend.",
+      "english": "\"What did they draw?\" said Alice, quite forgetting her promise."
+    },
+    {
+      "id": 117,
+      "german": "»Syrup,« sagte das Murmelthier, diesmal ganz ohne zu überlegen.",
+      "english": "\"Syrup,\" said the Dormouse, this time without thinking at all."
+    },
+    {
+      "id": 118,
+      "german": "»Ich brauche eine reine Tasse,« unterbrach der Hutmacher, »wir wollen Alle einen Platz rücken.«",
+      "english": "\"I need a clean cup,\" the Hatter interrupted, \"let us all move one place on.\""
+    },
+    {
+      "id": 119,
+      "german": "Er rückte, wie er das sagte, und das Murmelthier folgte ihm; der Faselhase rückte an den Platz des Murmelthiers, und Alice nahm, obgleich etwas ungern, den Platz des Faselhasen ein.",
+      "english": "He moved on as he said this, and the Dormouse followed him; the March Hare moved to the Dormouse's place, and Alice, though rather unwillingly, took the March Hare's place."
+    },
+    {
+      "id": 120,
+      "german": "Der Hutmacher war der Einzige, der Vortheil von diesem Wechsel hatte, und Alice hatte es viel schlimmer als zuvor, da der Faselhase eben den Milchtopf über seinen Teller umgestoßen hatte.",
+      "english": "The Hatter was the only one who gained anything from this change, and Alice was much worse off than before, as the March Hare had just knocked the milk jug over onto his plate."
+    },
+    {
+      "id": 121,
+      "german": "Alice wollte das Murmelthier nicht wieder beleidigen und fing daher sehr vorsichtig an: »Aber ich verstehe nicht.",
+      "english": "Alice did not want to offend the Dormouse again, so she began very cautiously: \"But I do not understand."
+    },
+    {
+      "id": 122,
+      "german": "Wie konnten sie den Syrup zeichnen?«",
+      "english": "How could they draw the syrup?\""
+    },
+    {
+      "id": 123,
+      "german": "»Als ob nicht aller Syrup gezeichnet wäre, den man vom Kaufmann holt,« sagte der Hutmacher; »hast du nicht immer darauf gesehen: feinste Qualität, allerfeinste Qualität, superfeine Qualität – oh, du kleiner Dummkopf?«",
+      "english": "\"As if all the syrup you get from the shop were not marked,\" said the Hatter (\"gezeichnet\" means both drawn and marked); \"have you not always looked for it: finest quality, very finest quality, superfine quality – oh, you little blockhead?\""
+    },
+    {
+      "id": 124,
+      "german": "»Wie gesagt,« fuhr das Murmelthier fort, »lernten sie zeichnen;« hier gähnte es und rieb sich die Augen, denn es fing an, sehr schläfrig zu werden; »und sie zeichneten Allerlei – Alles was mit M. anfängt –«",
+      "english": "\"As I said,\" the Dormouse went on, \"they were learning to draw;\" here it yawned and rubbed its eyes, for it was beginning to get very sleepy; \"and they drew all sorts of things – everything that begins with M –\""
+    },
+    {
+      "id": 125,
+      "german": "»Warum mit M?« fragte Alice.",
+      "english": "\"Why with M?\" asked Alice."
+    },
+    {
+      "id": 126,
+      "german": "»Warum nicht?« sagte der Faselhase.",
+      "english": "\"Why not?\" said the March Hare."
+    },
+    {
+      "id": 127,
       "german": "Alice war still.",
       "english": "Alice was silent."
     },
     {
-      "id": 90,
-      "german": "43 - Inzwischen hatte die Haselmaus die Augen geschlossen und war dabei, einzudösen, aber von dem Hutmacher gezwickt, fuhr sie mit einem kleinen Schrei wieder hoch und sprach weiter: „– was mit einem A anfängt, also Abendrot und Apfelkerne und Angeberei und Anderes – du weißt, man sagt, das sei ,eins wie das andere´ – hast du jemals gepumptes Anderes gesehen?“ „Also jetzt wo du mich fragst,“ sagte Alice in großer Verwirrung, „ich denke nicht –“ „Dann solltest du auch nicht reden,“ sagte der Hutmacher.",
-      "english": "Meanwhile, the dormouse had closed her eyes and was dozing off, but pinched by the Hatter, she started up with a little shriek and went on: \"—things that begin with an A, like amber and apple-cores and ambition and other things—you know they say 'it's all the same'—did you ever see pumped other things?\" \"Now that you ask me,\" said Alice in great confusion, \"I don't think—\" \"Then you shouldn't talk,\" said the Hatter."
+      "id": 128,
+      "german": "Das Murmelthier hatte mittlerweile die Augen zugemacht, und war halb eingeschlafen; da aber der Hutmacher es zwickte, wachte es mit einem leisen Schrei auf und sprach weiter: – »was mit M anfängt, wie Mausefallen, den Mond, Mangel und manches Mal – ihr wißt, man sagt: ich habe das manches liebe Mal gethan – hast du je manches liebe Mal gezeichnet gesehen?«",
+      "english": "The Dormouse had meanwhile closed its eyes and was half asleep; but as the Hatter pinched it, it woke up with a little scream and went on: – \"that begins with M, such as mousetraps, the moon, misery and many a time – you know, people say: I have done that many a time – have you ever seen a drawing of many a time?\""
     },
     {
-      "id": 91,
-      "german": "Diese Grobheit war mehr als Alice ertragen konnte; empört stand sie auf und ging davon; die Haselmaus schlief sofort ein, und von den anderen nahm niemand Notiz von Alice, obwohl sie ein- oder zweimal zu - rückschaute, in der vagen Hoffnung, sie würden hinter ihr herrufen; das letzte, was sie von ihnen sah, war, daß sie versuchten, die Haselmaus in die Teekanne zu stopfen.",
-      "english": "This rudeness was more than Alice could bear; outraged, she stood up and walked away; the dormouse fell asleep immediately, and none of the others took notice of Alice, although she looked back once or twice in the vague hope that they would call after her; the last thing she saw of them was that they were trying to stuff the dormouse into the teapot."
+      "id": 129,
+      "german": "»Wirklich, da du mich selbst fragst,« sagte Alice ganz verwirrt, »ich denke kaum –«",
+      "english": "\"Really, now that you ask me,\" said Alice, quite confused, \"I do not think –\""
     },
     {
-      "id": 92,
-      "german": "„Dort werde ich auf keinen Fall wieder hingehen!“ sage Alice, während sie einen Weg durch den Wald suchte.",
-      "english": "\"I will definitely not go back there!\" said Alice as she searched for a way through the forest."
+      "id": 130,
+      "german": "»Dann solltest du auch nicht reden,« sagte der Hutmacher.",
+      "english": "\"Then you should not talk either,\" said the Hatter."
     },
     {
-      "id": 93,
-      "german": "„Das ist die blödeste Teegesellschaft, bei der ich je in meinem Leben gewesen bin.“ Gerade als sie dies sagte, bemerkte sie, daß einer der Bäume eine Tür hatte, die geradewegs in ihn hinein- führte.",
-      "english": "\"This is the stupidest tea party I have ever been to in my life.\" Just as she said this, she noticed that one of the trees had a door that led straight into it."
+      "id": 131,
+      "german": "Dies war nachgerade zu grob für Alice: sie stand ganz beleidigt auf und ging fort; das Murmelthier schlief augenblicklich wieder ein, und die beiden Andern beachteten ihr Fortgehen nicht, obgleich sie sich ein paar Mal umsah, halb in der Hoffnung, daß sie sie zurückrufen würden.",
+      "english": "This was really too rude for Alice: she got up quite offended and walked away; the Dormouse fell asleep again at once, and the other two took no notice of her going, although she looked back once or twice, half hoping that they would call her back."
     },
     {
-      "id": 94,
-      "german": "„Das ist sehr seltsam!“ dachte sie.",
-      "english": "\"That is very strange!\" she thought."
+      "id": 132,
+      "german": "Als sie sie zuletzt sah, versuchten sie das Murmelthier in die Theekanne zu stecken.",
+      "english": "The last time she saw them, they were trying to put the Dormouse into the teapot."
     },
     {
-      "id": 95,
-      "german": "„Aber heu- te ist alles seltsam.",
-      "english": "\"But everything is strange today.\""
+      "id": 133,
+      "german": "»Auf keinen Fall will ich da je wieder hingehen!« sagte Alice, während sie sich einen Weg durch den Wald suchte.",
+      "english": "\"I will certainly never go there again!\" said Alice, as she picked her way through the wood."
     },
     {
-      "id": 96,
-      "german": "Ich glaube, ich kann gleichwohl sofort hineingehen.“ Und das tat sie.",
-      "english": "I think I can go in right away anyway.\" And she did."
+      "id": 134,
+      "german": "»Es ist die dümmste Theegesellschaft, in der ich in meinem ganzen Leben war!«",
+      "english": "\"It is the stupidest tea party I have ever been to in my whole life!\""
     },
     {
-      "id": 97,
-      "german": "Schon wieder befand sie sich in dem langen Saal und bei dem kleinen Glastisch.",
-      "english": "Once again, she found herself in the long hall and at the little glass table."
+      "id": 135,
+      "german": "Gerade wie sie so sprach, bemerkte sie, daß einer der Bäume eine kleine Thür hatte.",
+      "english": "Just as she said this, she noticed that one of the trees had a little door."
     },
     {
-      "id": 98,
-      "german": "„Jetzt werde ich es aber besser machen,“ sagte sie sich und nahm zuerst den kleinen Schlüssel und schloß die Tür zum Garten auf.",
-      "english": "\"Now I will do it better,\" she said to herself and first took the little key and unlocked the door to the garden."
+      "id": 136,
+      "german": "»Das ist höchst komisch!« dachte sie.",
+      "english": "\"That is most curious!\" she thought."
     },
     {
-      "id": 99,
-      "german": "Dann knabberte sie an dem Pilz (sie hatte noch ein Stück davon in der Tasche), bis sie ungefähr dreißig Zentimeter hoch war; dann ging sie den kleinen Gang entlang und dann – war sie zu guter Letzt in dem wunderschönen Garten, zwischen den leuchtenden Blu- menbeeten und den kühlen Springbrunnen.",
-      "english": "Then she nibbled on the mushroom (she still had a piece of it in her pocket) until she was about thirty centimeters tall; then she walked down the little corridor and then - she was finally in the beautiful garden, among the bright flower beds and the cool fountains."
+      "id": 137,
+      "german": "»Aber Alles ist heute komisch!",
+      "english": "\"But everything is curious today!"
+    },
+    {
+      "id": 138,
+      "german": "Ich will lieber gleich hinein gehen.«",
+      "english": "I think I will go in at once.\""
+    },
+    {
+      "id": 139,
+      "german": "Wie gesagt, so gethan: und sie befand sich wieder in dem langen Corridor, und dicht bei dem kleinen Glastische.",
+      "english": "No sooner said than done: and she found herself once more in the long corridor, close to the little glass table."
+    },
+    {
+      "id": 140,
+      "german": "»Diesmal will ich es gescheidter anfangen,« sagte sie zu sich selbst, nahm das goldne Schlüsselchen und schloß die Thür auf, die in den Garten führte.",
+      "english": "\"This time I will go about it more cleverly,\" she said to herself, took the little golden key and unlocked the door that led into the garden."
+    },
+    {
+      "id": 141,
+      "german": "Sie machte sich daran, an dem Pilz zu knabbern (sie hatte ein Stückchen in ihrer Tasche behalten), bis sie ungefähr einen Fuß hoch war, dann ging sie den kleinen Gang hinunter; und dann – war sie endlich in dem schönen Garten, unter den prunkenden Blumenbeeten und kühlen Springbrunnen.",
+      "english": "She set to work nibbling at the mushroom (she had kept a little piece in her pocket) until she was about a foot high, then she walked down the little passage; and then – she was in the beautiful garden at last, among the brilliant flower beds and cool fountains."
     }
   ],
   "bookId": "alice-im-wunderland",

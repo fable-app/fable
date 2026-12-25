@@ -1,515 +1,610 @@
 {
   "id": "alice-im-wunderland-ch10",
-  "titleGerman": "Die Hummer-Quadrille",
-  "titleEnglish": "The Lobster Quadrille",
+  "titleGerman": "Zehntes Kapitel",
+  "titleEnglish": "Chapter Ten",
   "author": "Lewis Carroll",
-  "wordCount": 1978,
+  "wordCount": 1708,
   "difficulty": "B2",
   "sentences": [
     {
       "id": 1,
-      "german": "Die Falsche Suppenschildkröte seufzte tief und fuhr sich mit dem Rücken einer Flosse über die Augen.",
-      "english": "The Mock Turtle sighed deeply and wiped her eyes with the back of a flipper."
+      "german": "Das Hummerballet.",
+      "english": "The Lobster Ballet."
     },
     {
       "id": 2,
-      "german": "Sie sah Alice an und versuchte zu sprechen, aber für einige Minuten wurde ihre Stimme von Schluchzen erstickt.",
-      "english": "She looked at Alice and tried to speak, but for a few minutes her voice was choked with sobs."
+      "german": "Die falsche Schildkröte seufzte tief auf und wischte sich mit dem Rücken ihrer Pfote die Augen.",
+      "english": "The Mock Turtle gave a deep sigh and wiped its eyes with the back of its paw."
     },
     {
       "id": 3,
-      "german": "„Genau so, als ob sie einen Knochen im Hals hätte,“ sagte der Greif, und er machte sich daran, sie zu schüt- teln und in den Rücken zu stoßen.",
-      "english": "\"Just like if she had a bone in her throat,\" said the Gryphon, and he began to shake her and poke her in the back."
+      "german": "Sie sah Alice an und versuchte zu sprechen, aber ein bis zwei Minuten lang erstickte lautes Schluchzen ihre Stimme.",
+      "english": "It looked at Alice and tried to speak, but for a minute or two loud sobs choked its voice."
     },
     {
       "id": 4,
-      "german": "Schließlich gewann die Falsche Suppenschildkröte ihre Stimme wieder, und während ihr die Tränen herunterliefen, fuhr sie fort: – „Du hast vielleicht nicht lange im Meer gelebt –“ („Habe ich nicht,“ sagte Alice.) – „und vielleicht bist du noch niemals mit einem Hummer bekanntgemacht worden –“ (Alice wollte gerade sagen: „Ich habe einmal von einem gekostet –“, hielt aber hastig inne und sagte: „Nein, niemals“) „– deshalb kannst du keine Vorstel- lung davon haben, was für eine entzückende Sache eine Hummer-Quadrille ist!“ „Nein, in der Tat,“ sagte Alice.",
-      "english": "Finally, the Mock Turtle regained her voice, and while the tears ran down her cheeks, she continued: - \"You may not have lived long in the sea -\" (\"I haven't,\" said Alice.) - \"and perhaps you've never been introduced to a lobster -\" (Alice was just about to say: \"I once tasted one -\", but hastily stopped and said: \"No, never\") \"- so you can't have any idea what a delightful thing a Lobster Quadrille is!\" \"No, indeed,\" said Alice."
+      "german": "»Sieht aus, als ob sie einen Knochen in der Kehle hätt',« sagte der Greif und machte sich daran, sie zu schütteln und auf den Rücken zu klopfen.",
+      "english": "\"Looks as if it had a bone in its throat,\" said the Gryphon and set to work shaking it and patting it on the back."
     },
     {
       "id": 5,
-      "german": "„Was ist das für ein Tanz?“ „Also,“ sagte der Greif, „zuerst bildet man eine Reihe längs der Küste –“ „Zwei Reihen!“ schrie die Falsche Suppenschildkröte.",
-      "english": "\"What kind of dance is that?\" \"Well,\" said the Gryphon, \"first you form a line along the shore -\" \"Two lines!\" shouted the Mock Turtle."
+      "german": "Endlich erhielt die falsche Schildkröte den Gebrauch ihrer Stimme wieder, und während Thränen ihre Wangen herabflossen, erzählte sie weiter.",
+      "english": "At last the Mock Turtle recovered the use of its voice, and while tears ran down its cheeks, it went on with its story."
     },
     {
       "id": 6,
-      "german": "„Seehunde, Schildkröten, Lachse und so weiter; dann, wenn man alle Quallen aus dem Weg geräumt hat –“ „Das braucht gewöhnlich seine Zeit,“ unterbrach der Greif.",
-      "english": "\"Seals, turtles, salmon, and so on; then, when you've cleared all the jellyfish out of the way -\" \"That usually takes some time,\" interrupted the Gryphon."
+      "german": "»Vielleicht hast du nicht viel unter dem Wasser gelebt –« (»Nein,« sagte Alice) – »und vielleicht hast du nie die Bekanntschaft eines Hummers gemacht –« (Alice wollte eben sagen: »ich kostete einmal,« aber sie hielt schnell ein und sagte: »Nein, niemals«) – »du kannst dir also nicht vorstellen, wie reizend ein Hummerballet ist.«",
+      "english": "\"Perhaps you have not lived much under the water –\" (\"No,\" said Alice) – \"and perhaps you have never made the acquaintance of a lobster –\" (Alice was just about to say: \"I once tasted,\" but she quickly stopped herself and said: \"No, never\") – \"so you cannot imagine how charming a lobster ballet is.\""
     },
     {
       "id": 7,
-      "german": "„– macht man zwei Schritte vor –“ „Jeder mit einem Hummer als Partner!“ schrie der Greif.",
-      "english": "\"- you take two steps forward -\" \"Each with a lobster as a partner!\" shouted the Gryphon."
+      "german": "»Nein, in der That nicht,« sagte Alice, »was für eine Art Tanz ist es?«",
+      "english": "\"No, indeed I cannot,\" said Alice, \"what sort of dance is it?\""
     },
     {
       "id": 8,
-      "german": "„Natürlich!“ sagte die Falsche Suppenschildkröte.",
-      "english": "\"Of course!\" said the Mock Turtle."
+      "german": "»Nun,« sagte der Greif, »erst stellt man sich in einer Reihe am Strand auf –«",
+      "english": "\"Well,\" said the Gryphon, \"first you form a line along the shore –\""
     },
     {
       "id": 9,
-      "german": "„Zwei Schritte vor, den Partnern zuwenden –“ „– Hummer wechseln, und in gleicher Stellung zurück,“ ergänzte der Greif.",
-      "english": "\"Two steps forward, turn to your partners -\" \"- change lobsters, and return in the same position,\" added the Gryphon."
+      "german": "»In zwei Reihen!« rief die falsche Schildkröte.",
+      "english": "\"Two lines!\" cried the Mock Turtle."
     },
     {
       "id": 10,
-      "german": "„Dann, mußt du wissen,“ fuhr die Falsche Suppenschildkröte fort, „wirft man die –“ „Die Hummer!“ rief der Greif und machte einen Luftsprung.",
-      "english": "\"Then, you must know,\" continued the Mock Turtle, \"you throw the -\" \"The lobsters!\" cried the Gryphon and made a leap in the air."
+      "german": "»Seehunde, Schildkröten, Lachse, und so weiter; dann, wenn alle Seesterne aus dem Wege geräumt sind –«",
+      "english": "\"Seals, turtles, salmon, and so on; then, when all the starfish have been cleared out of the way –\""
     },
     {
       "id": 11,
-      "german": "„– so weit wie man kann ins Meer –“ „Schwimmt hinterher!“ kreischte der Greif.",
-      "english": "\"- as far as you can into the sea -\" \"Swim after them!\" screeched the Gryphon."
+      "german": "»Was gewöhnlich einige Zeit dauert,« unterbrach der Greif.",
+      "english": "\"Which usually takes some time,\" the Gryphon interrupted."
     },
     {
       "id": 12,
-      "german": "„Schlägt einen Purzelbaum im Meer!“ schrie die Falsche Suppenschildkröte und hüpfte wild umher.",
-      "english": "\"Do a somersault in the sea!\" shouted the Mock Turtle and hopped around wildly."
+      "german": "»– geht man zwei Mal vorwärts –«",
+      "english": "\"– you go forward twice –\""
     },
     {
       "id": 13,
-      "german": "„Wechselt erneut die Hummer!“ brüllte der Greif aus vollem Halse.",
-      "english": "\"Change lobsters again!\" bellowed the Gryphon at the top of his lungs."
+      "german": "»Jeder einen Hummer zum Tanze führend!« rief der Greif.",
+      "english": "\"Each leading a lobster to the dance!\" cried the Gryphon."
     },
     {
       "id": 14,
-      "german": "„Wieder zurück zum Land, und – das ist die ganze erste Figur,“ sagte die Falsche Suppenschildkröte, plötz- lich die Stimme senkend; und die beiden Geschöpfe, die die ganze Zeit über wie verrückt umhergesprungen waren, setzten sich wieder ganz traurig und still hin und sahen Alice an.",
-      "english": "\"Back to land again, and - that's the whole first figure,\" said the Mock Turtle, suddenly lowering her voice; and the two creatures, who had been jumping around like crazy the whole time, sat down again very sadly and quietly and looked at Alice."
+      "german": "»Natürlich,« sagte die falsche Schildkröte: »zwei Mal vorwärts, wieder paarweis gestellt –«",
+      "english": "\"Of course,\" said the Mock Turtle: \"forward twice, lined up in pairs again –\""
     },
     {
       "id": 15,
-      "german": "„Das muß ein sehr hübscher Tanz sein,“ sagte Alice zaghaft.",
-      "english": "\"That must be a very pretty dance,\" said Alice timidly."
+      "german": "»– wechselt die Hummer, und geht in derselben Ordnung zurück,« fuhr der Greif fort.",
+      "english": "\"– change lobsters, and go back in the same order,\" the Gryphon went on."
     },
     {
       "id": 16,
-      "german": "„Möchtest du ein bißchen davon sehen?“ fragte die Falsche Suppenschildkröte.",
-      "english": "\"Would you like to see a little bit of that?\" asked the Mock Turtle."
+      "german": "»Dann, mußt du wissen,« fiel die falsche Schildkröte ein, »wirft man die –«",
+      "english": "\"Then, you must know,\" the Mock Turtle put in, \"you throw the –\""
     },
     {
       "id": 17,
-      "german": "„Wirklich sehr gern,“ sagte Alice.",
-      "english": "\"Really very much,\" said Alice."
+      "german": "»Die Hummer!« schrie der Greif mit einem Luftsprunge.",
+      "english": "\"The lobsters!\" shouted the Gryphon with a leap into the air."
     },
     {
       "id": 18,
-      "german": "„Komm, wir wollen die erste Figur probieren!“ sagte die Falsche Suppenschildkröte zu dem Greif.",
-      "english": "\"Come, we want to try the first figure!\" said the Mock Turtle to the Griffin."
+      "german": "»– so weit in's Meer, als man kann –«",
+      "english": "\"– as far out to sea as you can –\""
     },
     {
       "id": 19,
-      "german": "„Wir kön- nen es auch ohne Hummer machen.",
-      "english": "\"We can also do it without lobsters."
+      "german": "»Schwimmt ihnen nach!« kreischte der Greif.",
+      "english": "\"Swim after them!\" screeched the Gryphon."
     },
     {
       "id": 20,
-      "german": "Wer soll singen?“ „Ach, sing du,“ sagte der Greif.",
-      "english": "Who should sing?\" \"Oh, you sing,\" said the Griffin."
+      "german": "»Schlägt einen Purzelbaum im Wasser!« rief die falsche Schildkröte, indem sie unbändig umhersprang.",
+      "english": "\"Turn a somersault in the water!\" cried the Mock Turtle, leaping about wildly."
     },
     {
       "id": 21,
-      "german": "„Ich habe den Text vergessen.“ So begannen sie feierlich immer um Alice herumzutanzen, wobei sie ihr ab und zu auf die Zehen traten, wenn sie zu dicht an ihr vorbeikamen, und sie schwenkten ihre Vorderpfoten, um den Takt zu schlagen, wäh - rend die Falsche Suppenschildkröte sehr langsam und traurig dies sang: – „Geh' doch schneller!“ sprach ein Weißling und stieß eine Schnecke an.",
-      "english": "\"I've forgotten the text.\" So they began to dance solemnly around Alice, occasionally stepping on her toes when they came too close, and they waved their front paws to keep the beat, while the Mock Turtle sang this very slowly and sadly: - \"Go faster!\" said a White Thing and nudged a snail."
+      "german": "»Wechselt die Hummer wieder!« heulte der Greif mit erhobener Stimme.",
+      "english": "\"Change lobsters again!\" howled the Gryphon, raising its voice."
     },
     {
       "id": 22,
-      "german": "„Hinter uns ist eine Grundel; sie kommt immer näher 'ran.",
-      "english": "\"Behind us is a goby; it's getting closer and closer."
+      "german": "»Zurück an's Land, und – das ist die ganze erste Figur,« sagte die falsche Schildkröte, indem ihre Stimme plötzlich sank; und beide Thiere, die bis dahin wie toll umhergesprungen waren, setzten sich sehr betrübt und still nieder und sahen Alice an.",
+      "english": "\"Back to land, and – that is the whole of the first figure,\" said the Mock Turtle, its voice suddenly dropping; and the two animals, which until then had been leaping about like mad things, sat down very sadly and quietly and looked at Alice."
     },
     {
       "id": 23,
-      "german": "Glaubst du denn, es sei den Hummern und den Robben einerlei, Daß sie auf uns warten müssen – du bist doch beim Tanz dabei?",
-      "english": "Do you think the lobsters and the seals care that they have to wait for us - you're joining the dance, right?"
+      "german": "»Es muß ein sehr hübscher Tanz sein,« sagte Alice ängstlich.",
+      "english": "\"It must be a very pretty dance,\" said Alice nervously."
     },
     {
       "id": 24,
-      "german": "Bist doch, bist nicht, bist doch, bist nicht, nicht beim Tanz dabei?",
-      "english": "You are, you aren't, you are, you aren't, not joining the dance?"
+      "german": "»Möchtest du eine kleine Probe sehen?« fragte die falsche Schildkröte.",
+      "english": "\"Would you like to see a little sample?\" asked the Mock Turtle."
     },
     {
       "id": 25,
-      "german": "Bist doch, bist nicht, bist doch, bist nicht, doch beim Tanz dabei?",
-      "english": "You are, you aren't, you are, you aren't, but you are joining the dance?"
+      "german": "»Sehr gern,« sagte Alice.",
+      "english": "\"Very much,\" said Alice."
     },
     {
       "id": 26,
-      "german": "„Du hast sicher keine Ahnung, wieviel Spaß es allen macht, Wenn sie uns ins Wasser werfen, daß das Herz im Leibe lacht!“ Doch die Schnecke sprach: „Zu weit!",
-      "english": "\"You surely have no idea how much fun it is for everyone when they throw us into the water, that the heart in the body laughs!\" But the snail said: \"Too far!"
+      "german": "»Komm, laß uns die erste Figur versuchen!« sagte die falsche Schildkröte zum Greifen.",
+      "english": "\"Come, let us try the first figure!\" said the Mock Turtle to the Gryphon."
     },
     {
       "id": 27,
-      "german": "Zu weit!",
-      "english": "Too far!"
+      "german": "»Wir können es ohne Hummer, glaube ich.",
+      "english": "\"We can do it without lobsters, I think."
     },
     {
       "id": 28,
-      "german": "Und drum, mein Freund, verzeih'!“ Sie danke zwar dem Weißling, aber sie sei nicht beim Tanz dabei.",
-      "english": "And therefore, my friend, forgive me!\" She thanked the White Thing, but she was not joining the dance."
+      "german": "Wer soll singen?«",
+      "english": "Who shall sing?\""
     },
     {
       "id": 29,
-      "german": "Will nicht, kann nicht, will nicht, kann nicht sein beim Tanz dabei.",
-      "english": "Don't want to, can't be, don't want to, can't be joining the dance."
+      "german": "»Oh, singe du!« sagte der Greif.",
+      "english": "\"Oh, you sing!\" said the Gryphon."
     },
     {
       "id": 30,
-      "german": "Will nicht, kann nicht, will nicht, kann nicht sein beim Tanz dabei.",
-      "english": "Don't want to, can't be, don't want to, can't be joining the dance."
+      "german": "»Ich habe die Worte vergessen.«",
+      "english": "\"I have forgotten the words.\""
     },
     {
       "id": 31,
-      "german": "„Was macht es denn, wie weit wir fliegen?Das ist nicht riskant!",
-      "english": "\"What does it matter how far we fly? It's not risky!\""
+      "german": "So fingen sie denn an, feierlich im Kreise um Alice zu tanzen; zuweilen traten sie ihr auf die Füße, wenn sie ihr zu nahe kamen; die falsche Schildkröte sang dazu, sehr langsam und traurig, Folgendes: –",
+      "english": "So they began to dance solemnly in a circle round Alice; now and then they trod on her feet when they came too close to her; and as they danced, the Mock Turtle sang, very slowly and sadly, the following: –"
     },
     {
       "id": 32,
-      "german": "Denn dort auf der andern Seite ist zum Glück ein weitrer Strand.“ Je weiter England weg sei, je näher Frankreich sei – „Krieg' keinen Schreck, geliebte Schneck', und sei beim Tanz dabei!",
-      "english": "\"Because over there on the other side, fortunately, there is a wide beach.\" The further England is away, the closer France is – \"Don't be scared, dear snail, and join in the dance!\""
+      "german": "Zu der Schnecke sprach ein Weißfisch: »Kannst du denn nicht schneller gehn?",
+      "english": "Said a whiting to the snail: \"Can you not walk any faster?"
     },
     {
       "id": 33,
-      "german": "Bist doch, bist nicht, bist doch, bist nicht, doch beim Tanz dabei?",
-      "english": "\"You are, you are not, you are, you are not, but are you joining in the dance?\""
+      "german": "Siehst du denn nicht die Schildkröten und die Hummer alle stehn?",
+      "english": "Do you not see the turtles and the lobsters all standing there?"
     },
     {
       "id": 34,
-      "german": "Bist doch, bist nicht, bist doch, bist nicht, nicht beim Tanz dabei?“ Vielen Dank, das ist ein sehr interessanter Tanz zum Zuschauen,“ sagte Alice, recht froh, daß er endlich vor - über war, „und vor allem gefällt mir das seltsame Lied von dem Weißling!“ „Ach, was die Weißlinge betrifft,“ sagte die Falsche Suppenschildkröte, „sie – du hast sie natürlich ge- sehen?“ „Ja,“ sagte Alice, „schon oft beim Mitta–“ Sie brach schnell ab.",
-      "english": "\"You are, you are not, you are, you are not, not joining in the dance?\" \"Thank you very much, that's a very interesting dance to watch,\" said Alice, quite glad that it was finally over, \"and above all, I like the strange song of the White Thing!\" \"Oh, as for the White Things,\" said the False Turtle, \"you have, of course, seen them?\" \"Yes,\" said Alice, \"often at noon—\" She quickly broke off."
+      "german": "Hinter uns da kommt ein Meerschwein, und es tritt mir auf den Schwanz; Und sie warten an dem Strande, daß wir kommen zu dem Tanz.",
+      "english": "There is a porpoise coming behind us, and it is treading on my tail; and they are waiting on the shore for us to come to the dance."
     },
     {
       "id": 35,
-      "german": "„Ich weiß nicht, wo Mitta sein mag,“ sagte die Falsche Suppenschildkröte, „aber wenn du sie so oft gesehen hast, dann weißt du natürlich, wie sie beschaffen sind?“ „Ich glaube schon,“ erwiderte Alice nachdenklich.",
-      "english": "\"I don't know where noon might be,\" said the False Turtle, \"but if you have seen it so often, then you know, of course, what they are like?\" \"I think so,\" replied Alice thoughtfully."
+      "german": "Willst du denn nicht, willst du denn nicht, willst du kommen zu dem Tanz?",
+      "english": "Won't you, won't you, will you come to the dance?"
     },
     {
       "id": 36,
-      "german": "„Sie haben ihre Schwänze in den Mäulern und sind über und über mit Krümeln bedeckt.“ „Das mit den Krümeln ist falsch,“ sagte die Falsche Suppenschildkröte, „Krümel würden im Meer weg- gespült werden.",
-      "english": "\"They have their tails in their mouths and are covered all over with crumbs.\" \"The thing about the crumbs is wrong,\" said the False Turtle, \"crumbs would be washed away in the sea."
+      "german": "Willst du denn nicht, willst du denn nicht, willst du kommen zu dem Tanz?«",
+      "english": "Won't you, won't you, will you come to the dance?\""
     },
     {
       "id": 37,
-      "german": "Aber sie haben ihre Schwänze in den Mäulern; und der Grund ist –“ hier gähnte die Falsche Suppenschildkröte und schloß die Augen.",
-      "english": "But they have their tails in their mouths; and the reason is—\" here the False Turtle yawned and closed its eyes."
+      "german": "»Nein, du kannst es nicht ermessen, wie so herrlich es wird sein, Nehmen sie uns mit den Hummern, werfen uns in's Meer hinein!«",
+      "english": "\"No, you cannot imagine how glorious it will be when they take us with the lobsters and throw us into the sea!\""
     },
     {
       "id": 38,
-      "german": "„Nenn' ihr den Grund und das alles,“ sagte sie zu dem Greif.",
-      "english": "\"Tell her the reason and all that,\" she said to the Griffin."
+      "german": "Doch die Schnecke thät nicht trauen.",
+      "english": "But the snail was not so trusting."
     },
     {
       "id": 39,
-      "german": "„Der Grund ist der,“ sagte der Greif, „daß sie mit den Hummern zum Tanz gehen wollten.",
-      "english": "\"The reason is,\" said the Griffin, \"that they wanted to go dancing with the lobsters."
+      "german": "»Das gefällt mir doch nicht ganz!",
+      "english": "\"I do not altogether like the sound of that!"
     },
     {
       "id": 40,
-      "german": "Deshalb wurden sie ins Meer geworfen.",
-      "english": "That's why they were thrown into the sea."
+      "german": "Viel zu weit, zu weit! ich danke – gehe nicht mit euch zum Tanz!",
+      "english": "Much too far, too far! no, thank you – I will not go with you to the dance!"
     },
     {
       "id": 41,
-      "german": "Deshalb mußten sie sehr weit fliegen.",
-      "english": "That's why they had to fly very far."
+      "german": "Nein, ich kann, ich mag, ich will nicht, kann nicht kommen zu dem Tanz!",
+      "english": "No, I cannot, I would not, I will not, cannot come to the dance!"
     },
     {
       "id": 42,
-      "german": "Deshalb nahmen sie ihre Schwänze fest in das Maul.",
-      "english": "That's why they held their tails tightly in their mouths."
+      "german": "Nein, ich kann, ich mag, ich will nicht, mag nicht kommen zu dem Tanz!«",
+      "english": "No, I cannot, I would not, I will not, would not come to the dance!\""
     },
     {
       "id": 43,
-      "german": "Deshalb konnten sie sie nicht wieder herauskriegen.",
-      "english": "That's why they couldn't get them out again."
+      "german": "Und der Weißfisch sprach dagegen: »'s kommt ja nicht drauf an, wie weit!",
+      "english": "And the whiting answered back: \"It does not matter how far!"
     },
     {
       "id": 44,
-      "german": "Das ist alles.“ „Danke schön,“ sagte Alice, „das ist sehr interessant.",
-      "english": "That's all.\" \"Thank you,\" said Alice, \"that's very interesting."
+      "german": "Ist doch wohl ein andres Ufer, drüben auf der andern Seit'!",
+      "english": "There is surely another shore, over there on the other side!"
     },
     {
       "id": 45,
-      "german": "Ich habe niemals zuvor soviel von dem Weißling gewußt.“ „Ich kann dir noch mehr erzählen, wenn du willst,“ sagte der Greif.",
-      "english": "I have never known so much about the White Thing before.\" \"I can tell you more if you want,\" said the Griffin."
+      "german": "Und noch viele schöne Küsten giebt es außer Engelland's; Nur nicht blöde, liebe Schnecke, komm' geschwind mit mir zum Tanz!",
+      "english": "And there are many more lovely coasts besides England's; only do not be shy, dear snail, come quickly with me to the dance!"
     },
     {
       "id": 46,
-      "german": "„Ist dir bekannt, weshalb er Weißling heißt?“ „Ich habe nie darüber nachgedacht,“ sagte Alice.",
-      "english": "\"Do you know why he is called Weißling?\" \"I never thought about it,\" said Alice."
+      "german": "Willst du denn nicht, willst du denn nicht, willst du kommen zu dem Tanz?",
+      "english": "Won't you, won't you, will you come to the dance?"
     },
     {
       "id": 47,
-      "german": "„Warum?“ „Weil er uns so manches weismacht,“ erwiderte der Greif sehr feierlich.",
-      "english": "\"Why?\" \"Because he makes us believe many things,\" replied the Gryphon very solemnly."
+      "german": "Willst du denn nicht, willst du denn nicht, willst nicht kommen zu dem Tanz?«",
+      "english": "Won't you, won't you, won't you come to the dance?\""
     },
     {
       "id": 48,
-      "german": "„Was macht er Ihnen denn weiß?“ fragte Alice verwundert.",
-      "english": "\"What does he make you believe?\" asked Alice, astonished."
+      "german": "»Danke sehr, es ist sehr, sehr interessant, diesem Tanze zuzusehen,« sagte Alice, obgleich sie sich freute, daß er endlich vorüber war; »und das komische Lied von dem Weißfisch gefällt mir so!«",
+      "english": "\"Thank you very much, it is very, very interesting to watch this dance,\" said Alice, although she was glad that it was over at last; \"and I do so like that funny song about the whiting!\""
     },
     {
       "id": 49,
-      "german": "„Zum Beispiel macht er uns weis, daß er etwas weiß,“ sagte der Greif.",
-      "english": "\"For example, he makes us believe that he knows something,\" said the Gryphon."
+      "german": "»Oh, was die Weißfische anbelangt,« sagte die falsche Schildkröte, »die – du hast sie doch gesehen?«",
+      "english": "\"Oh, as for the whiting,\" said the Mock Turtle, \"they – you have seen them, haven't you?\""
     },
     {
       "id": 50,
-      "german": "„Und damit macht er Sie weiß?“ fragte Alice, die völlig verwirrt war.",
-      "english": "\"And that makes him wise?\" asked Alice, who was completely confused."
+      "german": "»Ja,« sagte Alice, »ich habe sie oft gesehen, bei'm Mitt –« sie hielt schnell inne.",
+      "english": "\"Yes,\" said Alice, \"I have often seen them at dinn –\" she stopped herself quickly."
     },
     {
       "id": 51,
-      "german": "Der Greif schüttelte ungeduldig den Kopf und sagte: „Er macht uns weis, daß er weiß, daß er weiß ist.",
-      "english": "The Gryphon shook his head impatiently and said: \"He makes us believe that he knows that he is wise.\""
+      "german": "»Ich weiß nicht, wer Mitt sein mag,« sagte die falsche Schildkröte, »aber da du sie so oft gesehen hast, so weißt du natürlich, wie sie aussehen?«",
+      "english": "\"I do not know who Dinn may be,\" said the Mock Turtle, \"but as you have seen them so often, of course you know what they look like?\""
     },
     {
       "id": 52,
-      "german": "Des - halb heißt er Weißling, und es ist kein Zeichen von Weisheit, wenn man das nicht weiß.",
-      "english": "\"That's why he is called Weißling, and it is not a sign of wisdom if you don't know that.\""
+      "german": "»Ja, ich glaube,« sagte Alice nachdenklich, »sie haben den Schwanz im Maule, – und sind ganz mit geriebener Semmel bestreut.«",
+      "english": "\"Yes, I think so,\" said Alice thoughtfully, \"they have their tails in their mouths – and are covered all over with breadcrumbs.\""
     },
     {
       "id": 53,
-      "german": "Jetzt weißt du es.“ „Wenn ich der Weißling gewesen wäre,“ sagte Alice, deren Gedanken immer noch bei dem Lied waren, „hät- te ich zu der Grundel gesagt: ,Bitte bleib zurück!",
-      "english": "\"Now you know it.\" \"If I had been the Weißling,\" said Alice, whose thoughts were still on the song, \"I would have said to the Grundel: 'Please stay back!"
+      "german": "»Die geriebene Semmel ist ein Irrthum,« sagte die falsche Schildkröte; »sie würde in der See bald abgespült werden.",
+      "english": "\"The breadcrumbs are a mistake,\" said the Mock Turtle; \"they would soon be washed off in the sea."
     },
     {
       "id": 54,
-      "german": "Dich wollen wir nicht mitnehmen!“ „Sie waren verpflichtet, sie mitzunehmen,“ sagte die Falsche Suppenschildkröte.",
-      "english": "We don't want to take you with us!'\" \"You were obliged to take her with you,\" said the Mock Turtle."
+      "german": "Aber den Schwanz haben sie im Maule, und der Grund ist« – hier gähnte die falsche Schildkröte und machte die Augen zu. – »Sage ihr Alles das von dem Grunde,« sprach sie zum Greifen.",
+      "english": "But they do have their tails in their mouths, and the reason is\" – here the Mock Turtle yawned and shut its eyes. – \"Tell her all about the reason,\" it said to the Gryphon."
     },
     {
       "id": 55,
-      "german": "„Kein vernünftiger Fisch würde irgendwohin ohne Grundel gehen.“ „Wirklich nicht?“ sagte Alice sehr überrascht.",
-      "english": "\"No sensible fish would go anywhere without a Grundel.\" \"Really not?\" said Alice very surprised."
+      "german": "»Der Grund ist,« sagte der Greif, »daß sie durchaus im Hummerballet mittanzen wollten.",
+      "english": "\"The reason is,\" said the Gryphon, \"that they insisted on dancing in the lobster ballet."
     },
     {
       "id": 56,
-      "german": "„Natürlich nicht,“ sagte die Falsche Suppenschildkröte.",
-      "english": "\"Of course not,\" said the Mock Turtle."
+      "german": "So wurden sie denn in die See hinein geworfen.",
+      "english": "So they were thrown into the sea."
     },
     {
       "id": 57,
-      "german": "„Denn wenn ein Fisch zu mir käme und mir erzählte, er werde eine Reise machen, würde ich fragen: ,Mit welcher Grundel´?“ „Meinen Sie nicht ,aus welchem Grund´?“ sagte Alice.",
-      "english": "\"Because if a fish came to me and told me he was going on a journey, I would ask: 'With which Grundel?'\" \"Don't you mean 'for what reason'?\" said Alice."
+      "german": "So mußten sie denn sehr weit fallen.",
+      "english": "So they had to fall a very long way."
     },
     {
       "id": 58,
-      "german": "„Ich meine, was ich sage,“ erwiderte die Falsche Suppenschildkröte beleidigt.",
-      "english": "\"I mean what I say,\" replied the Mock Turtle, offended."
+      "german": "So kamen ihnen denn die Schwänze in die Mäuler.",
+      "english": "So their tails got into their mouths."
     },
     {
       "id": 59,
-      "german": "Und der Greif fügte hinzu: „Komm, laß uns einige deiner Abenteuer hören.“ „Ich könnte Ihnen meine Abenteuer erzählen – angefangen von heute morgen,“ sagte Alice ein bißchen zag - haft, „aber es hat keinen Zweck, bis gestern zurückzugehen, weil ich da eine andere Person war.“ „Erklär' das alles,“ sagte die Falsche Suppenschildkröte.",
-      "english": "And the Gryphon added: \"Come, let us hear some of your adventures.\" \"I could tell you my adventures - starting from this morning,\" said Alice a little hesitantly, \"but it is pointless to go back to yesterday because I was a different person then.\" \"Explain all that,\" said the Mock Turtle."
+      "german": "So konnten sie sie denn nicht wieder heraus bekommen.",
+      "english": "So they could not get them out again."
     },
     {
       "id": 60,
-      "german": "„Nein, nein!",
-      "english": "\"No, no!"
+      "german": "So ist es.«",
+      "english": "That is how it is.\""
     },
     {
       "id": 61,
-      "german": "Erst die Abenteuer,“ sagte der Greif ungeduldig.",
-      "english": "\"First the adventures,\" said the Griffin impatiently."
+      "german": "»Danke dir,« sagte Alice, »es ist sehr interessant.",
+      "english": "\"Thank you,\" said Alice, \"it is very interesting."
     },
     {
       "id": 62,
-      "german": "„Erklärungen brauchen so schrecklich viel Zeit.“ So begann Alice, ihnen ihre Abenteuer zu erzählen von dem Moment an, in dem sie als erstes das Weiße Kaninchen sah.",
-      "english": "\"Explanations take such an awful lot of time.\" So Alice began to tell them her adventures from the moment she first saw the White Rabbit."
+      "german": "Ich habe nie so viel vom Weißfisch zu hören bekommen.«",
+      "english": "I have never heard so much about the whiting.\""
     },
     {
       "id": 63,
-      "german": "Zunächst war sie dabei ein wenig nervös, mit den beiden Geschöpfen dicht an ihrer Seite, die Augen und Mäuler sehr weit aufrissen, aber beim Weitererzählen faßte sie Mut.",
-      "english": "At first, she was a little nervous, with the two creatures close by her side, their eyes and mouths wide open, but as she continued to tell the story, she gained courage."
+      "german": "»Ich kann dir noch mehr über ihn sagen, wenn du willst,« sagte der Greif, »weißt du, warum er Weißfisch heißt?«",
+      "english": "\"I can tell you more about it if you like,\" said the Gryphon, \"do you know why it is called a whiting?\" (In German, \"Weißfisch\", white fish.)"
     },
     {
       "id": 64,
-      "german": "Ihre Zuhörer waren völlig still, bis sie zu dem Teil kam, wo sie „Du bist alt, Vater William“ vor der Raupe aufsagte und die Worte alle anders herauskamen, und da holte die Falsche Suppenschildkröte tief Luft und sagte: „Das ist sehr merk- würdig!“ „Das ist alles so merkwürdig, wie es nur sein kann,“ sagte der Greif.",
-      "english": "Her listeners were completely silent until she reached the part where she recited \"You are old, Father William\" in front of the Caterpillar, and the words all came out differently, and then the Mock Turtle took a deep breath and said, \"That is very remarkable!\" \"That is as strange as it can possibly be,\" said the Griffin."
+      "german": "»Ich habe darüber noch nicht nachgedacht,« sagte Alice.",
+      "english": "\"I have never thought about it,\" said Alice."
     },
     {
       "id": 65,
-      "german": "„Alles kam anders heraus!“ wiederholte die Falsche Suppenschildkröte nachdenklich.",
-      "english": "\"Everything came out differently!\" the Mock Turtle repeated thoughtfully."
+      "german": "»Warum?«",
+      "english": "\"Why?\""
     },
     {
       "id": 66,
-      "german": "„Ich möchte gern, daß sie es jetzt versucht und etwas aufsagt.",
-      "english": "\"I would like her to try it now and recite something."
+      "german": "»Darum eben,« sagte der Greif mit tiefer, feierlicher Stimme, »weil man so wenig von ihm weiß.",
+      "english": "\"Just for this reason,\" said the Gryphon in a deep, solemn voice, \"because people know (\"wissen\") so little about it."
     },
     {
       "id": 67,
-      "german": "Sag' ihr, sie soll anfangen.“ Sie sah den Greif an, als dächte sie, er habe über Alice zu bestimmen.",
-      "english": "Tell her to start.\" She looked at the Griffin as if she thought he had authority over Alice."
+      "german": "Nun aber mußt du uns auch etwas von deinen Abenteuern erzählen.«",
+      "english": "But now you must tell us something about your adventures too.\""
     },
     {
       "id": 68,
-      "german": "„Steh auf und trage ,Hör' die Stimme des Faulpelz´ vor,“ sagte der Greif.",
-      "english": "\"Get up and recite 'Hark! The voice of the Lazybones,'\" said the Griffin."
+      "german": "»Ich könnte euch meine Erlebnisse von heute früh an erzählen,« sagte Alice verschämt, »aber bis gestern zurück zu gehen, wäre ganz unnütz, weil ich da jemand Anderes war.«",
+      "english": "\"I could tell you what has happened to me since this morning,\" said Alice shyly, \"but there would be no use at all in going back to yesterday, because I was somebody else then.\""
     },
     {
       "id": 69,
-      "german": "„Wie die Geschöpfe einen herumkommandieren und Schulaufgaben abfragen!“ dachte Alice.",
-      "english": "\"How the creatures command you around and ask for homework!\" thought Alice."
+      "german": "»Erkläre das deutlich,« sagte die falsche Schildkröte.",
+      "english": "\"Explain that clearly,\" said the Mock Turtle."
     },
     {
       "id": 70,
-      "german": "„Da könnte ich ja gleich in der Schule sein.“ Sie stand jedoch auf und fing an, es aufzusagen, aber ihr Kopf war so voll von der Hummer-Quadrille, daß sie kaum wußte, was sie sagte, und tatsächlich kam sehr Seltsames heraus: – „Hör' die Stimme des Hummers; er sagt klipp und klar: ,Ach, du brietst mich zu braun, ich muß zuckern mein Haar.´ Wie ein Huhn mit den Lidern, macht er mit der Nas' Seinen Gurt zu und ordnet die Zehen im Gras.",
-      "english": "\"I might as well be in school.\" However, she got up and began to recite, but her head was so full of the Lobster Quadrille that she hardly knew what she was saying, and indeed, very strange things came out: - \"Hark! The voice of the lobster; he says loud and clear: 'Oh, you roasted me too brown, I must sugar my hair.' Like a hen with its eyelids, he fastens his belt with his nose and arranges his toes in the grass."
+      "german": "»Nein, die Erlebnisse erst,« sagte der Greif in ungeduldigem Tone, »Erklärungen nehmen so schrecklich viel Zeit fort.«",
+      "english": "\"No, the adventures first,\" said the Gryphon in an impatient tone, \"explanations take up such a dreadful amount of time.\""
     },
     {
       "id": 71,
-      "german": "Wird die Sandbank ganz trocken, dann ist er voll Hohn Und spricht von dem Hai in verächtlichem Ton.",
-      "english": "When the sandbank is completely dry, then he is full of scorn and speaks of the shark in a contemptuous tone."
+      "german": "Alice fing also an, ihnen ihre Abenteuer von da an zu erzählen, wo sie das weiße Kaninchen zuerst gesehen hatte.",
+      "english": "So Alice began to tell them her adventures from the time when she had first seen the White Rabbit."
     },
     {
       "id": 72,
-      "german": "Doch steigt die Flut, sieht er die Flosse des Hais, Und jetzt spricht er nur noch ganz schüchtern und leis.“ „Das ist anders als das, was ich aufgesagt habe, als ich ein Kind war,“ sagte der Greif.",
-      "english": "But when the tide rises, he sees the shark's fin, and now he speaks only very shyly and softly.\" \"That is different from what I recited when I was a child,\" said the Griffin."
+      "german": "Im Anfange war sie etwas ängstlich, die beiden Thiere kamen ihr so nah, eins auf jeder Seite, und sperrten Augen und Mund so weit auf; aber nach und nach wurde sie dreister.",
+      "english": "At first she was a little nervous, the two animals came so close to her, one on each side, and opened their eyes and mouths so wide; but little by little she grew bolder."
     },
     {
       "id": 73,
-      "german": "„Also ich habe es nie zuvor gehört,“ sagte die Falsche Sup- penschildkröte, „aber es klingt ungewöhnlich blödsinnig.“ Alice sagte nichts.",
-      "english": "\"Well, I've never heard it before,\" said the Mock Turtle, \"but it sounds unusually silly.\" Alice said nothing."
+      "german": "Ihre Zuhörer waren ganz ruhig, bis sie an die Stelle kam, wo sie der Raupe 'Ihr seid alt, Vater Martin' hergesagt hatte, und wo lauter andere Worte gekommen waren, da holte die falsche Schildkröte tief Athem und sagte: »das ist sehr merkwürdig.«",
+      "english": "Her listeners were quite quiet until she came to the part where she had recited 'You are old, Father Martin' to the Caterpillar and the words had all come out differently; then the Mock Turtle took a deep breath and said: \"That is very strange.\""
     },
     {
       "id": 74,
-      "german": "Sie hatte sich hingesetzt, die Hände vors Gesicht geschlagen, und fragte sich, ob jemals wieder irgend etwas auf gewöhnliche Weise geschehen würde.",
-      "english": "She had sat down, her hands covering her face, and wondered if anything would ever happen in a normal way again."
+      "german": "»Es ist Alles so merkwürdig, wie nur möglich,« sagte der Greif.",
+      "english": "\"It is all as strange as can be,\" said the Gryphon."
     },
     {
       "id": 75,
-      "german": "„Ich möchte es gern erklärt haben,“ sagte die Falsche Sup- penschildkröte.",
-      "english": "\"I would like it to be explained,\" said the Mock Turtle."
+      "german": "»Es kam ganz verschieden!« wiederholte die falsche Schildkröte gedankenvoll.",
+      "english": "\"It all came out differently!\" repeated the Mock Turtle thoughtfully."
     },
     {
       "id": 76,
-      "german": "„Sie kann es nicht erklären,“ sagte der Greif hastig.",
-      "english": "\"She can't explain it,\" said the Griffin hastily."
+      "german": "»Ich möchte sie wohl etwas hersagen hören.",
+      "english": "\"I should like to hear her recite something."
     },
     {
       "id": 77,
-      "german": "„Mach weiter mit der nächsten Strophe.“ „Aber das mit seinen Zehen?“ insistierte die Falsche Suppen- schildkröte.",
-      "english": "\"Continue with the next stanza.\" \"But what about his toes?\" insisted the Mock Turtle."
+      "german": "Sage ihr, daß sie anfangen soll.«",
+      "english": "Tell her to begin.\""
     },
     {
       "id": 78,
-      "german": "„Wie konnte er sie denn mit seiner Nase ordnen?“ „Es ist die erste Position beim Tanzen,“ sagte Alice, aber sie war von der ganzen Sache furchtbar verwirrt und sehnte sich danach, das Thema zu wechseln.",
-      "english": "\"How could he arrange her with his nose?\" \"It's the first position in dancing,\" said Alice, but she was terribly confused by the whole thing and longed to change the subject."
+      "german": "Sie sah den Greifen an, als ob sie dächte, daß er einigen Einfluß auf Alice habe.",
+      "english": "It looked at the Gryphon as if it thought that it had some influence over Alice."
     },
     {
       "id": 79,
-      "german": "„Mach weiter mit der nächsten Strophe,“ wiederholte der Greif.",
-      "english": "\"Continue with the next stanza,\" the Griffin repeated."
+      "german": "»Steh' auf und sage her: 'Preisend mit viel schönen Reden',« sagte der Greif.",
+      "english": "\"Stand up and recite: 'Praising with many fine speeches',\" said the Gryphon."
     },
     {
       "id": 80,
-      "german": "„Sie beginnt ,Ich kam in den Garten´.“ Alice wagte nicht zu widersprechen, obwohl sie sicher war, daß alles falsch herauskommen würde, und sie fuhr mit zitternder Stimme fort: – „Ich kam in den Garten und sah dort verdutzt, Wie der Kauz mit dem Panther Pasteten verputzt: Fleisch, Kruste und Sauce aß der Panther schnell weg, Und dem Kauz hinterblieb nur das leere Gedeck.",
-      "english": "\"She begins, 'I came into the garden.'\" Alice did not dare to disagree, although she was sure that everything would turn out wrong, and she continued in a trembling voice: – \"I came into the garden and saw there, astonished, How the Owl and the Panther were eating pies: The Panther quickly devoured meat, crust, and sauce, And the Owl was left with only the empty plate."
+      "german": "»Wie die Geschöpfe alle Einen kommandiren und Gedichte aufsagen lassen!« dachte Alice, »dafür könnte ich auch lieber gleich in der Schule sein.«",
+      "english": "\"How these creatures all order one about and make one recite poems!\" thought Alice, \"I might just as well be at school right now.\""
     },
     {
       "id": 81,
-      "german": "Die Pasteten war'n alle; dem Kauz, der erbost, Vermachte der Panther den Löffel zum Trost.",
-      "english": "The pies were all gone; to the Owl, who was furious, The Panther left the spoon as a consolation."
+      "german": "Sie stand jedoch auf und fing an, das Gedicht herzusagen; aber ihr Kopf war so voll von dem Hummerballet, daß sie kaum wußte, was sie sagte, und die Worte kamen sehr sonderbar: –",
+      "english": "However, she stood up and began to recite the poem; but her head was so full of the lobster ballet that she hardly knew what she was saying, and the words came out very strangely: –"
     },
     {
       "id": 82,
-      "german": "Er selbst griff das Messer, und schließlich – mir graut's – Beschloß er voll Gier das Bankett mit –“ „Was hat es für einen Zweck, all dieses Zeug aufzusagen,“ unterbrach die Falsche Suppenschildkröte, „wenn du es nicht erklärst?",
-      "english": "He himself took the knife, and finally – I dread to think – He greedily decided to end the banquet with –\" \"What’s the point of reciting all this stuff,\" interrupted the Mock Turtle, \"if you don't explain it?"
+      "german": "»Preisend mit viel schönen Kniffen seiner Scheeren Werth und Zahl, Stand der Hummer vor dem Spiegel in der schönen rothen Schal'!",
+      "english": "\"Praising with many fine pinches the worth and number of his claws, the lobster stood before the mirror in his lovely red shawl!"
     },
     {
       "id": 83,
-      "german": "Es ist bei weitem das Konfuseste, was ich jemals gehört habe.“ „Ja, ich glaube, du hörst besser auf,“ sagte der Greif, und Alice war darüber nur zu froh.",
-      "english": "It is by far the most confusing thing I have ever heard.\" \"Yes, I think you should stop,\" said the Griffin, and Alice was only too glad about it."
+      "german": "»Herrlich,« sprach der Fürst der Krebse, »steht mir dieser lange Bart!«",
+      "english": "\"Splendidly,\" said the prince of the crabs, \"this long beard suits me!\""
     },
     {
       "id": 84,
-      "german": "„Sollen wir eine andere Figur der Hummer-Quadrille probieren oder,“ fuhr der Greif fort, „möchtest du lie- ber, daß dir die Falsche Suppenschildkröte ein anderes Lied vorsingt?“ „Oh, ein Lied bitte, wenn die Falsche Suppenschildkröte so freundlich sein will,“ erwiderte Alice so eifrig, daß der Greif ziemlich beleidigt sagte: „Hm!",
-      "english": "\"Shall we try another figure of the Lobster Quadrille or,\" the Griffin continued, \"would you rather have the Mock Turtle sing you another song?\" \"Oh, a song please, if the Mock Turtle would be so kind,\" Alice replied so eagerly that the Griffin said rather offended: \"Hm!"
+      "german": "Rückt die Füße mit der Nase auswärts, als er dieses sagt.«",
+      "english": "He turns out his feet with his nose as he says this.\""
     },
     {
       "id": 85,
-      "german": "Über Geschmack läßt sich nicht streiten!",
-      "english": "There's no arguing about taste!"
+      "german": "»Das ist anders, als ich's als Kind gesagt habe,« sagte der Greif.",
+      "english": "\"That is different from the way I used to say it as a child,\" said the Gryphon."
     },
     {
       "id": 86,
-      "german": "Sing für sie ,Schild- krötensuppe´, willst du, Alte?“ Die Falsche Suppenschildkröte seufzte tief und begann mit tränenerstickter Stimme dies zu singen: – „Herrliche Suppe, fett und grün, läßt den Gaumen Wasser ziehn!",
-      "english": "Sing for her, 'Turtle Soup,' will you, old girl?\" The Mock Turtle sighed deeply and began to sing this with a voice choked with tears: – \"Glorious soup, rich and green, makes the palate water!"
+      "german": "»Ich habe es zwar noch niemals gehört,« sagte die falsche Schildkröte; »aber es klingt wie blühender Unsinn.«",
+      "english": "\"Well, I have never heard it before,\" said the Mock Turtle; \"but it sounds like perfect nonsense.\""
     },
     {
       "id": 87,
-      "german": "Wer gäbe dafür nicht was aus?",
-      "english": "Who wouldn't give anything for that?"
+      "german": "Alice erwiederte nichts; sie setzte sich, bedeckte das Gesicht mit beiden Händen und überlegte, ob wohl je wieder irgend etwas natürlich sein würde.",
+      "english": "Alice said nothing in reply; she sat down, covered her face with both hands and wondered whether anything would ever be natural again."
     },
     {
       "id": 88,
-      "german": "Suppe des Abends, herrlicher Schmaus!",
-      "english": "Soup of the evening, glorious feast!"
+      "german": "»Ich möchte es gern erklärt haben,« sagte die falsche Schildkröte.",
+      "english": "\"I should like to have it explained,\" said the Mock Turtle."
     },
     {
       "id": 89,
-      "german": "Suppe des Abends, herrlicher Schmaus!",
-      "english": "Soup of the evening, glorious feast!"
+      "german": "»Sie kann's nicht erklären,« warf der Greif schnell ein.",
+      "english": "\"She can't explain it,\" the Gryphon put in quickly."
     },
     {
       "id": 90,
-      "german": "Herr-rrlicher Schmaa-aus!",
-      "english": "Glor-rrious fea-aast!\""
+      "german": "»Sage den nächsten Vers.«",
+      "english": "\"Say the next verse.\""
     },
     {
       "id": 91,
-      "german": "Herr-rrlicher Schmaa-aus!",
-      "english": "Wonderful feast!"
+      "german": "»Aber das von den Füßen?« fragte die falsche Schildkröte wieder.",
+      "english": "\"But that part about the feet?\" the Mock Turtle asked again."
     },
     {
       "id": 92,
-      "german": "Suu-uuppe des A-a-ahabends, Herrlicher, herrlicher Schmaus!",
-      "english": "Soup of the evening, wonderful, wonderful feast!"
+      "german": "»Wie kann er sie mit der Nase auswärts rücken?«",
+      "english": "\"How can he turn them out with his nose?\""
     },
     {
       "id": 93,
-      "german": "Herrliche Suppe!",
-      "english": "Wonderful soup!"
+      "german": "»Es ist die erste Position bei'm Tanzen,« sagte Alice; aber sie war über Alles dies entsetzlich verwirrt und hätte am liebsten aufgehört.",
+      "english": "\"It is the first position in dancing,\" said Alice; but she was dreadfully confused by all this and would have liked best to stop."
     },
     {
       "id": 94,
-      "german": "Was soll Fisch Oder Wildpret auf dem Tisch?",
-      "english": "What should fish or game be doing on the table?"
+      "german": "»Sage den nächsten Vers!« wiederholte der Greif ungeduldig, »er fängt an: 'Seht mein Land!'«",
+      "english": "\"Say the next verse!\" repeated the Gryphon impatiently, \"it begins: 'See my land!'\""
     },
     {
       "id": 95,
-      "german": "Wer von euch tauschte nicht ganz schlau s olches Zeug gegen den herrlichen Schmaus?",
-      "english": "Who among you wouldn't trade such stuff for the wonderful feast?"
+      "german": "Alice wagte nicht, es abzuschlagen, obgleich sie überzeugt war, es würde Alles falsch kommen, sie fuhr also mit zitternder Stimme fort: –",
+      "english": "Alice did not dare to refuse, although she was sure that it would all come out wrong, so she went on in a trembling voice: –"
     },
     {
       "id": 96,
-      "german": "Solches Zeug gegen den herrlichen Schmaus?",
-      "english": "Such stuff for the wonderful feast?"
+      "german": "»Seht mein Land und grüne Fluten,« sprach ein fetter Lachs vom Rhein; Goldne Schuppen meine Rüstung, und mit Austern trink' ich Wein.«",
+      "english": "\"See my land and green waters,\" said a fat salmon from the Rhine; \"golden scales are my armour, and with oysters I drink wine.\""
     },
     {
       "id": 97,
-      "german": "Herr-rrlicher Schmaa-aus!",
-      "english": "Wonderful feast!"
+      "german": "»Wozu sollen wir das dumme Zeug mit anhören,« unterbrach sie die falsche Schildkröte, »wenn sie es nicht auch erklären kann?",
+      "english": "\"Why should we listen to this silly stuff,\" the Mock Turtle interrupted her, \"if she cannot explain it as well?"
     },
     {
       "id": 98,
-      "german": "Herr-rrlicher Schmaa-aus!",
-      "english": "Wonderful feast!"
+      "german": "Es ist das verworrenste Zeug, das ich je gehört habe!«",
+      "english": "It is the most confused stuff I have ever heard!\""
     },
     {
       "id": 99,
-      "german": "Suu-uuppe des A-a-ahabends, Herrlicher, herrli-CHER SCHMAUS!“ „Den Refrain noch einmal!“ schrie der Greif, und die Falsche Suppenschildkröte hatte gerade begonnen, ihn zu wiederholen, als aus der Ferne der Ruf „Der Prozeß fängt an!“ zu hören war.",
-      "english": "\"Soup of the evening, wonderful, wonderful feast!\" \"Once more the refrain!\" shouted the Griffin, and the false turtle had just begun to repeat it when from afar the call \"The trial is starting!\" could be heard."
+      "german": "»Ja, ich glaube auch, es ist besser du hörst auf,« sagte der Greif, und Alice gehorchte nur zu gern.",
+      "english": "\"Yes, I also think you had better stop,\" said the Gryphon, and Alice was only too glad to obey."
     },
     {
       "id": 100,
-      "german": "„Los, komm!“ rief der Greif, und Alice bei der Hand nehmend eilte er davon, ohne auf das Ende des Liedes zu warten.",
-      "english": "\"Come on, let's go!\" cried the Griffin, and taking Alice by the hand, he hurried away without waiting for the end of the song."
+      "german": "»Sollen wir noch eine Figur von dem Hummerballet versuchen?« fuhr der Greif fort.",
+      "english": "\"Shall we try another figure of the lobster ballet?\" the Gryphon went on."
     },
     {
       "id": 101,
-      "german": "„Was ist das für ein Prozeß?“ keuchte Alice beim Rennen, aber der Greif antwortete nur: „Los, komm!“ und rannte noch schneller, während immer schwächer, von der Brise, die ihnen folgte, getragen, die melancholi- schen Worte ertönten: „Suu-uuppe des A-a-ahabends, Herrlicher, herrlicher Schmaus!“",
-      "english": "\"What kind of trial is this?\" gasped Alice while running, but the Griffin only answered, \"Come on!\" and ran even faster, while the melancholic words, carried by the breeze that followed them, grew fainter: \"Soup of the evening, wonderful, wonderful feast!\""
+      "german": "»Oder möchtest du lieber, daß die falsche Schildkröte dir ein Lied vorsingt?«",
+      "english": "\"Or would you rather have the Mock Turtle sing you a song?\""
+    },
+    {
+      "id": 102,
+      "german": "»Oh, ein Lied! bitte, wenn die falsche Schildkröte so gut sein will,« antwortete Alice mit solchem Eifer, daß der Greif etwas beleidigt sagte: »Hm! der Geschmack ist verschieden!",
+      "english": "\"Oh, a song! please, if the Mock Turtle would be so kind,\" answered Alice so eagerly that the Gryphon said, a little offended: \"Hm! tastes differ!"
+    },
+    {
+      "id": 103,
+      "german": "Singe ihr vor 'Schildkrötensuppe', hörst du, alte Tante?«",
+      "english": "Sing her 'Turtle Soup', do you hear, old auntie?\""
+    },
+    {
+      "id": 104,
+      "german": "Die falsche Schildkröte seufzte tief auf und fing an, mit halb von Schluchzen erstickter Stimme, so zu singen: –",
+      "english": "The Mock Turtle gave a deep sigh and began, in a voice half choked with sobs, to sing this: –"
+    },
+    {
+      "id": 105,
+      "german": "»Schöne Suppe, so schwer und so grün, Dampfend in der heißen Terrin'!",
+      "english": "\"Beautiful soup, so rich and so green, steaming in the hot tureen!"
+    },
+    {
+      "id": 106,
+      "german": "Wem nach einem so schönen Gericht Wässerte denn der Mund wohl nicht?",
+      "english": "Whose mouth would not water for so fine a dish?"
+    },
+    {
+      "id": 107,
+      "german": "Kön'gin der Suppen, du schönste Supp'!",
+      "english": "Queen of soups, you most beautiful soup!"
+    },
+    {
+      "id": 108,
+      "german": "Kön'gin der Suppen, du schönste Supp'!",
+      "english": "Queen of soups, you most beautiful soup!"
+    },
+    {
+      "id": 109,
+      "german": "Wu – underschöne Su – uppe!",
+      "english": "Wo – onderful so – oup!"
+    },
+    {
+      "id": 110,
+      "german": "Wu – underschöne Su – uppe!",
+      "english": "Wo – onderful so – oup!"
+    },
+    {
+      "id": 111,
+      "german": "Kö – önigin der Su – uppen, Wunder-wunderschöne Supp'!",
+      "english": "Quee – een of so – oups, wonder-wonderful soup!"
+    },
+    {
+      "id": 112,
+      "german": "Schöne Suppe, wer fragt noch nach Fisch, Wildpret oder was sonst auf dem Tisch?",
+      "english": "Beautiful soup, who still asks for fish, game or whatever else is on the table?"
+    },
+    {
+      "id": 113,
+      "german": "Alles lassen wir stehen zu p Reisen allein die wunderschöne Supp', Preisen allein die wunderschöne Supp'!",
+      "english": "We leave it all standing just to p raise the wonderful soup, to praise only the wonderful soup!"
+    },
+    {
+      "id": 114,
+      "german": "Wu – underschöne Su – uppe!",
+      "english": "Wo – onderful so – oup!"
+    },
+    {
+      "id": 115,
+      "german": "Wu – underschöne Su – uppe!",
+      "english": "Wo – onderful so – oup!"
+    },
+    {
+      "id": 116,
+      "german": "Kö – önigin der Su – uppen, Wunder-wunderschöne Supp'!",
+      "english": "Quee – een of so – oups, wonder-wonderful soup!"
+    },
+    {
+      "id": 117,
+      "german": "»Den Chor noch einmal!« rief der Greif, und die falsche Schildkröte hatte ihn eben wieder angefangen, als ein Ruf: »Das Verhör fängt an!« in der Ferne erscholl.",
+      "english": "\"The chorus once more!\" cried the Gryphon, and the Mock Turtle had just begun it again when a cry of \"The trial is beginning!\" rang out in the distance."
+    },
+    {
+      "id": 118,
+      "german": "»Komm schnell!« rief der Greif, und Alice bei der Hand nehmend lief er fort, ohne auf das Ende des Gesanges zu warten.",
+      "english": "\"Come quickly!\" cried the Gryphon, and taking Alice by the hand, it ran off without waiting for the end of the song."
+    },
+    {
+      "id": 119,
+      "german": "»Was für ein Verhör?« keuchte Alice bei'm Rennen; aber der Greif antwortete nichts als: »Komm schnell!« und rannte weiter, während schwächer und schwächer, vom Winde getragen, die Worte ihnen folgten: –",
+      "english": "\"What trial?\" panted Alice as she ran; but the Gryphon only answered: \"Come quickly!\" and ran on, while fainter and fainter, carried by the wind, the words followed them: –"
+    },
+    {
+      "id": 120,
+      "german": "»Kö – önigin der Su – uppen, Wunder-wunderschöne Supp'!«",
+      "english": "\"Quee – een of so – oups, wonder-wonderful soup!\""
     }
   ],
   "bookId": "alice-im-wunderland",

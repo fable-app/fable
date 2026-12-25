@@ -4,15 +4,13 @@
  * Port from Expo Router to React Navigation
  */
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   View,
   Text,
   ScrollView,
   TouchableOpacity,
   StyleSheet,
-  NativeScrollEvent,
-  NativeSyntheticEvent,
   Platform,
   StatusBar as RNStatusBar,
 } from 'react-native';
@@ -20,11 +18,20 @@ import { useNavigation, useRoute } from '@react-navigation/native';
 import type { StackNavigationProp } from '@react-navigation/stack';
 import type { RouteProp } from '@react-navigation/native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import * as Speech from 'expo-speech';
-import { colors, typography, spacing } from '@fable/design-system';
-import { loadStory, getStoryMetadata } from '@fable/core';
-import type { Story, Sentence, StoryMetadata } from '@fable/core';
-import { useStoryProgress } from '../hooks/useProgress';
+import { typography } from '@fable/design-system';
+import { useNarration, useReadingPosition } from '@fable/core';
+import type { Story } from '@fable/core';
+import { createThemedStyles, useTokens } from '../config/styles';
+import { useSDKContext } from '../context/SDKContext';
+import { useStories } from '../services/StoryProvider';
+import {
+  trackAudioEvent,
+  trackLanguageOrderChange,
+  trackReadingSpeedChange,
+  trackScreenView,
+  trackStoryComplete,
+  trackStoryStart,
+} from '../utils/analytics';
 import type { RootStackParamList } from '../navigation/types';
 
 type NavigationProp = StackNavigationProp<RootStackParamList, 'Reader'>;
@@ -35,53 +42,60 @@ export function ReaderScreen() {
   const route = useRoute<RoutePropType>();
   const { storyId } = route.params;
 
+  const styles = useStyles();
+  const { colors } = useTokens();
+  const { analyticsProvider, onStoryStart, onStoryComplete } = useSDKContext();
+  const { stories, loadStory } = useStories();
+
   const [story, setStory] = useState<Story | null>(null);
   const [loading, setLoading] = useState(true);
-
-  const scrollViewRef = useRef<ScrollView>(null);
-  const [currentSentence, setCurrentSentence] = useState(0);
-  const currentSentenceRef = useRef(0);
-  const sentencePositions = useRef<Map<number, number>>(new Map());
-  const hasScrolledToProgress = useRef(false);
-
-  // Audio playback state
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [playingSentence, setPlayingSentence] = useState<number | null>(null);
-  const audioQueue = useRef<number[]>([]);
-  const isNavigating = useRef(false);
-  const navigationTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const sentenceCount = story?.sentences.length ?? 0;
 
   // Settings state
   const [showSettings, setShowSettings] = useState(false);
-  const [readingSpeed, setReadingSpeed] = useState(0.70);
+  const [readingSpeed, setReadingSpeed] = useState(0.7);
   const [germanFirst, setGermanFirst] = useState(true);
 
-  // Chapter navigation
-  const [bookMetadata, setBookMetadata] = useState<StoryMetadata | null>(null);
-  const [currentChapterIndex, setCurrentChapterIndex] = useState<number>(-1);
-  const [previousChapterId, setPreviousChapterId] = useState<string | null>(null);
-  const [nextChapterId, setNextChapterId] = useState<string | null>(null);
-
-  const { progress, updateProgress } = useStoryProgress(storyId);
+  // Audio playback and position in the story
+  const { playingSentence, isPlaying, play, stop, skipTo } = useNarration({
+    sentences: story?.sentences ?? [],
+    speed: readingSpeed,
+    onSentence: (index) => goToSentence(index),
+  });
+  const { currentSentence, goToSentence, onSentenceLayout, scrollViewProps } =
+    useReadingPosition({
+      storyId: story?.id,
+      sentenceCount,
+      isPlaying,
+      onComplete: (progress) =>
+        trackStoryComplete(analyticsProvider, storyId, progress, onStoryComplete),
+    });
 
   // Load story
   useEffect(() => {
-    const fetchStory = async () => {
-      try {
-        setLoading(true);
-        const loadedStory = await loadStory(storyId);
-        if (loadedStory) {
-          setStory(loadedStory);
-        }
-      } catch (error) {
-        console.error('Failed to load story:', error);
-      } finally {
-        setLoading(false);
-      }
+    let cancelled = false;
+    setLoading(true);
+    loadStory(storyId)
+      .then((loaded) => {
+        if (!cancelled) setStory(loaded);
+      })
+      .catch((error) => console.error('Failed to load story:', error))
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
     };
-
-    fetchStory();
+    // Not on `loadStory`: a host app that passes a new array on every render
+    // would make the open story load again each time.
   }, [storyId]);
+
+  // Report the story as started once it is open
+  useEffect(() => {
+    if (!story) return;
+    trackScreenView(analyticsProvider, 'Reader');
+    trackStoryStart(analyticsProvider, story.id, onStoryStart);
+  }, [story?.id]);
 
   // Configure StatusBar for Android
   useEffect(() => {
@@ -89,264 +103,42 @@ export function ReaderScreen() {
       RNStatusBar.setTranslucent(false);
       RNStatusBar.setBackgroundColor(colors.background.primary);
     }
-  }, []);
+  }, [colors]);
 
-  // Load book metadata and determine chapter navigation
-  useEffect(() => {
-    if (story?.bookId) {
-      const loadBookInfo = async () => {
-        const bookData = await loadStory(story.bookId!);
-        if (bookData) {
-          setBookMetadata(bookData as any);
-
-          const chapters = (bookData as any).chapters;
-          if (chapters) {
-            const currentIndex = chapters.findIndex((ch: any) => ch.id === story.id);
-            setCurrentChapterIndex(currentIndex);
-
-            if (currentIndex > 0) {
-              setPreviousChapterId(chapters[currentIndex - 1].id);
-            }
-            if (currentIndex < chapters.length - 1) {
-              setNextChapterId(chapters[currentIndex + 1].id);
-            }
-          }
-        }
-      };
-      loadBookInfo();
-    }
-  }, [story?.id, story?.bookId]);
-
-  // Scroll to last read position on mount
-  useEffect(() => {
-    if (progress && !hasScrolledToProgress.current && sentencePositions.current.size > 0) {
-      const lastIndex = progress.lastSentenceIndex;
-      const position = sentencePositions.current.get(lastIndex);
-
-      if (position !== undefined && scrollViewRef.current) {
-        setTimeout(() => {
-          scrollViewRef.current?.scrollTo({ y: position, animated: false });
-          setCurrentSentence(lastIndex);
-          hasScrolledToProgress.current = true;
-        }, 100);
-      }
-    }
-  }, [progress, sentencePositions.current.size]);
-
-  // Update ref whenever currentSentence changes
-  useEffect(() => {
-    currentSentenceRef.current = currentSentence;
-  }, [currentSentence]);
-
-  // Save progress when sentence changes (debounced)
-  useEffect(() => {
-    if (currentSentence > 0 && story) {
-      const timer = setTimeout(() => {
-        updateProgress({
-          storyId: story.id,
-          sentenceIndex: currentSentence,
-          totalSentences: story.sentences.length,
-        });
-      }, 500);
-
-      return () => clearTimeout(timer);
-    }
-  }, [currentSentence, story, updateProgress]);
-
-  // Track which sentence is currently visible
-  const handleScroll = (event: NativeSyntheticEvent<NativeScrollEvent>) => {
-    const scrollY = event.nativeEvent.contentOffset.y;
-
-    let closestIndex = 0;
-    let minDistance = Infinity;
-
-    sentencePositions.current.forEach((position, index) => {
-      const distance = Math.abs(position - scrollY);
-      if (distance < minDistance) {
-        minDistance = distance;
-        closestIndex = index;
-      }
-    });
-
-    if (closestIndex !== currentSentence) {
-      setCurrentSentence(closestIndex);
-    }
-  };
-
-  // Measure sentence positions for accurate scroll tracking
-  const handleSentenceLayout = (index: number, y: number) => {
-    sentencePositions.current.set(index, y);
-  };
-
-  // Play German audio sentence by sentence
-  const playNextSentence = () => {
-    if (!story || audioQueue.current.length === 0) {
-      setIsPlaying(false);
-      setPlayingSentence(null);
-      isNavigating.current = false;
-      return;
-    }
-
-    const nextIndex = audioQueue.current[0];
-    const sentence = story.sentences[nextIndex];
-
-    setPlayingSentence(nextIndex);
-    setCurrentSentence(nextIndex);
-
-    const position = sentencePositions.current.get(nextIndex);
-    if (position !== undefined && scrollViewRef.current) {
-      scrollViewRef.current.scrollTo({ y: position - 100, animated: true });
-    }
-
-    Speech.speak(sentence.german, {
-      language: 'de-DE',
-      rate: readingSpeed,
-      pitch: 1.0,
-      onStart: () => {
-        audioQueue.current.shift();
-        isNavigating.current = false;
-      },
-      onDone: () => {
-        setTimeout(() => {
-          playNextSentence();
-        }, 500);
-      },
-      onStopped: () => {
-        if (!isNavigating.current) {
-          setIsPlaying(false);
-          setPlayingSentence(null);
-          audioQueue.current = [];
-        }
-      },
-      onError: (error) => {
-        console.error('Speech error:', error);
-        if (!isNavigating.current) {
-          setIsPlaying(false);
-          setPlayingSentence(null);
-          audioQueue.current = [];
-        } else {
-          if (navigationTimeoutRef.current) {
-            clearTimeout(navigationTimeoutRef.current);
-            navigationTimeoutRef.current = null;
-          }
-          setTimeout(() => {
-            if (audioQueue.current.length > 0 && isNavigating.current) {
-              playNextSentence();
-            }
-          }, 100);
-        }
-      },
-    });
-  };
-
-  const handlePlayPause = async () => {
-    if (!story) return;
-
-    if (isPlaying) {
-      isNavigating.current = false;
-      await Speech.stop();
-      setIsPlaying(false);
-      setPlayingSentence(null);
-      audioQueue.current = [];
-    } else {
-      audioQueue.current = Array.from(
-        { length: story.sentences.length - currentSentence },
-        (_, i) => currentSentence + i
-      );
-      setIsPlaying(true);
-      playNextSentence();
-    }
-  };
+  // The chapters before and after this one
+  const chapters = stories.find((book) => book.id === story?.bookId)?.chapters;
+  const chapterIndex = chapters?.findIndex((chapter) => chapter.id === storyId) ?? -1;
+  const previousChapterId = chapters?.[chapterIndex - 1]?.id;
+  const nextChapterId = chapterIndex < 0 ? undefined : chapters?.[chapterIndex + 1]?.id;
 
   const handleNavigateChapter = (chapterId: string) => {
+    stop();
     setShowSettings(false);
     navigation.push('Reader', { storyId: chapterId });
   };
 
-  const handlePreviousSentence = async () => {
-    if (!story) return;
-
-    const fromSentence = playingSentence ?? currentSentence;
-    if (fromSentence > 0 && isPlaying) {
-      const newIndex = fromSentence - 1;
-
-      if (navigationTimeoutRef.current) {
-        clearTimeout(navigationTimeoutRef.current);
-        navigationTimeoutRef.current = null;
-      }
-
-      isNavigating.current = true;
-      await Speech.stop();
-
-      audioQueue.current = Array.from(
-        { length: story.sentences.length - newIndex },
-        (_, i) => newIndex + i
-      );
-
-      setCurrentSentence(newIndex);
-      setPlayingSentence(newIndex);
-
-      const position = sentencePositions.current.get(newIndex);
-      if (position !== undefined && scrollViewRef.current) {
-        scrollViewRef.current.scrollTo({ y: position - 100, animated: true });
-      }
-
-      navigationTimeoutRef.current = setTimeout(() => {
-        navigationTimeoutRef.current = null;
-        playNextSentence();
-      }, 150);
-    }
+  const handlePlayPause = () => {
+    trackAudioEvent(analyticsProvider, isPlaying ? 'pause' : 'play', storyId, currentSentence);
+    if (isPlaying) stop();
+    else play(currentSentence);
   };
 
-  const handleNextSentence = async () => {
-    if (!story) return;
-
-    const fromSentence = playingSentence ?? currentSentence;
-    if (fromSentence < story.sentences.length - 1 && isPlaying) {
-      const newIndex = fromSentence + 1;
-
-      if (navigationTimeoutRef.current) {
-        clearTimeout(navigationTimeoutRef.current);
-        navigationTimeoutRef.current = null;
-      }
-
-      isNavigating.current = true;
-      await Speech.stop();
-
-      audioQueue.current = Array.from(
-        { length: story.sentences.length - newIndex },
-        (_, i) => newIndex + i
-      );
-
-      setCurrentSentence(newIndex);
-      setPlayingSentence(newIndex);
-
-      const position = sentencePositions.current.get(newIndex);
-      if (position !== undefined && scrollViewRef.current) {
-        scrollViewRef.current.scrollTo({ y: position - 100, animated: true });
-      }
-
-      navigationTimeoutRef.current = setTimeout(() => {
-        navigationTimeoutRef.current = null;
-        playNextSentence();
-      }, 150);
-    }
+  const handleSkip = (action: 'next' | 'previous') => {
+    const index = currentSentence + (action === 'next' ? 1 : -1);
+    trackAudioEvent(analyticsProvider, action, storyId, index);
+    skipTo(index);
   };
 
-  // Cleanup audio on unmount
-  useEffect(() => {
-    return () => {
-      Speech.stop();
-      const finalSentence = currentSentenceRef.current;
-      if (finalSentence > 0 && story) {
-        updateProgress({
-          storyId: story.id,
-          sentenceIndex: finalSentence,
-          totalSentences: story.sentences.length,
-        });
-      }
-    };
-  }, [story, updateProgress]);
+  const changeSpeed = (speed: number) => {
+    setReadingSpeed(speed);
+    trackReadingSpeedChange(analyticsProvider, speed);
+  };
+
+  const changeLanguageOrder = (value: boolean) => {
+    if (value === germanFirst) return;
+    setGermanFirst(value);
+    trackLanguageOrderChange(analyticsProvider, value);
+  };
 
   if (loading || !story) {
     return (
@@ -385,12 +177,10 @@ export function ReaderScreen() {
 
       {/* Scrollable Content */}
       <ScrollView
-        ref={scrollViewRef}
+        {...scrollViewProps}
         style={styles.scrollView}
         contentContainerStyle={styles.contentContainer}
         showsVerticalScrollIndicator={true}
-        onScroll={handleScroll}
-        scrollEventThrottle={200}
       >
         {story.sentences.map((sentence, index) => {
           const isCurrentlyPlaying = playingSentence === index;
@@ -402,10 +192,7 @@ export function ReaderScreen() {
                 styles.sentencePair,
                 isCurrentlyPlaying && styles.sentencePairHighlighted,
               ]}
-              onLayout={(event) => {
-                const layout = event.nativeEvent.layout;
-                handleSentenceLayout(index, layout.y);
-              }}
+              onLayout={(event) => onSentenceLayout(index, event.nativeEvent.layout.y)}
             >
               {germanFirst ? (
                 <>
@@ -441,7 +228,7 @@ export function ReaderScreen() {
       <View style={styles.floatingControlsBar}>
         {isPlaying && (
           <TouchableOpacity
-            onPress={handlePreviousSentence}
+            onPress={() => handleSkip('previous')}
             style={[
               styles.floatingControlButton,
               currentSentence === 0 && styles.floatingControlButtonDisabled,
@@ -470,18 +257,18 @@ export function ReaderScreen() {
 
         {isPlaying && (
           <TouchableOpacity
-            onPress={handleNextSentence}
+            onPress={() => handleSkip('next')}
             style={[
               styles.floatingControlButton,
-              currentSentence === story.sentences.length - 1 && styles.floatingControlButtonDisabled,
+              currentSentence === sentenceCount - 1 && styles.floatingControlButtonDisabled,
             ]}
             activeOpacity={0.8}
-            disabled={currentSentence === story.sentences.length - 1}
+            disabled={currentSentence === sentenceCount - 1}
           >
             <Text
               style={[
                 styles.floatingControlButtonText,
-                currentSentence === story.sentences.length - 1 &&
+                currentSentence === sentenceCount - 1 &&
                   styles.floatingControlButtonTextDisabled,
               ]}
             >
@@ -507,14 +294,14 @@ export function ReaderScreen() {
               <Text style={styles.settingLabel}>Reading Speed</Text>
               <View style={styles.settingControl}>
                 <TouchableOpacity
-                  onPress={() => setReadingSpeed(Math.max(0.5, readingSpeed - 0.1))}
+                  onPress={() => changeSpeed(Math.max(0.5, readingSpeed - 0.1))}
                   style={styles.settingButton}
                 >
                   <Text style={styles.settingButtonText}>−</Text>
                 </TouchableOpacity>
                 <Text style={styles.settingValue}>{readingSpeed.toFixed(1)}x</Text>
                 <TouchableOpacity
-                  onPress={() => setReadingSpeed(Math.min(1.5, readingSpeed + 0.1))}
+                  onPress={() => changeSpeed(Math.min(1.5, readingSpeed + 0.1))}
                   style={styles.settingButton}
                 >
                   <Text style={styles.settingButtonText}>+</Text>
@@ -527,7 +314,7 @@ export function ReaderScreen() {
               <Text style={styles.settingLabel}>Language Order</Text>
               <View style={styles.settingControl}>
                 <TouchableOpacity
-                  onPress={() => setGermanFirst(!germanFirst)}
+                  onPress={() => changeLanguageOrder(true)}
                   style={[styles.toggleButton, germanFirst && styles.toggleButtonActive]}
                 >
                   <Text
@@ -540,7 +327,7 @@ export function ReaderScreen() {
                   </Text>
                 </TouchableOpacity>
                 <TouchableOpacity
-                  onPress={() => setGermanFirst(!germanFirst)}
+                  onPress={() => changeLanguageOrder(false)}
                   style={[styles.toggleButton, !germanFirst && styles.toggleButtonActive]}
                 >
                   <Text
@@ -598,7 +385,7 @@ export function ReaderScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(({ colors, spacing, fonts }) => StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: colors.background.primary,
@@ -609,7 +396,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   loadingText: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: typography.sizes.body,
     color: colors.text.secondary,
   },
@@ -631,13 +418,13 @@ const styles = StyleSheet.create({
     borderRadius: 24,
   },
   headerButtonText: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: 32,
     color: colors.text.accent,
   },
   headerTitle: {
     flex: 1,
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: typography.sizes.bodyLarge,
     color: colors.text.primary,
     textAlign: 'center',
@@ -661,7 +448,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.background.accent,
   },
   germanText: {
-    fontFamily: 'Literata_400Regular',
+    fontFamily: fonts.reading,
     fontSize: typography.sizes.bodyLarge,
     lineHeight: typography.sizes.bodyLarge * typography.lineHeights.loose,
     color: colors.text.primary,
@@ -672,7 +459,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   englishText: {
-    fontFamily: 'Literata_400Regular',
+    fontFamily: fonts.reading,
     fontSize: typography.sizes.body,
     lineHeight: typography.sizes.body * typography.lineHeights.loose,
     color: colors.text.secondary,
@@ -759,7 +546,7 @@ const styles = StyleSheet.create({
     elevation: 8,
   },
   settingsTitle: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: typography.sizes.heading,
     color: colors.text.primary,
     marginBottom: spacing.lg,
@@ -768,7 +555,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.lg,
   },
   settingLabel: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: typography.sizes.body,
     color: colors.text.secondary,
     marginBottom: spacing.sm,
@@ -788,12 +575,12 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   settingButtonText: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: 24,
     color: colors.text.accent,
   },
   settingValue: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: typography.sizes.bodyLarge,
     color: colors.text.primary,
     minWidth: 60,
@@ -814,12 +601,12 @@ const styles = StyleSheet.create({
     borderColor: colors.interactive.default,
   },
   toggleButtonText: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: typography.sizes.body,
     color: colors.text.secondary,
   },
   toggleButtonTextActive: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     color: colors.background.primary,
   },
   settingsCloseButton: {
@@ -831,7 +618,7 @@ const styles = StyleSheet.create({
     marginTop: spacing.base,
   },
   settingsCloseButtonText: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: typography.sizes.body,
     color: colors.text.accent,
   },
@@ -848,11 +635,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   navigationButtonText: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: typography.sizes.body,
     color: colors.background.primary,
   },
   navigationButtonDisabled: {
     flex: 1,
   },
-});
+}));

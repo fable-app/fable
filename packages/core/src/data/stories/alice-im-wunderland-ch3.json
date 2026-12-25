@@ -1,345 +1,440 @@
 {
   "id": "alice-im-wunderland-ch3",
-  "titleGerman": "Ein Nominierungswettlauf und eine traurige Geschichte",
-  "titleEnglish": "A Caucus-Race and a Long Tale",
+  "titleGerman": "Drittes Kapitel",
+  "titleEnglish": "Chapter Three",
   "author": "Lewis Carroll",
-  "wordCount": 1650,
+  "wordCount": 1655,
   "difficulty": "B2",
   "sentences": [
     {
       "id": 1,
-      "german": "Es war in der Tat eine seltsam aussehende Gesellschaft, die sich am Ufer versammelte – die Vögel mit durch- näßten Federn, die Vierbeiner mit am Körper klebendem Fell, und alle tropfnaß, verdrossen und sich unbe- haglich fühlend.",
-      "english": "It was indeed a strangely looking company that gathered on the shore – the birds with soaked feathers, the four-legged ones with fur sticking to their bodies, and all dripping wet, disgruntled, and feeling uncomfortable."
+      "german": "Caucus-Rennen und was daraus wird.",
+      "english": "The Caucus Race and What Comes of It."
     },
     {
       "id": 2,
-      "german": "Natürlich war es das Hauptproblem, wieder trocken zu werden; darüber gab es eine Beratung, und nach ein paar Minuten kam es Alice ganz natürlich vor, daß sie mit ihnen so vertraut sprach, als sei sie mit ihnen seit jeher bekannt.",
-      "english": "Of course, the main problem was to get dry again; there was a consultation about this, and after a few minutes, it seemed quite natural to Alice that she spoke to them as if she had known them forever."
+      "german": "Es war in der That eine wunderliche Gesellschaft, die sich am Strande versammelte – die Vögel mit triefenden Federn, die übrigen Thiere mit fest anliegendem Fell, Alle durch und durch naß, verstimmt und unbehaglich. –",
+      "english": "It was indeed an odd company that gathered on the shore – the birds with dripping feathers, the other animals with their fur clinging close to them, all of them wet through and through, cross and uncomfortable. –"
     },
     {
       "id": 3,
-      "german": "Allerdings hatte sie eine lange Auseinandersetzung mit dem Lori, der zuletzt bockig wurde und nur sagte: „Ich bin älter als du und muß es besser wissen.“ Und dies wollte Alice nicht zugeben, solange sie nicht wußte, wie alt er war, und da der Lori es entschieden ablehnte, sein Alter zu nennen, gab es nichts mehr zu sagen.",
-      "english": "However, she had a long argument with the Lori, who eventually became stubborn and only said, \"I am older than you and must know better.\" And Alice did not want to concede this as long as she did not know how old he was, and since the Lori firmly refused to state his age, there was nothing more to say."
+      "german": "Die erste Frage war, wie sie sich trocknen könnten: es wurde eine Berathung darüber gehalten, und nach wenigen Minuten kam es Alice ganz natürlich vor, vertraulich mit ihnen zu schwatzen, als ob sie sie ihr ganzes Leben gekannt hätte.",
+      "english": "The first question was how they could get dry: they held a discussion about it, and after a few minutes it seemed quite natural to Alice to be chatting familiarly with them, as if she had known them all her life."
     },
     {
       "id": 4,
-      "german": "Schließlich rief die Maus, die bei ihnen als Respektsperson zu gelten schien: „Setzt euch alle hin und hört mir zu!",
-      "english": "Finally, the mouse, who seemed to be regarded as a person of respect among them, called out, \"Everyone sit down and listen to me!"
+      "german": "Sie hatte sogar eine lange Auseinandersetzung mit dem Papagei, der zuletzt brummig wurde und nur noch sagte: »ich bin älter als du und muß es besser wissen;« dies wollte Alice nicht zugeben und fragte nach seinem Alter, und da der Papagei es durchaus nicht sagen wollte, so blieb die Sache unentschieden.",
+      "english": "She even had a long argument with the Parrot, who finally became grumpy and would only say: \"I am older than you and must know better\"; Alice would not admit this and asked how old it was, and as the Parrot absolutely refused to say, the matter remained undecided."
     },
     {
       "id": 5,
-      "german": "Ich werde euch bald trocken genug machen!“ Sofort setzten sich alle in einem großen Kreis um die Maus herum nieder.",
-      "english": "I will make you dry enough soon!\" Immediately, everyone sat down in a large circle around the mouse."
+      "german": "Endlich rief die Maus, welche eine Person von Gewicht unter ihnen zu sein schien: »Setzt euch, ihr Alle, und hört mir zu! ich will euch bald genug trocken machen!«",
+      "english": "At last the Mouse, which seemed to be a person of importance among them, called out: \"Sit down, all of you, and listen to me! I will soon make you dry enough!\""
     },
     {
       "id": 6,
-      "german": "Alice behielt sie gespannt im Auge, denn sie war sicher, einen bösen Schnupfen zu be- kommen, wenn sie nicht schleunigst trocken würde.",
-      "english": "Alice kept a close eye on them, for she was sure she would catch a bad cold if she did not get dry quickly."
+      "german": "Alle setzten sich sogleich in einen großen Kreis nieder, die Maus in der Mitte.",
+      "english": "They all sat down at once in a large circle, with the Mouse in the middle."
     },
     {
       "id": 7,
-      "german": "„Ahem!“ sagte die Maus mit wichtiger Miene.",
-      "english": "\"Ahem!\" said the mouse with an important expression."
+      "german": "Alice hatte die Augen erwartungsvoll auf sie gerichtet, denn sie war überzeugt, sie werde sich entsetzlich erkälten, wenn sie nicht sehr bald trocken würde.",
+      "english": "Alice had her eyes fixed on it expectantly, for she was convinced that she would catch a terrible cold if she did not get dry very soon."
     },
     {
       "id": 8,
-      "german": "„Seid ihr alle bereit?",
-      "english": "\"Are you all ready?"
+      "german": "»Hm!« sagte die Maus mit wichtiger Miene, »seid ihr Alle so weit?",
+      "english": "\"Ahem!\" said the Mouse with an important air, \"are you all ready?"
     },
     {
       "id": 9,
-      "german": "Das ist das Trockenste, was ich kenne.",
-      "english": "This is the driest thing I know."
+      "german": "Es ist das Trockenste, worauf ich mich besinnen kann.",
+      "english": "This is the driest thing I can remember."
     },
     {
       "id": 10,
-      "german": "Ruhe bitte!",
-      "english": "Quiet please!"
+      "german": "Alle still, wenn ich bitten darf! – Wilhelm der Eroberer, dessen Ansprüche vom Papste begünstigt wurden, fand bald Anhang unter den Engländern, die einen Anführer brauchten, und die in jener Zeit sehr an Usurpation und Eroberungen gewöhnt waren.",
+      "english": "Silence all round, if you please! – William the Conqueror, whose claims were favoured by the Pope, soon found support among the English, who needed a leader and who at that time were very used to usurpation and conquest."
     },
     {
       "id": 11,
-      "german": ",Wilhelm dem Eroberer, dessen Sache vom Papst begünstigt wurde, gelang bald die Unterwer- fung der Engländer, die Führer brauchten und letzthin an Usurpation und Eroberung gewöhnt waren.",
-      "english": "William the Conqueror, whose cause was favored by the Pope, soon succeeded in subjugating the English, who needed leaders and were accustomed to usurpation and conquest."
+      "german": "Edwin und Morcar, Grafen von Mercia und Northumbria –«",
+      "english": "Edwin and Morcar, Earls of Mercia and Northumbria –\""
     },
     {
       "id": 12,
-      "german": "Edwin und Morcar, die Earls von Mercia und Northumbria –´“ „Brr!“ sagte der Lori fröstelnd.",
-      "english": "Edwin and Morcar, the Earls of Mercia and Northumbria –\" \"Brr!\" said the Lori, shivering."
+      "german": "»Oooh!« gähnte der Papagei und schüttelte sich.",
+      "english": "\"Oooh!\" yawned the Parrot and shook itself."
     },
     {
       "id": 13,
-      "german": "„Ich bitte um Verzeihung!“ sagte die Maus stirnrunzelnd, aber sehr höflich.",
-      "english": "\"I beg your pardon!\" said the mouse, frowning but very politely."
+      "german": "»Bitte um Verzeihung!« sprach die Maus mit gerunzelter Stirne, aber sehr höflich; »bemerkten Sie etwas?«",
+      "english": "\"I beg your pardon!\" said the Mouse, frowning, but very politely; \"did you remark something?\""
     },
     {
       "id": 14,
-      "german": "„Hast du etwas gesagt?“ „Ich nicht!“ sagte der Lori hastig.",
-      "english": "\"Did you say something?\" \"Not me!\" said the Lori hastily."
+      "german": "»Ich nicht!« erwiederte schnell der Papagei.",
+      "english": "\"Not I!\" the Parrot replied quickly."
     },
     {
       "id": 15,
-      "german": "„Ich dachte,“ sagte die Maus.",
-      "english": "\"I thought,\" said the mouse."
+      "german": "»Es kam mir so vor,« sagte die Maus. – »Ich fahre fort: Edwin und Morcar, Grafen von Mercia und Northumbria, erklärten sich für ihn; und selbst Stigand, der patriotische Erzbischof von Canterbury fand es rathsam –«",
+      "english": "\"I thought you did,\" said the Mouse. – \"I will continue: Edwin and Morcar, Earls of Mercia and Northumbria, declared for him; and even Stigand, the patriotic Archbishop of Canterbury, found it advisable –\""
     },
     {
       "id": 16,
-      "german": "„Ich fahre fort: ,Edwin und Morcar, die Earls von Mercia und Northumbria, er- klärten sich für ihn, und sogar Stigand, der patriotische Erzbischof von Canterbury, fand es ratsam –´“ „Fand was?“ fragte die Ente.",
-      "english": "\"I continue: 'Edwin and Morcar, the Earls of Mercia and Northumbria, declared for him, and even Stigand, the patriotic Archbishop of Canterbury, found it advisable—'\" \"Found what?\" asked the duck."
+      "german": "»Fand was?« unterbrach die Ente.",
+      "english": "\"Found what?\" the Duck interrupted."
     },
     {
       "id": 17,
-      "german": "„Fand es,“ erwiderte die Maus recht unwirsch, „du weißt doch wohl, was ,es´ ist.“ „Ich weiß sehr gut, was ,es´ ist, wenn ich etwas finde,“ sagte die Ente, „es ist im allgemeinen ein Frosch oder ein Wurm.",
-      "english": "\"Found it,\" replied the mouse quite gruffly, \"you know very well what 'it' is.\" \"I know very well what 'it' is when I find something,\" said the duck, \"it is generally a frog or a worm.\""
+      "german": "»Fand es,« antwortete die Maus ziemlich aufgebracht: »du wirst doch wohl wissen, was es bedeutet.«",
+      "english": "\"Found it,\" the Mouse answered, rather crossly: \"surely you know what 'it' means.\""
     },
     {
       "id": 18,
-      "german": "Die Frage ist nur, was fand der Erzbischof?“ Die Maus nahm diese Frage nicht zur Kenntnis, sondern fuhr eilig fort: „,– fand es ratsam, zusammen mit Edgar Atheling zu Wilhelm zu gehen und ihm die Krone anzubieten.",
-      "english": "The question is only, what did the Archbishop find?\" The mouse did not acknowledge this question but hurriedly continued: \"—found it advisable to go to William together with Edgar Atheling and offer him the crown.\""
+      "german": "»Ich weiß sehr wohl, was es bedeutet, wenn ich etwas finde«, sagte die Ente: »es ist gewöhnlich ein Frosch oder ein Wurm.",
+      "english": "\"I know very well what it means when I find something,\" said the Duck: \"it is usually a frog or a worm."
     },
     {
       "id": 19,
-      "german": "Wilhelms Betragen war zunächst maß- voll.",
-      "english": "William's behavior was initially moderate."
+      "german": "Die Frage ist, was fand der Erzbischof?«",
+      "english": "The question is, what did the Archbishop find?\""
     },
     {
       "id": 20,
-      "german": "Aber die Unverschämtheit seiner Normannen –´ Wie fühlst du dich jetzt, mein Kind?“ fragte sie an Alice gewandt.",
-      "english": "\"But the impudence of his Normans—\" How do you feel now, my child?\" she asked, turning to Alice."
+      "german": "Die Maus beachtete die Frage nicht, sondern fuhr hastig fort: – »fand es rathsam, von Edgar Atheling begleitet, Wilhelm entgegen zu gehen und ihm die Krone anzubieten.",
+      "english": "The Mouse did not notice the question but went on hurriedly: – \"found it advisable, accompanied by Edgar Atheling, to go to meet William and offer him the crown."
     },
     {
       "id": 21,
-      "german": "„So naß wie zuvor,“ sagte Alice melancholisch, „es scheint mich überhaupt nicht zu trocknen.“ „In diesem Fall,“ sprach der Dodo feierlich, indem er sich erhob, „beantrage ich, daß sich die Versammlung vertagt, denn die inakzeptable Situation postuliert aktive –“ „Sprich verständlich!“ sagte der kleine Adler.",
-      "english": "\"As wet as before,\" said Alice melancholically, \"it doesn't seem to dry me at all.\" \"In that case,\" said the Dodo solemnly, rising, \"I propose that the meeting be adjourned, for the unacceptable situation postulates active—\" \"Speak clearly!\" said the little eagle."
+      "german": "Wilhelms Benehmen war zuerst gemäßigt, aber die Unverschämtheit der Normannen – wie steht's jetzt, Liebe?« fuhr sie fort, sich an Alice wendend.",
+      "english": "William's conduct was moderate at first, but the insolence of the Normans – how is it now, dear?\" it went on, turning to Alice."
     },
     {
       "id": 22,
-      "german": "„Ich weiß nicht, was diese schwierigen Wörter bedeuten, und mehr als das, ich glaube auch nicht, daß du es weißt!“ Und der kleine Adler senkte den Kopf, um ein Lä - cheln zu verbergen; einige andere Vögel kicherten vernehmlich.",
-      "english": "\"I don't know what these difficult words mean, and more than that, I don't believe you know either!\" And the little eagle lowered his head to hide a smile; some other birds giggled audibly."
+      "german": "»Noch ganz eben so naß,« sagte Alice schwermüthig; »es scheint mich gar nicht trocken zu machen.«",
+      "english": "\"Still just as wet,\" said Alice sadly; \"it does not seem to be making me dry at all.\""
     },
     {
       "id": 23,
-      "german": "„Was ich sagen wollte,“ entgegnete der Dodo gekränkt, „war, daß das Beste, uns trocken zu machen, ein No - minierungswettlauf wäre.“ „Was ist denn ein Nominierungswettlauf?“ fragte Alice; nicht, daß sie es unbedingt wissen wollte, aber der Dodo hatte eine Pause gemacht, als erwartete er, daß irgend jemand etwas sagte, und dazu schien niemand sonst geneigt.",
-      "english": "\"What I meant to say,\" replied the Dodo, offended, \"was that the best way to get us dry would be a nomination race.\" \"What is a nomination race?\" asked Alice; not that she particularly wanted to know, but the Dodo had paused as if expecting someone to say something, and no one else seemed inclined to do so."
+      "german": "»In dem Fall,« sagte der Dodo feierlich, indem er sich erhob, »stelle ich den Antrag, daß die Versammlung sich vertage und zur unmittelbaren Anwendung von wirksameren Mitteln schreite.«",
+      "english": "\"In that case,\" said the Dodo solemnly, rising to its feet, \"I propose the motion that the meeting be adjourned and proceed to the immediate application of more effective measures.\""
     },
     {
       "id": 24,
-      "german": "„Am besten kann man es erklären,“ sagte der Dodo, „indem man es macht.“ (Und falls ihr es selbst einmal an einem Wintertag probieren möchtet, will ich euch erzählen, wie es der Dodo machte.) Zuerst markierte er die Rennstrecke in einer Art Kreis („die genaue Form spielt keine Rolle,“ sagte er), und dann stellte sich die ganze Gesellschaft hier und dort an diesem Kreis auf.",
-      "english": "\"It can best be explained,\" said the Dodo, \"by doing it.\" (And if you want to try it yourselves on a winter's day, I will tell you how the Dodo did it.) First, he marked the racetrack in a kind of circle (\"the exact shape doesn't matter,\" he said), and then the whole company lined up here and there around this circle."
+      "german": "»Sprich deutlich!« sagte der Adler.",
+      "english": "\"Speak plainly!\" said the Eagle."
     },
     {
       "id": 25,
-      "german": "Es gab kein „Auf die Plätze, fertig, los!“, sondern sie begannen zu rennen, wann sie wollten, und hörten auf, wann sie wollten, so daß man nicht leicht erkennen konnte, wann das Rennen vorüber war.",
-      "english": "There was no \"On your marks, get set, go!\" but they began to run whenever they wanted and stopped whenever they wanted, so it was not easy to tell when the race was over."
+      "german": "»Ich verstehe den Sinn von deinen langen Wörtern nicht, und ich wette, du auch nicht!«",
+      "english": "\"I do not understand the meaning of your long words, and I bet you do not either!\""
     },
     {
       "id": 26,
-      "german": "Als sie jedoch eine halbe Stunde oder so gerannt wa- ren und sich wieder ganz trocken fühlten, rief der Dodo plötzlich: „Das Rennen ist aus!“ und sie drängten sich japsend um ihn und fragten: „Wer hat denn gewonnen?“ Diese Frage konnte der Dodo nicht ohne längeres Nachdenken beantworten und stand eine ganze Weile da, einen Finger an die Stirn gepreßt (die Haltung, die man Shakespeare auf den Bildern gewöhnlich einnehmen sieht), während die anderen schweigend warteten.",
-      "english": "However, when they had been running for half an hour or so and felt quite dry again, the Dodo suddenly shouted: \"The race is over!\" and they crowded around him panting and asked: \"Who won?\" — This question the Dodo could not answer without some thought and stood there for quite a while, pressing a finger to his forehead (the pose one usually sees Shakespeare in the pictures), while the others waited silently."
+      "german": "Und der Adler bückte sich, um ein Lächeln zu verbergen; einige der andern Vögel kicherten hörbar.",
+      "english": "And the Eagle bent down to hide a smile; some of the other birds giggled audibly."
     },
     {
       "id": 27,
-      "german": "Schließlich sagte der Dodo: „Jeder hat gewonnen, und alle müssen einen Preis bekommen.“ „Aber wer soll die Preise stiften?“ fragte ein ganzer Chor von Stimmen.",
-      "english": "Finally, the Dodo said: \"Everyone has won, and all must receive a prize.\" \"But who will donate the prizes?\" asked a whole chorus of voices."
+      "german": "»Was sich sagen wollte,« sprach der Dodo in gereiztem Tone, »war, daß das beste Mittel uns zu trocknen ein Caucus-Rennen wäre.«",
+      "english": "\"What I was going to say,\" said the Dodo in an annoyed tone, \"was that the best way to dry us would be a caucus race.\""
     },
     {
       "id": 28,
-      "german": "„Na sie natürlich,“ sagte der Dodo und deutete mit einem Finger auf Alice, und die ganze Gesellschaft um- drängte sie sofort und rief durcheinander: „Preise!",
-      "english": "\"Why, they will of course,\" said the Dodo, pointing a finger at Alice, and the whole company immediately crowded around her and shouted together: \"Prizes!"
+      "german": "»Was ist ein Caucus-Rennen?« sagte Alice, nicht daß ihr viel daran lag es zu wissen; aber der Dodo hatte angehalten, als ob er eine Frage erwarte, und Niemand anders schien aufgelegt zu reden.",
+      "english": "\"What is a caucus race?\" said Alice, not that she cared much to know; but the Dodo had paused as if it expected a question, and nobody else seemed inclined to speak."
     },
     {
       "id": 29,
-      "german": "Preise!“ Alice wußte nicht, was sie tun sollte, und in der Verzweiflung steckte sie die Hand in die Tasche und zog eine Schachtel mit Fruchtbonbons hervor (zum Glück war das Salzwasser nicht hineingedrungen) und reich- te sie als Preise herum.",
-      "english": "Prizes!\" Alice did not know what to do, and in despair, she put her hand in her pocket and pulled out a box of fruit candies (luckily the saltwater had not gotten in) and handed them around as prizes."
+      "german": "»Nun,« meinte der Dodo, »die beste Art, es zu erklären, ist, es zu spielen.«",
+      "english": "\"Well,\" said the Dodo, \"the best way to explain it is to play it.\""
     },
     {
       "id": 30,
-      "german": "Jeder in der Runde erhielt genau einen.",
-      "english": "Everyone in the circle received exactly one."
+      "german": "(Und da ihr vielleicht das Spiel selbst einen Winter-Nachmittag versuchen möchtet, so will ich erzählen, wie der Dodo es anfing.)",
+      "english": "(And as you might perhaps like to try the game yourselves some winter afternoon, I will tell you how the Dodo went about it.)"
     },
     {
       "id": 31,
-      "german": "„Aber sie selbst muß auch einen Preis bekommen,“ sagte die Maus.",
-      "english": "\"But she herself must also receive a prize,\" said the mouse."
+      "german": "Erst bezeichnete er die Bahn, eine Art Kreis (»es kommt nicht genau auf die Form an,« sagte er), und dann wurde die ganze Gesellschaft hier und da auf der Bahn aufgestellt.",
+      "english": "First it marked out the course, a sort of circle (\"the shape does not matter exactly,\" it said), and then the whole company was placed here and there along the course."
     },
     {
       "id": 32,
-      "german": "„Natürlich,“ sagte der Dodo sehr ernst.",
-      "english": "\"Of course,\" said the dodo very seriously."
+      "german": "Es wurde kein »eins, zwei drei, fort!« gezählt, sondern sie fingen an zu laufen wenn es ihnen einfiel, hörten auf wie es ihnen einfiel, so daß es nicht leicht zu entscheiden war, wann das Rennen zu Ende war.",
+      "english": "There was no counting of \"one, two, three, go!\"; instead they began to run when they felt like it and stopped when they felt like it, so that it was not easy to decide when the race was over."
     },
     {
       "id": 33,
-      "german": "„Was hast du noch in deiner Tasche?“ fragte er Alice.",
-      "english": "\"What else do you have in your pocket?\" he asked Alice."
+      "german": "Als sie jedoch ungefähr eine halbe Stunde gerannt und vollständig getrocknet waren, rief der Dodo plötzlich: »Das Rennen ist aus!« und sie drängten sich um ihn, außer Athem, mit der Frage: »Aber wer hat gewonnen?«",
+      "english": "However, when they had been running for about half an hour and were completely dry, the Dodo suddenly called: \"The race is over!\" and they crowded round it, out of breath, asking: \"But who has won?\""
     },
     {
       "id": 34,
-      "german": "„Nur noch einen Fingerhut,“ sagte Alice betrübt.",
-      "english": "\"Just a thimble,\" said Alice sadly."
+      "german": "Diese Frage konnte der Dodo nicht ohne tiefes Nachdenken beantworten, und er saß lange mit einem Finger an die Stirn gelegt (die Stellung, in der ihr meistens Shakespeare in seinen Bildern seht), während die Uebrigen schweigend auf ihn warteten.",
+      "english": "The Dodo could not answer this question without deep thought, and it sat for a long time with one finger pressed to its forehead (the position in which you usually see Shakespeare in his pictures), while the others waited for it in silence."
     },
     {
       "id": 35,
-      "german": "„Gib ihn her,“ sagte der Dodo.",
-      "english": "\"Give it here,\" said the dodo."
+      "german": "Endlich sprach der Dodo: »Jeder hat gewonnen, und Alle sollen Preise haben.«",
+      "english": "At last the Dodo said: \"Everybody has won, and all shall have prizes.\""
     },
     {
       "id": 36,
-      "german": "Dann scharten sich wieder alle um sie, während der Dodo feierlich den Fingerhut überreichte, indem er sag- te: „Wie bitten dich um die freundliche Annahme dieses geschmackvollen Fingerhutes,“ und als er seine kur- ze Ansprache beendet hatte, brachen alle in Hochrufe aus.",
-      "english": "Then everyone gathered around her again as the dodo solemnly presented the thimble, saying, \"We kindly ask you to accept this tasteful thimble,\" and when he had finished his short speech, everyone broke into cheers."
+      "german": "»Aber wer soll die Preise geben?« fragte ein ganzer Chor von Stimmen.",
+      "english": "\"But who is to give the prizes?\" asked a whole chorus of voices."
     },
     {
       "id": 37,
-      "german": "Alice kam das Ganze recht albern vor, aber alle schauten so ernst drein, daß sie nicht zu lachen wagte; und da sie nicht wußte, was sie sagen sollte, verneigte sie sich einfach und machte ein feierliches Gesicht, so gut sie konnte.",
-      "english": "Alice found the whole thing quite silly, but everyone looked so serious that she didn't dare to laugh; and since she didn't know what to say, she simply bowed and made a solemn face as best as she could."
+      "german": "»Versteht sich, sie!« sagte der Dodo, mit dem Finger auf Alice zeigend, und sogleich umgab sie die ganze Gesellschaft, Alle durch einander rufend: »Preise Preise!«",
+      "english": "\"Why, she is, of course!\" said the Dodo, pointing at Alice with its finger, and at once the whole company surrounded her, all calling out in confusion: \"Prizes, prizes!\""
     },
     {
       "id": 38,
-      "german": "Als nächstes wurden die Fruchtbonbons gegessen; das verursachte Lärm und Durcheinander, weil die großen Vögel sich darüber beklagten, daß sie ihre Bonbons nicht schmeckten, und die kleinen verschluckten sich und mußten auf den Rücken geklopft werden.",
-      "english": "Next, the fruit candies were eaten; this caused noise and chaos because the big birds complained that they couldn't taste their candies, and the little ones choked and had to be patted on the back."
+      "german": "Alice wußte nicht im Geringsten, was da zu thun sei; in ihrer Verzweiflung fuhr sie mit der Hand in die Tasche und zog eine Schachtel Zuckerplätzchen hervor (glücklicherweise war das Salzwasser nicht hinein gedrungen); die vertheilte sie als Preise.",
+      "english": "Alice had not the slightest idea what to do; in her despair she put her hand in her pocket and pulled out a box of little sweets (luckily the salt water had not got into it); she handed these round as prizes."
     },
     {
       "id": 39,
-      "german": "Aber schließlich war es vorüber, und sie setzten sich wieder in einem Kreis nieder und bettelten die Maus, ihnen noch etwas zu erzählen.",
-      "english": "But finally, it was over, and they sat down in a circle again and begged the mouse to tell them something more."
+      "german": "Sie reichten gerade herum, eins für Jeden.",
+      "english": "There were exactly enough to go round, one for each."
     },
     {
       "id": 40,
-      "german": "„Du weißt, du hast mir versprochen, deine Geschichte zu erzählen,“ sagte Alice, „und weshalb du K und H haßt,“ fügte sie flüsternd hinzu aus Angst, die Maus könnte wieder gekränkt sein.",
-      "english": "\"You know, you promised me to tell your story,\" said Alice, \"and why you hate K and H,\" she added whispering for fear the mouse might be offended again."
+      "german": "»Aber sie selbst muß auch einen Preis bekommen, wißt ihr,« sagte die Maus.",
+      "english": "\"But she must have a prize herself too, you know,\" said the Mouse."
     },
     {
       "id": 41,
-      "german": "„Was ich hinter mir habe, ist eine lange und traurige Sache!“ sagte die Maus seufzend, indem sie sich an Alice wandte.",
-      "english": "\"What I have behind me is a long and sad story!\" said the mouse with a sigh, turning to Alice."
+      "german": "»Versteht sich,« entgegnete der Dodo ernst.",
+      "english": "\"Of course,\" replied the Dodo gravely."
     },
     {
       "id": 42,
-      "german": "„Du hast allerdings etwas Langes da hinter dir,“ sagte Alice und betrachte verwundert den Schwanz der Maus, „aber warum bezeichnest du es als traurig?“ Und sie rätselte daran weiter, während die Maus sprach, so daß ihre Vorstellung von dem, was die Maus hinter sich hatte, ungefähr so aussah: – „Der Hund sprach zur Maus, die er traf drin im Haus: ,Laß uns gehn zum Gericht, denn ich klage dich an.",
-      "english": "\"You do have something long behind you,\" said Alice, looking curiously at the mouse's tail, \"but why do you call it sad?\" And she continued to ponder this while the mouse spoke, so that her idea of what the mouse had behind it looked something like this: - \"The dog spoke to the mouse that he met in the house: 'Let us go to court, for I accuse you."
+      "german": "»Was hast du noch in der Tasche?« fuhr er zu Alice gewandt fort.",
+      "english": "\"What else have you got in your pocket?\" it went on, turning to Alice."
     },
     {
       "id": 43,
-      "german": "– Wir woll'n nicht verweilen und müssen uns eilen, denn heute, da sind wir schon ziemlich spät dran.´ Sprach die Maus voller Schreck: ,Ach, das läuft uns nicht weg!",
-      "english": "- We don't want to linger and must hurry, for today we are already quite late.'\" The mouse spoke in fright: 'Oh, that won't run away from us!"
+      "german": "»Nur einen Fingerhut,« sagte Alice traurig.",
+      "english": "\"Only a thimble,\" said Alice sadly."
     },
     {
       "id": 44,
-      "german": "Ohne Zeugen und Anwalt hat's doch keinen Sinn!´ ,Ich bin Anwalt und Zeuge,´ sprach der Hund und ich beuge das Recht, fäll' das Urteil und rich- te d i c h h i n.´“ „Du paßt ja nicht auf!“ sagte die Maus streng zu Alice.",
-      "english": "Without witnesses and a lawyer, it makes no sense!' 'I am lawyer and witness,' said the dog, 'and I bend the law, pass the judgment, and condemn you.'\" \"You are not paying attention!\" said the mouse sternly to Alice."
+      "german": "»Reiche ihn mir herüber,« versetzte der Dodo.",
+      "english": "\"Hand it over to me,\" replied the Dodo."
     },
     {
       "id": 45,
-      "german": "„Wo bist du mit deinen Gedanken?“ „Ich bitte um Verzeihung,“ sagte Alice kleinlaut, „du warst bis zur fünften Biegung gekommen, glaube ich.“ „Deinetwegen habe ich jetzt den Faden verloren!“ schrie die Maus aufgebracht.",
-      "english": "\"Where are your thoughts?\" \"I apologize,\" said Alice quietly, \"I think you had gotten to the fifth bend.\""
+      "german": "Darauf versammelten sich wieder Alle um sie, während der Dodo ihr den Fingerhut feierlich überreichte, mit den Worten: »Wir bitten, Sie wollen uns gütigst mit der Annahme dieses eleganten Fingerhutes beehren;« und als er diese kurze Rede beendigt hatte, folgte allgemeines Beifallklatschen.",
+      "english": "Then they all gathered round her again, while the Dodo solemnly presented her with the thimble, with the words: \"We beg you to honour us by kindly accepting this elegant thimble\"; and when it had finished this short speech, there was general applause."
     },
     {
       "id": 46,
-      "german": "„Den Faden?“ fragte Alice, immer bereit, sich nützlich zu machen, und blickte umher.",
-      "english": "\"The thread?\" asked Alice, always ready to be useful, and looked around."
+      "german": "Alice fand dies Alles höchst albern; aber die ganze Gesellschaft sah so ernst aus, daß sie sich nicht zu lachen getraute, und da ihr keine passende Antwort einfiel, verbeugte sie sich einfach und nahm den Fingerhut ganz ehrbar in Empfang.",
+      "english": "Alice found all this most silly; but the whole company looked so serious that she did not dare to laugh, and as she could not think of a suitable answer, she simply bowed and accepted the thimble quite respectably."
     },
     {
       "id": 47,
-      "german": "„Ich werde dir suchen helfen!“ „Was soll denn das!“ sagte die Maus, indem sie aufstand und sich entfernte.",
-      "english": "\"I will help you look!\" \"What is that supposed to mean!\" said the mouse, getting up and walking away."
+      "german": "Nun mußten zunächst die Zuckerplätzchen verzehrt werden, was nicht wenig Lärm und Verwirrung hervorrief; die großen Vögel nämlich beklagten sich, daß sie nichts schmecken konnten, die kleinen aber verschluckten sich und mußten auf den Rücken geklopft werden.",
+      "english": "Now the sweets had to be eaten first, which caused no little noise and confusion; for the big birds complained that they could not taste anything, while the small ones choked and had to be patted on the back."
     },
     {
       "id": 48,
-      "german": "„Du beleidigst mich, wenn du solchen Blödsinn redest!“ „Ich meinte es ja nicht so!“ beteuerte die arme Alice.",
-      "english": "\"You offend me when you talk such nonsense!\" \"I didn't mean it that way!\" the poor Alice insisted."
+      "german": "Endlich war auch dies vollbracht, und Alle setzten sich im Kreis herum und drangen in das Mäuslein, noch etwas zu erzählen.",
+      "english": "At last this too was done, and they all sat down in a circle and urged the little Mouse to tell them something more."
     },
     {
       "id": 49,
-      "german": "„Aber du bist so schnell beleidigt, weißt du!“ Die Maus knurrte nur zur Antwort.",
-      "english": "\"But you get offended so quickly, you know!\" The mouse only growled in response."
+      "german": "»Du hast mir deine Geschichte versprochen,« sagte Alice – »und woher es kommt, daß du K. und H. nicht leiden kannst,« fügte sie leise hinzu, um nur das niedliche Thierchen nicht wieder böse zu machen.",
+      "english": "\"You promised me your story,\" said Alice – \"and why it is that you cannot bear C. and D.,\" she added quietly, only so as not to make the sweet little animal angry again."
     },
     {
       "id": 50,
-      "german": "„Bitte komm zurück und erzähl deine Geschichte zu Ende!“ rief Alice ihr nach.",
-      "english": "\"Please come back and finish your story!\" Alice called after her."
+      "german": "»Ach,« seufzte das Mäuslein, »ihr macht euch ja aus meinem Erzählen doch nichts; ich bin euch mit meiner Geschichte zu langschwänzig und zu tragisch.«",
+      "english": "\"Oh,\" sighed the little Mouse, \"you do not care about my stories after all; my tale is too long-tailed and too tragic for you.\""
     },
     {
       "id": 51,
-      "german": "Und alle anderen riefen im Chor: „Ja, bitte!“ Aber die Maus schüttelte nur unwillig den Kopf und ging ein bißchen schneller.",
-      "english": "And all the others chorused: \"Yes, please!\" But the mouse just shook her head unwillingly and walked a little faster."
+      "german": "Dabei sah sie Alice fragend an.",
+      "english": "As it said this, it looked at Alice questioningly."
     },
     {
       "id": 52,
-      "german": "„Wie schade, daß sie nicht bleiben wollte,“ seufzte der Lori, als sie außer Sicht war.",
-      "english": "\"What a pity she didn't want to stay,\" sighed the lory as she was out of sight."
+      "german": "»Langschwänzig! das muß wahr sein!« rief Alice und sah nun erst mit rechter Verwunderung auf den geringelten Schwanz der Maus hinab; »aber wie so tragisch? was trägst du denn?«",
+      "english": "\"Long-tailed! that is certainly true!\" cried Alice, and only now looked down with real wonder at the Mouse's curled tail; \"but why tragic? what is it you drag?\""
     },
     {
       "id": 53,
-      "german": "Und eine alte Krabbe nahm die Gelegenheit wahr, zu ihrer Tochter zu sagen: „Ja, meine Liebe!",
-      "english": "And an old crab took the opportunity to say to her daughter: \"Yes, my dear!"
+      "german": "Während sie noch darüber nachsann, fing die langschwänzige Erzählung schon an, folgendergestalt:",
+      "english": "While she was still puzzling over this, the long-tailed tale already began, as follows:"
     },
     {
       "id": 54,
-      "german": "Laß es dir eine Lehre sein, damit du niemals die Beherrschung verlierst!“ „Halt deinen Mund, Mama!“ sagte die junge Krabbe ein wenig schnippisch.",
-      "english": "Let it be a lesson to you, so you never lose your temper!\" \"Shut your mouth, Mom!\" said the young crab a little snippily."
+      "german": "Filax sprach zu der Maus, die er traf in dem Haus: »Geh' mit mir vor Gericht, daß ich dich verklage.",
+      "english": "Filax said to the mouse that he met in the house: \"Come with me to court, so that I can accuse you."
     },
     {
       "id": 55,
-      "german": "„Bei dir würde sogar einer Auster der Geduldsfaden reißen!“ „Ich wünschte, unsere Dinah wäre hier,“ sagte Alice laut, ohne sich an jemand Bestimmten zu wenden.",
-      "english": "\"With you, even an oyster would lose its patience!\" \"I wish our Dinah were here,\" said Alice loudly, without addressing anyone in particular."
+      "german": "Komm und wehr' dich nicht mehr; ich muß haben ein Verhör, denn ich habe nichts zu thun schon zwei Tage.«",
+      "english": "Come and resist no more; I must have a trial, for I have had nothing to do for two days.\""
     },
     {
       "id": 56,
-      "german": "„Sie hätte sie schnell zurückgeholt.“ „Und wer ist Dinah, wenn ich fragen darf?“ sagte der Lori.",
-      "english": "\"She would have brought her back quickly.\" \"And who is Dinah, if I may ask?\" said the lory."
+      "german": "Sprach die Maus zum Köter: »Solch Verhör, lieber Herr, ohne Richter, ohne Zeugen thut nicht Noth.«",
+      "english": "Said the mouse to the cur: \"Such a trial, dear sir, without a judge, without witnesses, is not needed.\""
     },
     {
       "id": 57,
-      "german": "Alice, immer bereit, von ihrem Liebling zu sprechen, erwiderte eifrig: „Dinah ist unsere Katze.",
-      "english": "Alice, always ready to talk about her favorite, eagerly replied: \"Dinah is our cat."
+      "german": "»Ich bin Zeuge, ich bin Richter,« sprach er schlau und schnitt Gesichter, »das Verhör leite ich und verdamme dich zum Tod!«",
+      "english": "\"I am witness, I am judge,\" he said slyly, pulling faces, \"I will conduct the trial and condemn you to death!\""
     },
     {
       "id": 58,
-      "german": "Und sie ist so großartig beim Mäusefangen, wie ihr euch nicht vorstellen könnt!",
-      "english": "And she is so great at catching mice, as you can't imagine!"
+      "german": "»Du paßt nicht auf!« sagte die Maus strenge zu Alice.",
+      "english": "\"You are not paying attention!\" said the Mouse severely to Alice."
     },
     {
       "id": 59,
-      "german": "Und ich wollte, ihr könntet sehen, wie sie hinter den Vögeln her ist!",
-      "english": "And I wish you could see how she chases after the birds!"
+      "german": "»Woran denkst du?«",
+      "english": "\"What are you thinking of?\""
     },
     {
       "id": 60,
-      "german": "Ja, kaum hat sie einen kleinen Vogel gesehen, schon ist er aufgefressen!“ Dies verursachte eine bemerkenswerte Aufregung unter den Anwesenden.",
-      "english": "Yes, hardly has she seen a little bird, and it's already eaten!\" This caused a remarkable excitement among those present."
+      "german": "»Ich bitte um Verzeihung,« sagte Alice sehr bescheiden: »du warst bis zur fünften Biegung gekommen, glaube ich?«",
+      "english": "\"I beg your pardon,\" said Alice very humbly: \"you had got to the fifth bend, I think?\""
     },
     {
       "id": 61,
-      "german": "Einige der Vögel enteilten sofort; eine alte Elster hüllte sich sehr sorgfältig ein und bemerkte: „Ich muß wirklich nach Hause gehen; die Nacht - luft bekommt meinem Hals nicht“, und ein Kanarienvogel rief mit zitternder Stimme seinen Kindern zu: „Kommt, Kinder!",
-      "english": "Some of the birds immediately flew away; an old magpie wrapped herself up very carefully and remarked, \"I really must go home; the night air doesn't agree with my throat,\" and a canary called out to its children in a trembling voice, \"Come on, children!"
+      "german": "»Mit nichten!« sagte die Maus entschieden und sehr ärgerlich.",
+      "english": "\"By no means!\" said the Mouse firmly and very angrily."
     },
     {
       "id": 62,
-      "german": "Es ist höchste Zeit für euch, ins Bett zu gehen!“ Unter verschiedenen Vorwänden machten sie sich alle davon, und Alice war bald allein.",
-      "english": "It is high time for you to go to bed!\" Under various pretexts, they all made off, and soon Alice was alone."
+      "german": "»Nichten!« rief Alice, die gern neue Bekanntschaften machte, und sah sich neugierig überall um.",
+      "english": "\"Nieces!\" cried Alice (for \"nichten\" sounds just like \"Nichten\", nieces), who liked making new acquaintances, and she looked around curiously everywhere."
     },
     {
       "id": 63,
-      "german": "„Wenn ich bloß nicht Dinah erwähnt hätte!“ sagte sie sich traurig.",
-      "english": "\"If only I hadn't mentioned Dinah!\" she said to herself sadly."
+      "german": "»O, wo sind sie, deine Nichten?",
+      "english": "\"Oh, where are they, your nieces?"
     },
     {
       "id": 64,
-      "german": "„Hier unten scheint sie niemand gern zu haben, und doch ist sie sicher die beste Katze auf der Welt!",
-      "english": "\"It seems that nobody here likes her, and yet she is surely the best cat in the world!"
+      "german": "Laß mich gehen und sie her holen!«",
+      "english": "Let me go and fetch them!\""
     },
     {
       "id": 65,
-      "german": "Ach, meine liebe Dinah!",
-      "english": "Oh, my dear Dinah!"
+      "german": "»Das werde ich schön bleiben lassen,« sagte die Maus, indem sie aufstand und fortging.",
+      "english": "\"I shall certainly do nothing of the kind,\" said the Mouse, getting up and walking away."
     },
     {
       "id": 66,
-      "german": "Ich frage mich, ob ich dich jemals wiedersehen werde!“ Und hier begann die arme Alice wieder zu weinen, denn sie fühlte sich sehr einsam und bedrückt.",
-      "english": "I wonder if I will ever see you again!\" And here the poor Alice began to cry again, for she felt very lonely and dejected."
+      "german": "»Deinen Unsinn kann ich nicht mehr mit anhören!«",
+      "english": "\"I cannot listen to your nonsense any more!\""
     },
     {
       "id": 67,
-      "german": "Nach einer Weile hörte sie jedoch in der Ferne das Trappeln kleiner Füße, und sie blickte rasch auf in der Hoffnung, daß die Maus ihren Sinn geändert hatte und zurückkehrte, um ihre Ge- schichte zu beenden.",
-      "english": "After a while, however, she heard in the distance the patter of little feet, and she looked up quickly in the hope that the mouse had changed its mind and would return to finish her story."
+      "german": "»Ich meinte es nicht böse!« entschuldigte sich die arme Alice.",
+      "english": "\"I did not mean any harm!\" poor Alice apologised."
+    },
+    {
+      "id": 68,
+      "german": "»Aber du bist so sehr empfindlich, du!«",
+      "english": "\"But you are so very touchy, you know!\""
+    },
+    {
+      "id": 69,
+      "german": "Das Mäuslein brummte nur als Antwort.",
+      "english": "The little Mouse only growled in reply."
+    },
+    {
+      "id": 70,
+      "german": "»Bitte, komm wieder, und erzähle deine Geschichte aus!« rief Alice ihr nach; und die Andern wiederholten im Chor: »ja bitte!« aber das Mäuschen schüttelte unwillig mit dem Kopfe und ging schnell fort.",
+      "english": "\"Please come back and finish your story!\" Alice called after it; and the others repeated in chorus: \"yes, please!\" but the little Mouse shook its head in annoyance and went away quickly."
+    },
+    {
+      "id": 71,
+      "german": "»Wie schade, daß es nicht bleiben wollte!« seufzte der Papagei, sobald es nicht mehr zu sehen war; und eine alte Unke nahm die Gelegenheit wahr, zu ihrer Tochter zu sagen, »Ja, mein Kind! laß dir dies eine Lehre sein, niemals übler Laune zu sein!«",
+      "english": "\"What a pity that it would not stay!\" sighed the Parrot as soon as it was out of sight; and an old Toad took the opportunity to say to her daughter: \"Yes, my child! let this be a lesson to you, never to be in a bad temper!\""
+    },
+    {
+      "id": 72,
+      "german": "»Halt den Mund, Mama!« sagte die junge Unke, etwas naseweis.",
+      "english": "\"Hold your tongue, Mama!\" said the young Toad, a little pertly."
+    },
+    {
+      "id": 73,
+      "german": "»Wahrhaftig, du würdest die Geduld einer Auster erschöpfen!«",
+      "english": "\"Really, you would try the patience of an oyster!\""
+    },
+    {
+      "id": 74,
+      "german": "»Ich wünschte, ich hätte unsere Dinah hier, das wünschte ich!« sagte Alice laut, ohne Jemand insbesondere anzureden.",
+      "english": "\"I wish I had our Dinah here, I do wish it!\" said Alice aloud, without speaking to anyone in particular."
+    },
+    {
+      "id": 75,
+      "german": "»Sie würde sie bald zurückholen!«",
+      "english": "\"She would soon bring it back!\""
+    },
+    {
+      "id": 76,
+      "german": "»Und wer ist Dinah, wenn ich fragen darf?« sagte der Papagei.",
+      "english": "\"And who is Dinah, if I may ask?\" said the Parrot."
+    },
+    {
+      "id": 77,
+      "german": "Alice antwortete eifrig, denn sie sprach gar zu gern von ihrem Liebling: »Dinah ist unsere Katze, und sie ist euch so geschickt im Mäusefangen, ihr könnt's euch gar nicht denken!",
+      "english": "Alice answered eagerly, for she was only too fond of talking about her pet: \"Dinah is our cat, and she is so clever at catching mice, you cannot imagine!"
+    },
+    {
+      "id": 78,
+      "german": "Und ach, hättet ihr sie nur Vögel jagen sehen.",
+      "english": "And oh, if only you had seen her chasing birds."
+    },
+    {
+      "id": 79,
+      "german": "Ich sage euch, sie frißt einen kleinen Vogel, so wie sie ihn zu Gesicht bekommt.«",
+      "english": "I tell you, she eats a little bird as soon as she sets eyes on it.\""
+    },
+    {
+      "id": 80,
+      "german": "Diese Mittheilung verursachte große Aufregung in der Gesellschaft.",
+      "english": "This piece of information caused great excitement in the company."
+    },
+    {
+      "id": 81,
+      "german": "Einige der Vögel machten sich augenblicklich davon; eine alte Elster fing an, sich sorgfältig einzuwickeln, indem sie bemerkte: »Ich muß wirklich nach Hause gehen; die Nachtluft ist nicht gut für meinen Hals!« und ein Canarienvogel piepte zitternd zu seinen Kleinen, »Kommt fort, Kinder! es ist die höchste Zeit für euch, zu Bett zu gehen!«",
+      "english": "Some of the birds made off at once; an old Magpie began to wrap itself up carefully, remarking: \"I really must go home; the night air is not good for my throat!\" and a Canary chirped to its little ones, trembling: \"Come away, children! it is high time for you to go to bed!\""
+    },
+    {
+      "id": 82,
+      "german": "Unter verschiedenen Entschuldigungen entfernten sie sich Alle, und Alice war bald ganz allein.",
+      "english": "With various excuses they all went away, and Alice was soon quite alone."
+    },
+    {
+      "id": 83,
+      "german": "»Hätte ich nur Dinah nicht erwähnt!« sprach sie bei sich mit betrübtem Tone.",
+      "english": "\"If only I had not mentioned Dinah!\" she said to herself in a sorrowful tone."
+    },
+    {
+      "id": 84,
+      "german": "»Niemand scheint sie gern zu haben, hier unten, und dabei ist sie doch die beste Katze von der Welt!",
+      "english": "\"Nobody seems to like her down here, and yet she is the best cat in the world!"
+    },
+    {
+      "id": 85,
+      "german": "Oh, meine liebe Dinah! ob ich dich wohl je wieder sehen werde!« dabei fing die arme Alice von Neuem zu weinen an, denn sie fühlte sich gar zu einsam und muthlos.",
+      "english": "Oh, my dear Dinah! I wonder whether I shall ever see you again!\" and with that poor Alice began to cry once more, for she felt so very lonely and discouraged."
+    },
+    {
+      "id": 86,
+      "german": "Nach einem Weilchen jedoch hörte sie wieder ein Trappeln von Schritten in der Entfernung und blickte aufmerksam hin, halb in der Hoffnung, daß die Maus sich besonnen habe und zurückkomme, ihre Geschichte auszuerzählen.",
+      "english": "After a little while, however, she again heard a pattering of footsteps in the distance and looked up attentively, half hoping that the Mouse had changed its mind and was coming back to finish telling its story."
     }
   ],
   "bookId": "alice-im-wunderland",

@@ -3,11 +3,14 @@ import { View } from "react-native";
 import { useRouter } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 
-import { getAllStoryMetadata } from "@fable/core";
+import {
+  calculateBookProgress,
+  getAllStoryMetadata,
+  useAllProgress,
+} from "@fable/core";
 import type { StoryMetadata } from "@fable/core";
 
 import { StoryCollection } from "@/components/StoryCollection";
-import { useAllProgress, calculateBookProgress } from "@/hooks";
 
 export default function HomeScreen() {
   const router = useRouter();
@@ -22,7 +25,7 @@ export default function HomeScreen() {
     if (story.isMultiChapter && story.chapters) {
       // Calculate average progress across all chapters
       const chapterIds = story.chapters.map((ch) => ch.id);
-      progress = calculateBookProgress(story.id, chapterIds, progressMap);
+      progress = calculateBookProgress(chapterIds, progressMap);
     } else {
       // Single story - get progress directly
       progress = progressMap[story.id]?.percentage || 0;

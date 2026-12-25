@@ -1,9 +1,9 @@
 {
   "id": "story-05",
-  "titleGerman": "Der Erste Schnee",
+  "titleGerman": "Der erste Schnee",
   "titleEnglish": "The First Snow",
   "author": "Original",
-  "wordCount": 78,
+  "wordCount": 59,
   "difficulty": "A1",
   "sentences": [
     {
@@ -19,7 +19,7 @@
     {
       "id": 3,
       "german": "Alles war weiß vom Schnee!",
-      "english": "Everything was white from the snow!"
+      "english": "Everything was white with snow!"
     },
     {
       "id": 4,

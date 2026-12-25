@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 import {
   View,
@@ -6,22 +6,21 @@ import {
   ScrollView,
   TouchableOpacity,
   StyleSheet,
-  NativeScrollEvent,
-  NativeSyntheticEvent,
   Platform,
   StatusBar as RNStatusBar,
 } from "react-native";
 
 import { useRouter } from "expo-router";
-import * as Speech from "expo-speech";
 import { StatusBar } from "expo-status-bar";
 
-import { loadStory, getStoryMetadata } from "@fable/core";
-import type { Story, Sentence, StoryMetadata } from "@fable/core";
+import {
+  getStoryMetadata,
+  useNarration,
+  useReadingPosition,
+} from "@fable/core";
+import type { Story } from "@fable/core";
 import { colors, typography, spacing, layout } from "@fable/design-system";
 import { SafeAreaView } from "react-native-safe-area-context";
-
-import { useStoryProgress } from "@/hooks";
 
 interface BilingualReaderProps {
   story: Story;
@@ -29,29 +28,27 @@ interface BilingualReaderProps {
 
 export function BilingualReader({ story }: BilingualReaderProps) {
   const router = useRouter();
-  const scrollViewRef = useRef<ScrollView>(null);
-  const [currentSentence, setCurrentSentence] = useState(0);
-  const currentSentenceRef = useRef(0);
-  const { progress, updateProgress } = useStoryProgress(story.id);
-  const sentenceRefs = useRef<Map<number, View>>(new Map());
-  const sentencePositions = useRef<Map<number, number>>(new Map());
-  const hasScrolledToProgress = useRef(false);
-
-  // Audio playback state
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [playingSentence, setPlayingSentence] = useState<number | null>(null);
-  const audioQueue = useRef<number[]>([]);
-  const isNavigating = useRef(false); // Track if we're manually navigating
-  const navigationTimeoutRef = useRef<NodeJS.Timeout | null>(null); // Track navigation timeout
+  const sentenceCount = story.sentences.length;
 
   // Settings state
   const [showSettings, setShowSettings] = useState(false);
-  const [readingSpeed, setReadingSpeed] = useState(0.7); // Default reading speed
-  const [germanFirst, setGermanFirst] = useState(true); // Language order
+  const [readingSpeed, setReadingSpeed] = useState(0.7);
+  const [germanFirst, setGermanFirst] = useState(true);
+
+  // Audio playback and position in the story
+  const { playingSentence, isPlaying, play, stop, skipTo } = useNarration({
+    sentences: story.sentences,
+    speed: readingSpeed,
+    onSentence: (index) => goToSentence(index),
+  });
+  const {
+    currentSentence,
+    goToSentence,
+    onSentenceLayout,
+    scrollViewProps,
+  } = useReadingPosition({ storyId: story.id, sentenceCount, isPlaying });
 
   // Chapter navigation
-  const [bookMetadata, setBookMetadata] = useState<StoryMetadata | null>(null);
-  const [currentChapterIndex, setCurrentChapterIndex] = useState<number>(-1);
   const [previousChapterId, setPreviousChapterId] = useState<string | null>(
     null,
   );
@@ -65,310 +62,21 @@ export function BilingualReader({ story }: BilingualReaderProps) {
     }
   }, []);
 
-  // Load book metadata and determine chapter navigation
+  // Find the chapters before and after this one
   useEffect(() => {
-    if (story.bookId) {
-      const loadBookInfo = async () => {
-        const bookData = await loadStory(story.bookId!);
-        if (bookData) {
-          setBookMetadata(bookData as any);
-
-          // Find current chapter index
-          const chapters = (bookData as any).chapters;
-          if (chapters) {
-            const currentIndex = chapters.findIndex(
-              (ch: any) => ch.id === story.id,
-            );
-            setCurrentChapterIndex(currentIndex);
-
-            // Set previous/next chapter IDs
-            if (currentIndex > 0) {
-              setPreviousChapterId(chapters[currentIndex - 1].id);
-            }
-            if (currentIndex < chapters.length - 1) {
-              setNextChapterId(chapters[currentIndex + 1].id);
-            }
-          }
-        }
-      };
-      loadBookInfo();
-    }
+    const chapters = story.bookId
+      ? getStoryMetadata(story.bookId)?.chapters
+      : undefined;
+    const index = chapters?.findIndex((ch) => ch.id === story.id) ?? -1;
+    setPreviousChapterId(chapters?.[index - 1]?.id ?? null);
+    setNextChapterId(index < 0 ? null : (chapters?.[index + 1]?.id ?? null));
   }, [story.id, story.bookId]);
 
-  // Scroll to last read position on mount
-  useEffect(() => {
-    if (
-      progress &&
-      !hasScrolledToProgress.current &&
-      sentencePositions.current.size > 0
-    ) {
-      const lastIndex = progress.lastSentenceIndex;
-      const position = sentencePositions.current.get(lastIndex);
-
-      if (position !== undefined && scrollViewRef.current) {
-        // Delay to ensure layout is complete
-        setTimeout(() => {
-          scrollViewRef.current?.scrollTo({ y: position, animated: false });
-          setCurrentSentence(lastIndex);
-          hasScrolledToProgress.current = true;
-        }, 100);
-      }
-    }
-  }, [progress, sentencePositions.current.size]);
-
-  // Update ref whenever currentSentence changes
-  useEffect(() => {
-    currentSentenceRef.current = currentSentence;
-  }, [currentSentence]);
-
-  // Save progress when sentence changes (debounced)
-  useEffect(() => {
-    if (currentSentence > 0) {
-      const timer = setTimeout(() => {
-        updateProgress({
-          storyId: story.id,
-          sentenceIndex: currentSentence,
-          totalSentences: story.sentences.length,
-        });
-      }, 500); // Debounce by 500ms to avoid rapid saves during scrolling
-
-      return () => clearTimeout(timer);
-    }
-  }, [currentSentence, story.id, story.sentences.length, updateProgress]);
-
-  // Track which sentence is currently visible
-  const handleScroll = (event: NativeSyntheticEvent<NativeScrollEvent>) => {
-    const scrollY = event.nativeEvent.contentOffset.y;
-
-    // Find which sentence is currently at the top of the viewport
-    let closestIndex = 0;
-    let minDistance = Infinity;
-
-    sentencePositions.current.forEach((position, index) => {
-      const distance = Math.abs(position - scrollY);
-      if (distance < minDistance) {
-        minDistance = distance;
-        closestIndex = index;
-      }
-    });
-
-    if (closestIndex !== currentSentence) {
-      setCurrentSentence(closestIndex);
-    }
-  };
-
-  // Measure sentence positions for accurate scroll tracking
-  const handleSentenceLayout = (index: number, y: number) => {
-    sentencePositions.current.set(index, y);
-  };
-
-  // Play German audio sentence by sentence
-  const playNextSentence = () => {
-    if (audioQueue.current.length === 0) {
-      setIsPlaying(false);
-      setPlayingSentence(null);
-      isNavigating.current = false;
-      return;
-    }
-
-    // Peek at next sentence without removing from queue yet
-    const nextIndex = audioQueue.current[0];
-    const sentence = story.sentences[nextIndex];
-
-    setPlayingSentence(nextIndex);
-    setCurrentSentence(nextIndex); // Update current sentence
-
-    // Scroll to the sentence being read
-    const position = sentencePositions.current.get(nextIndex);
-    if (position !== undefined && scrollViewRef.current) {
-      scrollViewRef.current.scrollTo({ y: position - 100, animated: true });
-    }
-
-    const wasNavigating = isNavigating.current;
-
-    // Speak with German voice
-    Speech.speak(sentence.german, {
-      language: "de-DE",
-      rate: readingSpeed, // User-adjustable reading speed
-      pitch: 1.0,
-      onStart: () => {
-        // Speech started successfully - now we can remove it from queue
-        audioQueue.current.shift();
-        // Reset navigation flag ONLY after speech successfully starts
-        isNavigating.current = false;
-      },
-      onDone: () => {
-        // Add 0.5s pause between sentences
-        setTimeout(() => {
-          playNextSentence();
-        }, 500);
-      },
-      onStopped: () => {
-        // Only reset state if not manually navigating
-        if (!isNavigating.current) {
-          setIsPlaying(false);
-          setPlayingSentence(null);
-          audioQueue.current = [];
-        } else {
-          console.log("[BilingualReader] Skipping reset - still navigating");
-        }
-      },
-      onError: (error) => {
-        console.error("[BilingualReader] Speech error:", error);
-        console.log(
-          "[BilingualReader] Error occurred, isNavigating:",
-          isNavigating.current,
-        );
-        // Only reset state if not navigating
-        // Navigation errors are expected when stopping mid-speech
-        if (!isNavigating.current) {
-          console.log("[BilingualReader] Resetting play state due to error");
-          setIsPlaying(false);
-          setPlayingSentence(null);
-          audioQueue.current = [];
-        } else {
-          // Cancel the navigation timeout since we're handling playback here
-          if (navigationTimeoutRef.current) {
-            clearTimeout(navigationTimeoutRef.current);
-            navigationTimeoutRef.current = null;
-          }
-          // During navigation, if speech fails, retry after a short delay
-          // Don't shift queue - retry the same sentence
-          setTimeout(() => {
-            if (audioQueue.current.length > 0 && isNavigating.current) {
-              playNextSentence();
-            }
-          }, 100);
-        }
-      },
-    });
-  };
-
-  const handlePlayPause = async () => {
-    if (isPlaying) {
-      // User pressed Pause - stop playback
-      isNavigating.current = false; // Clear navigation flag
-      await Speech.stop();
-      setIsPlaying(false);
-      setPlayingSentence(null);
-      audioQueue.current = [];
-    } else {
-      // User pressed Play - start playback
-      audioQueue.current = Array.from(
-        { length: story.sentences.length - currentSentence },
-        (_, i) => currentSentence + i,
-      );
-      setIsPlaying(true);
-      playNextSentence();
-    }
-  };
-
   const handleNavigateChapter = (chapterId: string) => {
+    stop();
     setShowSettings(false);
     router.push(`/reader/${chapterId}`);
   };
-
-  const handlePreviousSentence = async () => {
-    // Use playingSentence (what's actually being read) not currentSentence (scroll position)
-    const fromSentence = playingSentence ?? currentSentence;
-    if (fromSentence > 0 && isPlaying) {
-      const newIndex = fromSentence - 1;
-
-      // Clear any pending navigation timeout
-      if (navigationTimeoutRef.current) {
-        clearTimeout(navigationTimeoutRef.current);
-        navigationTimeoutRef.current = null;
-      }
-
-      // Set navigation flag FIRST to prevent onStopped from resetting state
-      isNavigating.current = true;
-
-      // Stop current playback
-      await Speech.stop();
-
-      // Build new audio queue from the new sentence
-      audioQueue.current = Array.from(
-        { length: story.sentences.length - newIndex },
-        (_, i) => newIndex + i,
-      );
-
-      // Update position
-      setCurrentSentence(newIndex);
-      setPlayingSentence(newIndex);
-
-      // Scroll to the new sentence
-      const position = sentencePositions.current.get(newIndex);
-      if (position !== undefined && scrollViewRef.current) {
-        scrollViewRef.current.scrollTo({ y: position - 100, animated: true });
-      }
-
-      // Wait for speech engine to fully stop before starting new speech
-      // Store timeout so we can cancel it if retry happens
-      navigationTimeoutRef.current = setTimeout(() => {
-        navigationTimeoutRef.current = null;
-        playNextSentence();
-      }, 150);
-    }
-  };
-
-  const handleNextSentence = async () => {
-    // Use playingSentence (what's actually being read) not currentSentence (scroll position)
-    const fromSentence = playingSentence ?? currentSentence;
-    if (fromSentence < story.sentences.length - 1 && isPlaying) {
-      const newIndex = fromSentence + 1;
-
-      // Clear any pending navigation timeout
-      if (navigationTimeoutRef.current) {
-        clearTimeout(navigationTimeoutRef.current);
-        navigationTimeoutRef.current = null;
-      }
-
-      // Set navigation flag FIRST to prevent onStopped from resetting state
-      isNavigating.current = true;
-
-      // Stop current playback
-      await Speech.stop();
-
-      // Build new audio queue from the new sentence
-      audioQueue.current = Array.from(
-        { length: story.sentences.length - newIndex },
-        (_, i) => newIndex + i,
-      );
-
-      // Update position
-      setCurrentSentence(newIndex);
-      setPlayingSentence(newIndex);
-
-      // Scroll to the new sentence
-      const position = sentencePositions.current.get(newIndex);
-      if (position !== undefined && scrollViewRef.current) {
-        scrollViewRef.current.scrollTo({ y: position - 100, animated: true });
-      }
-
-      // Wait for speech engine to fully stop before starting new speech
-      // Store timeout so we can cancel it if retry happens
-      navigationTimeoutRef.current = setTimeout(() => {
-        navigationTimeoutRef.current = null;
-        playNextSentence();
-      }, 150);
-    }
-  };
-
-  // Cleanup audio on unmount and save final progress
-  useEffect(() => {
-    return () => {
-      Speech.stop();
-      // Save progress on unmount using ref to get the latest value
-      const finalSentence = currentSentenceRef.current;
-      if (finalSentence > 0) {
-        updateProgress({
-          storyId: story.id,
-          sentenceIndex: finalSentence,
-          totalSentences: story.sentences.length,
-        });
-      }
-    };
-  }, [story.id, story.sentences.length, updateProgress]);
 
   return (
     <SafeAreaView style={styles.container} edges={["top", "left", "right"]}>
@@ -399,12 +107,10 @@ export function BilingualReader({ story }: BilingualReaderProps) {
 
       {/* Scrollable Content */}
       <ScrollView
-        ref={scrollViewRef}
+        {...scrollViewProps}
         style={styles.scrollView}
         contentContainerStyle={styles.contentContainer}
         showsVerticalScrollIndicator
-        onScroll={handleScroll}
-        scrollEventThrottle={200}
       >
         {story.sentences.map((sentence, index) => {
           const isCurrentlyPlaying = playingSentence === index;
@@ -416,10 +122,9 @@ export function BilingualReader({ story }: BilingualReaderProps) {
                 styles.sentencePair,
                 isCurrentlyPlaying && styles.sentencePairHighlighted,
               ]}
-              onLayout={(event) => {
-                const layout = event.nativeEvent.layout;
-                handleSentenceLayout(index, layout.y);
-              }}
+              onLayout={(event) =>
+                onSentenceLayout(index, event.nativeEvent.layout.y)
+              }
             >
               {germanFirst ? (
                 <>
@@ -456,7 +161,7 @@ export function BilingualReader({ story }: BilingualReaderProps) {
         {/* Previous Sentence Button - Visible when playing */}
         {isPlaying && (
           <TouchableOpacity
-            onPress={handlePreviousSentence}
+            onPress={() => skipTo(currentSentence - 1)}
             style={[
               styles.floatingControlButton,
               currentSentence === 0 && styles.floatingControlButtonDisabled,
@@ -478,7 +183,7 @@ export function BilingualReader({ story }: BilingualReaderProps) {
 
         {/* Play/Pause Button (Center, Always Visible) */}
         <TouchableOpacity
-          onPress={handlePlayPause}
+          onPress={() => (isPlaying ? stop() : play(currentSentence))}
           style={styles.floatingAudioButton}
           activeOpacity={0.8}
         >
@@ -490,19 +195,19 @@ export function BilingualReader({ story }: BilingualReaderProps) {
         {/* Next Sentence Button - Visible when playing */}
         {isPlaying && (
           <TouchableOpacity
-            onPress={handleNextSentence}
+            onPress={() => skipTo(currentSentence + 1)}
             style={[
               styles.floatingControlButton,
-              currentSentence === story.sentences.length - 1 &&
+              currentSentence === sentenceCount - 1 &&
                 styles.floatingControlButtonDisabled,
             ]}
             activeOpacity={0.8}
-            disabled={currentSentence === story.sentences.length - 1}
+            disabled={currentSentence === sentenceCount - 1}
           >
             <Text
               style={[
                 styles.floatingControlButtonText,
-                currentSentence === story.sentences.length - 1 &&
+                currentSentence === sentenceCount - 1 &&
                   styles.floatingControlButtonTextDisabled,
               ]}
             >
@@ -554,7 +259,7 @@ export function BilingualReader({ story }: BilingualReaderProps) {
               <Text style={styles.settingLabel}>Language Order</Text>
               <View style={styles.settingControl}>
                 <TouchableOpacity
-                  onPress={() => setGermanFirst(!germanFirst)}
+                  onPress={() => setGermanFirst(true)}
                   style={[
                     styles.toggleButton,
                     germanFirst && styles.toggleButtonActive,
@@ -570,7 +275,7 @@ export function BilingualReader({ story }: BilingualReaderProps) {
                   </Text>
                 </TouchableOpacity>
                 <TouchableOpacity
-                  onPress={() => setGermanFirst(!germanFirst)}
+                  onPress={() => setGermanFirst(false)}
                   style={[
                     styles.toggleButton,
                     !germanFirst && styles.toggleButtonActive,

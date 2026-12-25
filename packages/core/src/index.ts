@@ -24,5 +24,12 @@ export {
   initializeDatabase
 } from './services/progress.service';
 
+export { nextProgress, subscribeToProgress } from './services/progress.logic';
+
+// Hooks
+export { useAllProgress, calculateBookProgress } from './hooks/useProgress';
+export { useNarration } from './hooks/useNarration';
+export { useReadingPosition } from './hooks/useReadingPosition';
+
 // Data
 export { default as manifest } from './data/manifest.json';

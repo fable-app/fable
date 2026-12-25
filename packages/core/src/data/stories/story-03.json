@@ -1,6 +1,6 @@
 {
   "id": "story-03",
-  "titleGerman": "Der Alte Garten",
+  "titleGerman": "Der alte Garten",
   "titleEnglish": "The Old Garden",
   "author": "Traditional",
   "wordCount": 87,
@@ -29,7 +29,7 @@
     {
       "id": 5,
       "german": "Sie war fasziniert von der wilden Schönheit des Gartens.",
-      "english": "She was fascinated by the wild beauty of the garden."
+      "english": "She was fascinated by the garden's wild beauty."
     },
     {
       "id": 6,

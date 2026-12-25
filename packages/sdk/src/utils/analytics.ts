@@ -62,12 +62,7 @@ export function trackScreenView(
   if (analyticsProvider) {
     analyticsProvider.trackScreenView(screenName);
 
-    if (params) {
-      analyticsProvider.trackEvent('screen_viewed', {
-        screenName,
-        ...params,
-      });
-    }
+    analyticsProvider.trackEvent('screen_viewed', { screenName, ...params });
   }
 }
 

@@ -4,7 +4,7 @@
  * Port from Expo Router to React Navigation
  */
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect } from 'react';
 import {
   View,
   Text,
@@ -14,14 +14,17 @@ import {
   Platform,
   StatusBar as RNStatusBar,
 } from 'react-native';
-import { useNavigation, useRoute, useFocusEffect } from '@react-navigation/native';
+import { useNavigation, useRoute } from '@react-navigation/native';
 import type { StackNavigationProp } from '@react-navigation/stack';
 import type { RouteProp } from '@react-navigation/native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { colors, semanticColors, typography, spacing } from '@fable/design-system';
-import { loadStory } from '@fable/core';
+import { typography } from '@fable/design-system';
+import { useAllProgress } from '@fable/core';
 import type { StoryMetadata, ChapterMetadata } from '@fable/core';
-import { useAllProgress } from '../hooks/useProgress';
+import { createThemedStyles, useTokens } from '../config/styles';
+import { useAnalytics } from '../context/SDKContext';
+import { useStories } from '../services/StoryProvider';
+import { trackScreenView } from '../utils/analytics';
 import type { RootStackParamList } from '../navigation/types';
 
 type NavigationProp = StackNavigationProp<RootStackParamList, 'ChapterList'>;
@@ -31,8 +34,16 @@ export function ChapterListScreen() {
   const navigation = useNavigation<NavigationProp>();
   const route = useRoute<RoutePropType>();
   const { bookId } = route.params;
-  const [bookMetadata, setBookMetadata] = useState<StoryMetadata | null>(null);
-  const { progressMap, refreshProgress } = useAllProgress();
+  const styles = useStyles();
+  const { colors } = useTokens();
+  const analytics = useAnalytics();
+  const { stories } = useStories();
+  const bookMetadata = stories.find((story: StoryMetadata) => story.id === bookId);
+  const { progressMap } = useAllProgress();
+
+  useEffect(() => {
+    trackScreenView(analytics, 'ChapterList');
+  }, []);
 
   // Configure StatusBar for Android
   useEffect(() => {
@@ -40,30 +51,7 @@ export function ChapterListScreen() {
       RNStatusBar.setTranslucent(false);
       RNStatusBar.setBackgroundColor(colors.background.primary);
     }
-  }, []);
-
-  // Refresh progress when screen comes into focus
-  useFocusEffect(
-    React.useCallback(() => {
-      const doRefresh = async () => {
-        await new Promise(resolve => setTimeout(resolve, 700));
-        await refreshProgress();
-      };
-      doRefresh();
-    }, [refreshProgress])
-  );
-
-  useEffect(() => {
-    async function loadBookData() {
-      if (!bookId) return;
-      const data = await loadStory(bookId);
-      if (data) {
-        setBookMetadata(data as any);
-        await refreshProgress();
-      }
-    }
-    loadBookData();
-  }, [bookId, refreshProgress]);
+  }, [colors]);
 
   const handleChapterPress = (chapterId: string) => {
     navigation.navigate('Reader', { storyId: chapterId });
@@ -107,7 +95,7 @@ export function ChapterListScreen() {
         contentContainerStyle={styles.contentContainer}
         showsVerticalScrollIndicator={true}
       >
-        {bookMetadata.chapters?.map((chapter: ChapterMetadata, index: number) => {
+        {bookMetadata.chapters?.map((chapter: ChapterMetadata) => {
           const chapterProgress = progressMap[chapter.id]?.percentage || 0;
           const isCompleted = chapterProgress === 100;
           const isStarted = chapterProgress > 0 && chapterProgress < 100;
@@ -127,9 +115,11 @@ export function ChapterListScreen() {
                   <Text style={styles.chapterTitle} numberOfLines={2}>
                     {chapter.titleGerman}
                   </Text>
-                  <Text style={styles.chapterSubtitle} numberOfLines={1}>
-                    {chapter.titleEnglish}
-                  </Text>
+                  {chapter.titleEnglish !== chapter.titleGerman && (
+                    <Text style={styles.chapterSubtitle} numberOfLines={1}>
+                      {chapter.titleEnglish}
+                    </Text>
+                  )}
                 </View>
 
                 <View style={styles.chapterMeta}>
@@ -169,7 +159,7 @@ export function ChapterListScreen() {
   );
 }
 
-const styles = StyleSheet.create({
+const useStyles = createThemedStyles(({ colors, spacing, fonts }) => StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: colors.background.primary,
@@ -191,7 +181,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   backText: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: 24,
     color: colors.text.accent,
   },
@@ -201,13 +191,13 @@ const styles = StyleSheet.create({
     marginHorizontal: spacing.sm,
   },
   headerTitle: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: typography.sizes.bodyLarge,
     color: colors.text.primary,
     textAlign: 'center',
   },
   headerSubtitle: {
-    fontFamily: 'Inter_400Regular',
+    fontFamily: fonts.regular,
     fontSize: typography.sizes.label,
     color: colors.text.secondary,
     marginTop: 2,
@@ -239,7 +229,7 @@ const styles = StyleSheet.create({
     marginRight: spacing.sm,
   },
   chapterNumber: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: typography.sizes.label,
     color: colors.text.accent,
     marginBottom: 4,
@@ -247,13 +237,13 @@ const styles = StyleSheet.create({
     letterSpacing: 0.5,
   },
   chapterTitle: {
-    fontFamily: 'Literata_500Medium',
+    fontFamily: fonts.readingMedium,
     fontSize: typography.sizes.bodyLarge,
     color: colors.text.primary,
     marginBottom: 4,
   },
   chapterSubtitle: {
-    fontFamily: 'Inter_400Regular',
+    fontFamily: fonts.regular,
     fontSize: typography.sizes.body,
     color: colors.text.secondary,
   },
@@ -261,13 +251,13 @@ const styles = StyleSheet.create({
     alignItems: 'flex-end',
   },
   wordCount: {
-    fontFamily: 'Inter_400Regular',
+    fontFamily: fonts.regular,
     fontSize: typography.sizes.label,
     color: colors.text.tertiary,
     marginBottom: spacing.xs,
   },
   completedBadge: {
-    backgroundColor: semanticColors.success,
+    backgroundColor: colors.progress.complete,
     width: 28,
     height: 28,
     borderRadius: 14,
@@ -275,7 +265,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   completedText: {
-    fontFamily: 'Inter_600SemiBold',
+    fontFamily: fonts.semibold,
     fontSize: 14,
     color: colors.background.primary,
   },
@@ -286,7 +276,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
   },
   inProgressText: {
-    fontFamily: 'Inter_500Medium',
+    fontFamily: fonts.medium,
     fontSize: typography.sizes.label,
     color: colors.background.primary,
   },
@@ -302,10 +292,10 @@ const styles = StyleSheet.create({
     borderRadius: 2,
   },
   errorText: {
-    fontFamily: 'Inter_400Regular',
+    fontFamily: fonts.regular,
     fontSize: typography.sizes.body,
     color: colors.text.secondary,
     textAlign: 'center',
     marginTop: spacing.xl * 2,
   },
-});
+}));

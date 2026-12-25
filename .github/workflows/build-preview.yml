@@ -18,20 +18,13 @@ on:
 jobs:
   build-preview:
     name: Build Preview - ${{ matrix.platform }}
-    runs-on: ${{ matrix.os }}
+    # EAS builds on its own servers, so iOS does not need a macOS runner here.
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - platform: android
-            os: ubuntu-latest
-          - platform: ios
-            os: macos-latest
-    if: |
-      github.event_name == 'push' ||
-      (github.event_name == 'workflow_dispatch' &&
-       (github.event.inputs.platform == 'all' ||
-        github.event.inputs.platform == matrix.platform))
+        # A job's `if` cannot read `matrix`, so the platforms are chosen here.
+        platform: ${{ fromJSON((inputs.platform == 'android' && '["android"]') || (inputs.platform == 'ios' && '["ios"]') || '["android","ios"]') }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -63,16 +56,3 @@ jobs:
           path: |
             apps/mobile/eas-build-*.json
           retention-days: 14
-
-      - name: Comment on PR
-        if: github.event_name == 'pull_request'
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const platform = '${{ matrix.platform }}';
-            github.rest.issues.createComment({
-              issue_number: context.issue.number,
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              body: `Preview build for **${platform}** completed! Check EAS dashboard for download link.`
-            });

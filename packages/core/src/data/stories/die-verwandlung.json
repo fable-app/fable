@@ -1,0 +1,37 @@
+{
+  "id": "die-verwandlung",
+  "titleGerman": "Die Verwandlung",
+  "titleEnglish": "The Metamorphosis",
+  "author": "Franz Kafka",
+  "wordCount": 19148,
+  "difficulty": "C1",
+  "sentenceCount": 696,
+  "isMultiChapter": true,
+  "chapterCount": 3,
+  "chapters": [
+    {
+      "id": "die-verwandlung-ch1",
+      "chapterNumber": 1,
+      "titleGerman": "I",
+      "titleEnglish": "I",
+      "wordCount": 6104,
+      "sentenceCount": 275
+    },
+    {
+      "id": "die-verwandlung-ch2",
+      "chapterNumber": 2,
+      "titleGerman": "II",
+      "titleEnglish": "II",
+      "wordCount": 6663,
+      "sentenceCount": 184
+    },
+    {
+      "id": "die-verwandlung-ch3",
+      "chapterNumber": 3,
+      "titleGerman": "III",
+      "titleEnglish": "III",
+      "wordCount": 6381,
+      "sentenceCount": 237
+    }
+  ]
+}

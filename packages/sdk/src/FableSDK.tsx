@@ -7,6 +7,7 @@ import React, { useEffect } from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { FableNavigator } from './navigation/Navigator';
 import { SDKProvider } from './context/SDKContext';
+import { StoryProvider } from './services/StoryProvider';
 import type { FableSDKProps } from './types';
 
 export function FableSDK({
@@ -19,10 +20,6 @@ export function FableSDK({
   navigationContainerRef,
 }: FableSDKProps) {
   useEffect(() => {
-    // Initialize SDK
-    console.log('[FableSDK] Initialized');
-
-    // Track analytics
     if (analyticsProvider) {
       analyticsProvider.trackEvent('sdk_initialized', {
         hasCustomTheme: !!theme,
@@ -39,9 +36,11 @@ export function FableSDK({
       onStoryStart={onStoryStart}
       onStoryComplete={onStoryComplete}
     >
-      <NavigationContainer ref={navigationContainerRef}>
-        <FableNavigator />
-      </NavigationContainer>
+      <StoryProvider customStories={customStories} useDefaultStories={useDefaultStories}>
+        <NavigationContainer ref={navigationContainerRef}>
+          <FableNavigator />
+        </NavigationContainer>
+      </StoryProvider>
     </SDKProvider>
   );
 }

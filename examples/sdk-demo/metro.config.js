@@ -13,4 +13,16 @@ config.resolver.nodeModulesPaths = [
   path.resolve(workspaceRoot, 'node_modules'),
 ];
 
+// React Navigation keeps its state in a React context, so the demo and the SDK
+// must share one copy. npm installs one for each workspace.
+const demoEntry = path.join(projectRoot, 'index.js');
+config.resolver.resolveRequest = (context, moduleName, platform) =>
+  context.resolveRequest(
+    /^@react-navigation\/(native|stack)$/.test(moduleName)
+      ? { ...context, originModulePath: demoEntry }
+      : context,
+    moduleName,
+    platform
+  );
+
 module.exports = config;

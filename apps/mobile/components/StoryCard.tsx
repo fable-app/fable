@@ -90,7 +90,7 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
   },
   titleGerman: {
-    fontFamily: "SpaceGrotesk-SemiBold",
+    fontFamily: "SpaceGrotesk_600SemiBold",
     fontSize: typography.sizes.heading,
     lineHeight: typography.sizes.heading * typography.lineHeights.normal,
     color: colors.text.primary,
@@ -104,7 +104,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
   },
   chapterBadgeText: {
-    fontFamily: "SpaceGrotesk-Medium",
+    fontFamily: "SpaceGrotesk_500Medium",
     fontSize: 10,
     color: colors.background.primary,
     textTransform: "uppercase",

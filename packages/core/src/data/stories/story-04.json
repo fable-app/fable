@@ -3,18 +3,18 @@
   "titleGerman": "Das Geschenk",
   "titleEnglish": "The Gift",
   "author": "Original",
-  "wordCount": 95,
+  "wordCount": 90,
   "difficulty": "A2",
   "sentences": [
     {
       "id": 1,
-      "german": "Anna hatte bald Geburtstag und wollte ihrer Mutter etwas Besonderes schenken.",
-      "english": "Anna's birthday was coming soon and she wanted to give her mother something special."
+      "german": "Annas Mutter hatte bald Geburtstag, und Anna wollte ihr etwas Besonderes schenken.",
+      "english": "Anna's mother's birthday was coming soon, and Anna wanted to give her something special."
     },
     {
       "id": 2,
       "german": "Sie hatte nicht viel Geld, aber viele gute Ideen.",
-      "english": "She didn't have much money, but many good ideas."
+      "english": "She didn't have much money, but she had many good ideas."
     },
     {
       "id": 3,
@@ -29,17 +29,17 @@
     {
       "id": 5,
       "german": "Mit viel Liebe malte sie ein Bild von ihrer Familie.",
-      "english": "With much love she painted a picture of her family."
+      "english": "With a lot of love, she painted a picture of her family."
     },
     {
       "id": 6,
       "german": "Am Abend vor dem Geburtstag war alles fertig.",
-      "english": "On the evening before her birthday everything was ready."
+      "english": "On the evening before the birthday, everything was ready."
     },
     {
       "id": 7,
       "german": "Anna konnte vor Aufregung kaum schlafen.",
-      "english": "Anna could hardly sleep from excitement."
+      "english": "Anna was so excited that she could hardly sleep."
     },
     {
       "id": 8,

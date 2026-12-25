@@ -53,7 +53,7 @@ export default function App() {
   };
 
   const handleStoryComplete = (storyId: string, progress: any) => {
-    addLog(`🎉 Story completed: ${storyId} (${progress.completionPercentage}%)`);
+    addLog(`🎉 Story completed: ${storyId} (${progress.percentage}%)`);
   };
 
   // Theme configurations
@@ -62,16 +62,11 @@ export default function App() {
   const customThemeConfig = {
     colors: {
       primary: '#C76542',
-      secondary: '#41476E',
+      secondary: '#EAE3DF',
       accent: '#FFBB50',
       background: '#F4F2F1',
       text: '#191015',
       textSecondary: '#564E4A',
-    },
-    fonts: {
-      regular: 'SpaceGrotesk-Regular',
-      medium: 'SpaceGrotesk-Medium',
-      semibold: 'SpaceGrotesk-SemiBold',
     },
     spacing: {
       sm: 8,
@@ -276,7 +271,6 @@ const styles = StyleSheet.create({
     color: '#191015', // neutral800 (text)
     marginBottom: 8,
     letterSpacing: 1.2,
-    fontFamily: 'SpaceGrotesk-Regular',
   },
   subtitle: {
     fontSize: 15,
@@ -304,7 +298,6 @@ const styles = StyleSheet.create({
     color: '#191015', // neutral800 (text)
     marginBottom: 16,
     letterSpacing: 1,
-    fontFamily: 'SpaceGrotesk-Medium',
   },
   setting: {
     flexDirection: 'row',

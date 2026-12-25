@@ -1,72 +1,69 @@
 /**
  * Progress Service (Web)
- * Handles reading progress tracking on web using AsyncStorage
+ * Stores reading progress in AsyncStorage
  */
 
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { Progress, ProgressUpdate } from '../types';
+import { nextProgress, notifyProgressChanged } from './progress.logic';
 
 const PROGRESS_KEY = '@fable:progress';
+
+type ProgressMap = Record<string, Progress>;
 
 /**
  * Initialize database (no-op on web)
  */
-export function initializeDatabase(): void {
-  console.log('[Progress Service] Using AsyncStorage for web');
+export function initializeDatabase(): void {}
+
+async function readAll(): Promise<ProgressMap> {
+  const data = await AsyncStorage.getItem(PROGRESS_KEY);
+  return data ? JSON.parse(data) : {};
+}
+
+// All records share one key, so changes run one at a time. Two at once would
+// each write back the map they read and lose the other's change.
+let queue: Promise<unknown> = Promise.resolve();
+
+function change(action: string, edit: (all: ProgressMap) => void): Promise<boolean> {
+  const result = queue.then(async () => {
+    try {
+      const all = await readAll();
+      edit(all);
+      await AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(all));
+    } catch (error) {
+      console.error(`[Progress Service] Failed to ${action}`, error);
+      return false;
+    }
+    notifyProgressChanged();
+    return true;
+  });
+  queue = result.catch(() => undefined);
+  return result;
 }
 
 /**
  * Save or update reading progress
  */
-export async function saveProgress(update: ProgressUpdate): Promise<boolean> {
-  try {
-    const { storyId, sentenceIndex, totalSentences } = update;
-
-    // Calculate percentage
-    const percentage = Math.round((sentenceIndex / totalSentences) * 100);
-    const now = new Date().toISOString();
-    const completedAt = percentage === 100 ? now : null;
-
-    const progress: Progress = {
-      storyId,
-      lastSentenceIndex: sentenceIndex,
-      percentage,
-      lastReadAt: now,
-      completedAt: completedAt || undefined,
-    };
-
-    const allProgress = await getAllProgress();
-    allProgress[storyId] = progress;
-    await AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(allProgress));
-
-    console.log('[Progress Service] Progress saved successfully');
-    return true;
-  } catch (error) {
-    console.error('[Progress Service] Failed to save progress', error);
-    return false;
-  }
+export function saveProgress(update: ProgressUpdate): Promise<boolean> {
+  return change('save progress', (all) => {
+    all[update.storyId] = nextProgress(all[update.storyId], update);
+  });
 }
 
 /**
  * Get progress for a specific story
  */
 export async function getProgress(storyId: string): Promise<Progress | null> {
-  try {
-    const allProgress = await getAllProgress();
-    return allProgress[storyId] || null;
-  } catch (error) {
-    console.error('[Progress Service] Failed to get progress', error);
-    return null;
-  }
+  return (await getAllProgress())[storyId] ?? null;
 }
 
 /**
- * Get all progress records
+ * Get all progress records, keyed by story ID
  */
-export async function getAllProgress(): Promise<Record<string, Progress>> {
+export async function getAllProgress(): Promise<ProgressMap> {
   try {
-    const data = await AsyncStorage.getItem(PROGRESS_KEY);
-    return data ? JSON.parse(data) : {};
+    return await readAll();
   } catch (error) {
     console.error('[Progress Service] Failed to get all progress', error);
     return {};
@@ -76,30 +73,17 @@ export async function getAllProgress(): Promise<Record<string, Progress>> {
 /**
  * Delete progress for a story
  */
-export async function deleteProgress(storyId: string): Promise<boolean> {
-  try {
-    const allProgress = await getAllProgress();
-    delete allProgress[storyId];
-    await AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(allProgress));
-    return true;
-  } catch (error) {
-    console.error('[Progress Service] Failed to delete progress', error);
-    return false;
-  }
+export function deleteProgress(storyId: string): Promise<boolean> {
+  return change('delete progress', (all) => {
+    delete all[storyId];
+  });
 }
 
 /**
  * Clear all progress
  */
-export async function clearAllProgress(): Promise<boolean> {
-  try {
-    await AsyncStorage.removeItem(PROGRESS_KEY);
-    return true;
-  } catch (error) {
-    console.error('[Progress Service] Failed to clear all progress', error);
-    return false;
-  }
+export function clearAllProgress(): Promise<boolean> {
+  return change('clear all progress', (all) => {
+    for (const storyId of Object.keys(all)) delete all[storyId];
+  });
 }
-
-// Initialize on module load
-initializeDatabase();

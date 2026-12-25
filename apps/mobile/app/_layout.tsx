@@ -13,6 +13,10 @@ import {
   Literata_400Regular,
   Literata_500Medium,
 } from "@expo-google-fonts/literata";
+import {
+  SpaceGrotesk_500Medium,
+  SpaceGrotesk_600SemiBold,
+} from "@expo-google-fonts/space-grotesk";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
 // Keep the splash screen visible while we fetch resources
@@ -25,6 +29,8 @@ export default function RootLayout() {
     Inter_600SemiBold,
     Literata_400Regular,
     Literata_500Medium,
+    SpaceGrotesk_500Medium,
+    SpaceGrotesk_600SemiBold,
   });
 
   useEffect(() => {
